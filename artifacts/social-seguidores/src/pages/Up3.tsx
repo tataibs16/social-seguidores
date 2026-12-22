@@ -27,11 +27,11 @@ export default function Up3() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#eef1fe", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{
-        background: "#fdecea",
+        background: "linear-gradient(90deg, #7c2d12, #dc2626)",
         color: "#fff",
         textAlign: "center",
         padding: "10px 16px",
@@ -50,9 +50,9 @@ export default function Up3() {
         {/* Badge */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
           <span style={{
-            background: "rgba(179,41,30,0.15)",
-            border: "1px solid rgba(179,41,30,0.4)",
-            color: "#1e3ad6",
+            background: "rgba(239,68,68,0.15)",
+            border: "1px solid rgba(239,68,68,0.4)",
+            color: "#fca5a5",
             borderRadius: 20,
             padding: "5px 14px",
             fontSize: 12,
@@ -66,7 +66,7 @@ export default function Up3() {
         {/* Title */}
         <h1 style={{ textAlign: "center", fontSize: "clamp(28px, 6vw, 42px)", fontWeight: 800, lineHeight: 1.2, marginBottom: 16 }}>
           {tr("Protect your", "Protege tu")}{" "}
-          <span style={{ background: "#ccd5fb", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #a78bfa, #ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             Instagram
           </span>
           <br />
@@ -74,7 +74,7 @@ export default function Up3() {
         </h1>
 
         {/* Subtitle */}
-        <p style={{ textAlign: "center", color: "#55617a", fontSize: 15, lineHeight: 1.6, marginBottom: 36 }}>
+        <p style={{ textAlign: "center", color: "rgba(255,255,255,0.55)", fontSize: 15, lineHeight: 1.6, marginBottom: 36 }}>
           {tr(
             "Instagram has been banning accounts for any reason — especially after a sudden spike in followers. One wrong move and your account is gone forever.",
             "Instagram ha estado suspendiendo cuentas por cualquier razón — especialmente tras un aumento repentino de seguidores. Un movimiento equivocado y tu cuenta desaparece para siempre.",
@@ -89,12 +89,12 @@ export default function Up3() {
             <div style={{ position: "relative" }}>
               {/* Phone frame */}
               <div style={{
-                background: "#eef1fe",
-                border: "2px solid rgba(179,41,30,0.4)",
+                background: "#1a1a2e",
+                border: "2px solid rgba(239,68,68,0.4)",
                 borderRadius: 24,
                 padding: 8,
                 width: 160,
-                boxShadow: "0 0 24px rgba(179,41,30,0.2)",
+                boxShadow: "0 0 24px rgba(239,68,68,0.2)",
               }}>
                 <img
                   src={banImg}
@@ -114,16 +114,16 @@ export default function Up3() {
                 <div style={{
                   fontSize: 64,
                   fontWeight: 900,
-                  color: "#b3291e",
-                  textShadow: "0 0 20px rgba(179,41,30,0.8)",
+                  color: "#ef4444",
+                  textShadow: "0 0 20px rgba(239,68,68,0.8)",
                   lineHeight: 1,
                 }}>✕</div>
               </div>
             </div>
             <span style={{
-              background: "rgba(179,41,30,0.15)",
-              border: "1px solid rgba(179,41,30,0.3)",
-              color: "#b3291e",
+              background: "rgba(239,68,68,0.15)",
+              border: "1px solid rgba(239,68,68,0.3)",
+              color: "#f87171",
               fontSize: 11,
               fontWeight: 700,
               padding: "4px 12px",
@@ -135,19 +135,19 @@ export default function Up3() {
           </div>
 
           {/* Arrow */}
-          <div style={{ fontSize: 28, color: "#646d7d", fontWeight: 300 }}>→</div>
+          <div style={{ fontSize: 28, color: "rgba(255,255,255,0.2)", fontWeight: 300 }}>→</div>
 
           {/* With protection */}
           <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 10 }}>
             <div style={{ position: "relative" }}>
               {/* Phone frame */}
               <div style={{
-                background: "#eef1fe",
-                border: "2px solid rgba(11,130,87,0.5)",
+                background: "#1a1a2e",
+                border: "2px solid rgba(16,185,129,0.5)",
                 borderRadius: 24,
                 padding: 8,
                 width: 160,
-                boxShadow: "0 0 24px rgba(11,130,87,0.2)",
+                boxShadow: "0 0 24px rgba(16,185,129,0.2)",
               }}>
                 <img
                   src={protectedImg}
@@ -157,9 +157,9 @@ export default function Up3() {
               </div>
             </div>
             <span style={{
-              background: "rgba(11,130,87,0.15)",
-              border: "1px solid rgba(11,130,87,0.3)",
-              color: "#0b8257",
+              background: "rgba(16,185,129,0.15)",
+              border: "1px solid rgba(16,185,129,0.3)",
+              color: "#34d399",
               fontSize: 11,
               fontWeight: 700,
               padding: "4px 12px",
@@ -173,13 +173,13 @@ export default function Up3() {
 
         {/* Risk warning card */}
         <div style={{
-          background: "rgba(179,41,30,0.07)",
-          border: "1px solid rgba(179,41,30,0.25)",
+          background: "rgba(239,68,68,0.07)",
+          border: "1px solid rgba(239,68,68,0.25)",
           borderRadius: 14,
           padding: "20px 24px",
           marginBottom: 16,
         }}>
-          <div style={{ color: "#b3291e", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
+          <div style={{ color: "#f87171", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
             ⚠️ {tr("What happens without protection", "Qué pasa sin protección")}
           </div>
           {[
@@ -188,8 +188,8 @@ export default function Up3() {
             tr("You lose all your posts, followers and years of work", "Pierdes todas tus publicaciones, seguidores y años de trabajo"),
             tr("No way to recover — Instagram rarely restores banned accounts", "Sin forma de recuperarla — Instagram rara vez restaura cuentas suspendidas"),
           ].map((item, i) => (
-            <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "#55617a" }}>
-              <span style={{ color: "#b3291e", flexShrink: 0, marginTop: 1 }}>✗</span>
+            <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
+              <span style={{ color: "#f87171", flexShrink: 0, marginTop: 1 }}>✗</span>
               {item}
             </div>
           ))}
@@ -197,13 +197,13 @@ export default function Up3() {
 
         {/* Protection benefits card */}
         <div style={{
-          background: "rgba(11,130,87,0.07)",
-          border: "1px solid rgba(11,130,87,0.25)",
+          background: "rgba(16,185,129,0.07)",
+          border: "1px solid rgba(16,185,129,0.25)",
           borderRadius: 14,
           padding: "20px 24px",
           marginBottom: 24,
         }}>
-          <div style={{ color: "#0b8257", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
+          <div style={{ color: "#34d399", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
             🛡️ {tr("What our protection does", "Qué hace nuestra protección")}
           </div>
           {[
@@ -212,8 +212,8 @@ export default function Up3() {
             tr("Your account stays under the radar — zero risk of ban", "Tu cuenta permanece bajo el radar — cero riesgo de suspensión"),
             tr("If anything happens, your order is re-delivered for free", "Si algo ocurre, tu pedido se re-entrega gratis"),
           ].map((item, i) => (
-            <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "#55617a" }}>
-              <span style={{ color: "#0b8257", flexShrink: 0, marginTop: 1 }}>✓</span>
+            <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
+              <span style={{ color: "#34d399", flexShrink: 0, marginTop: 1 }}>✓</span>
               {item}
             </div>
           ))}
@@ -221,20 +221,20 @@ export default function Up3() {
 
         {/* CTA card */}
         <div style={{
-          background: "rgba(35,64,224,0.1)",
-          border: "1px solid rgba(35,64,224,0.3)",
+          background: "rgba(139,92,246,0.1)",
+          border: "1px solid rgba(139,92,246,0.3)",
           borderRadius: 16,
           padding: "28px 24px",
           textAlign: "center",
         }}>
-          <div style={{ color: "#55617a", fontSize: 11, fontWeight: 700, letterSpacing: 1.2, marginBottom: 12 }}>
+          <div style={{ color: "rgba(255,255,255,0.5)", fontSize: 11, fontWeight: 700, letterSpacing: 1.2, marginBottom: 12 }}>
             🛡️ {tr("ACTIVATE ACCOUNT PROTECTION", "ACTIVAR PROTECCIÓN DE CUENTA")}
           </div>
 
           <div style={{
             fontSize: 52,
             fontWeight: 900,
-            background: "#ccd5fb",
+            background: "linear-gradient(90deg, #a78bfa, #ec4899)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             lineHeight: 1.1,
@@ -243,7 +243,7 @@ export default function Up3() {
             {PRICE}
           </div>
 
-          <div style={{ color: "#646d7d", fontSize: 13, marginBottom: 20 }}>
+          <div style={{ color: "rgba(255,255,255,0.4)", fontSize: 13, marginBottom: 20 }}>
             {tr("One-time · Covers your entire order", "Una sola vez · Cubre todo tu pedido")}
           </div>
 
@@ -252,7 +252,7 @@ export default function Up3() {
             onClick={() => { track("up3_accepted"); try { (window as { fbq?: (...args: unknown[]) => void }).fbq?.("track", "InitiateCheckout"); } catch { /* ignore */ } }}
             style={{
               display: "block",
-              background: "#2340e0",
+              background: "linear-gradient(90deg, #7c3aed, #ec4899)",
               color: "#fff",
               borderRadius: 12,
               padding: "18px 24px",
@@ -260,7 +260,7 @@ export default function Up3() {
               fontSize: 16,
               textDecoration: "none",
               letterSpacing: 0.5,
-              boxShadow: "0 4px 24px rgba(35,64,224,0.4)",
+              boxShadow: "0 4px 24px rgba(139,92,246,0.4)",
               transition: "opacity .2s",
               marginBottom: 12,
             }}
@@ -270,7 +270,7 @@ export default function Up3() {
             🛡️ {tr("PROTECT MY ACCOUNT", "PROTEGER MI CUENTA")} — {PRICE}
           </a>
 
-          <p style={{ color: "#646d7d", fontSize: 12, margin: 0 }}>
+          <p style={{ color: "rgba(255,255,255,0.3)", fontSize: 12, margin: 0 }}>
             🔒 {tr(
               "Instant activation · Your account stays safe · One-time payment",
               "Activación instantánea · Tu cuenta permanece segura · Pago único",
@@ -279,7 +279,7 @@ export default function Up3() {
         </div>
 
         {/* Footer */}
-        <p style={{ textAlign: "center", color: "#646d7d", fontSize: 12, marginTop: 32 }}>
+        <p style={{ textAlign: "center", color: "rgba(255,255,255,0.2)", fontSize: 12, marginTop: 32 }}>
           InstaPop · {tr("Account Protection · Available 24/7", "Protección de Cuenta · Disponible 24/7")}
         </p>
       </div>

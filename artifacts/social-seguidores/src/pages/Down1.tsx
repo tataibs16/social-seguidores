@@ -83,8 +83,8 @@ export default function Down1() {
         style={{
           ...pageStyles.topBar,
           background: isUrgent
-            ? "#b3291e"
-            : "#b3291e",
+            ? "linear-gradient(90deg,#dc2626,#991b1b)"
+            : "linear-gradient(90deg,#ef4444,#dc2626)",
           animation: isUrgent ? "down1Pulse 0.9s infinite" : "down1Pulse 1.6s infinite",
         }}
       >
@@ -117,7 +117,7 @@ export default function Down1() {
               "Account at real risk",
             ].map((line) => (
               <div key={line} style={pageStyles.bulletRowDanger}>
-                <span style={{ color: "#b3291e", flexShrink: 0 }}>✗</span>
+                <span style={{ color: "#ef4444", flexShrink: 0 }}>✗</span>
                 {line}
               </div>
             ))}
@@ -132,7 +132,7 @@ export default function Down1() {
               "Account stays safe",
             ].map((line) => (
               <div key={line} style={pageStyles.bulletRowSafe}>
-                <span style={{ color: "#0b8257", flexShrink: 0 }}>✓</span>
+                <span style={{ color: "#10b981", flexShrink: 0 }}>✓</span>
                 {line}
               </div>
             ))}
@@ -144,15 +144,15 @@ export default function Down1() {
           <div style={pageStyles.statsTitle}>📊 Stats from the last 7 days</div>
           <div style={pageStyles.statsRow}>
             <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#b3291e" }}>2,847</div>
+              <div style={{ ...pageStyles.statNum, color: "#ef4444" }}>2,847</div>
               <div style={pageStyles.statLabel}>shadowbanned without protection</div>
             </div>
             <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#b3291e" }}>187</div>
+              <div style={{ ...pageStyles.statNum, color: "#f97316" }}>187</div>
               <div style={pageStyles.statLabel}>permanently banned</div>
             </div>
             <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#0b8257" }}>99.3%</div>
+              <div style={{ ...pageStyles.statNum, color: "#10b981" }}>99.3%</div>
               <div style={pageStyles.statLabel}>protected = zero issues</div>
             </div>
           </div>
@@ -186,9 +186,9 @@ export default function Down1() {
               opacity: feedVisible ? 1 : 0,
             }}
           >
-            <span style={{ color: "#0b8257" }}>✅</span>
+            <span style={{ color: "#10b981" }}>✅</span>
             <strong style={{ color: "#fff" }}>{activity.name}</strong>
-            <span style={{ color: "#55617a" }}>
+            <span style={{ color: "rgba(255,255,255,0.55)" }}>
               from {activity.city} activated
             </span>
             <span style={pageStyles.feedTime}>· {fakeMinutesAgo} min ago</span>
@@ -353,7 +353,7 @@ export default function Down1() {
 const pageStyles: Record<string, React.CSSProperties> = {
   root: {
     minHeight: "100vh",
-    background: "#eef1fe",
+    background: "linear-gradient(135deg, #0F0820 0%, #1A0B2E 60%, #0F0820 100%)",
     fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
     color: "#fff",
     display: "flex",
@@ -381,13 +381,13 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   eyebrow: {
     display: "inline-block",
-    background: "rgba(138,82,7,0.12)",
-    border: "1px solid rgba(138,82,7,0.4)",
+    background: "rgba(249,115,22,0.12)",
+    border: "1px solid rgba(249,115,22,0.4)",
     borderRadius: 999,
     padding: "5px 16px",
     fontSize: 11,
     fontWeight: 800,
-    color: "#8a5207",
+    color: "#fdba74",
     letterSpacing: "0.07em",
     marginBottom: 14,
   },
@@ -399,13 +399,13 @@ const pageStyles: Record<string, React.CSSProperties> = {
     marginBottom: 12,
   },
   dangerText: {
-    background: "#b3291e",
+    background: "linear-gradient(90deg,#ef4444,#f97316)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
   },
   lede: {
     fontSize: 14,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.6)",
     lineHeight: 1.7,
     margin: 0,
   },
@@ -415,34 +415,34 @@ const pageStyles: Record<string, React.CSSProperties> = {
     gap: 12,
   },
   cardDanger: {
-    background: "rgba(179,41,30,0.07)",
-    border: "1px solid rgba(179,41,30,0.25)",
+    background: "rgba(239,68,68,0.07)",
+    border: "1px solid rgba(239,68,68,0.25)",
     borderRadius: 18,
     padding: "20px 18px",
   },
   cardSafe: {
-    background: "rgba(11,130,87,0.07)",
-    border: "1px solid rgba(11,130,87,0.25)",
+    background: "rgba(16,185,129,0.07)",
+    border: "1px solid rgba(16,185,129,0.25)",
     borderRadius: 18,
     padding: "20px 18px",
   },
   cardTitleDanger: {
     fontWeight: 900,
     fontSize: 13,
-    color: "#1e3ad6",
+    color: "#fca5a5",
     marginBottom: 14,
     letterSpacing: "0.04em",
   },
   cardTitleSafe: {
     fontWeight: 900,
     fontSize: 13,
-    color: "#0b7a52",
+    color: "#6ee7b7",
     marginBottom: 14,
     letterSpacing: "0.04em",
   },
   bulletRowDanger: {
     fontSize: 12.5,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.55)",
     marginBottom: 8,
     display: "flex",
     gap: 7,
@@ -450,15 +450,15 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   bulletRowSafe: {
     fontSize: 12.5,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.7)",
     marginBottom: 8,
     display: "flex",
     gap: 7,
     lineHeight: 1.5,
   },
   statsCard: {
-    background: "rgba(14,23,38,0.04)",
-    border: "1px solid rgba(14,23,38,0.07)",
+    background: "rgba(255,255,255,0.04)",
+    border: "1px solid rgba(255,255,255,0.08)",
     borderRadius: 18,
     padding: "20px 22px",
   },
@@ -466,7 +466,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontSize: 13,
     fontWeight: 800,
     letterSpacing: "0.05em",
-    color: "#55617a",
+    color: "rgba(255,255,255,0.65)",
     marginBottom: 14,
   },
   statsRow: {
@@ -478,7 +478,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     flex: "1 1 120px",
     textAlign: "center",
     background: "rgba(0,0,0,0.25)",
-    border: "1px solid rgba(14,23,38,0.04)",
+    border: "1px solid rgba(255,255,255,0.06)",
     borderRadius: 14,
     padding: "14px 8px",
   },
@@ -489,40 +489,40 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   statLabel: {
     fontSize: 11,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.45)",
     marginTop: 4,
     fontWeight: 600,
     lineHeight: 1.35,
   },
   howCard: {
-    background: "rgba(35,64,224,0.07)",
-    border: "1px solid rgba(35,64,224,0.25)",
+    background: "rgba(139,92,246,0.07)",
+    border: "1px solid rgba(139,92,246,0.25)",
     borderRadius: 18,
     padding: "20px 22px",
   },
   howTitle: {
     fontSize: 14,
     fontWeight: 900,
-    color: "#1e3ad6",
+    color: "#c4b5fd",
     marginBottom: 8,
   },
   howText: {
     fontSize: 13.5,
     lineHeight: 1.7,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.65)",
     margin: 0,
   },
   ctaCard: {
-    background: "rgba(14,23,38,0.04)",
-    border: "1px solid rgba(138,82,7,0.4)",
+    background: "rgba(255,255,255,0.04)",
+    border: "1px solid rgba(249,115,22,0.4)",
     borderRadius: 22,
     padding: "28px 24px",
     textAlign: "center",
-    boxShadow: "0 0 60px rgba(138,82,7,0.12)",
+    boxShadow: "0 0 60px rgba(249,115,22,0.12)",
   },
   ctaEyebrow: {
     fontSize: 12,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.4)",
     fontWeight: 800,
     letterSpacing: "0.06em",
     marginBottom: 12,
@@ -537,26 +537,26 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   priceOld: {
     fontSize: 22,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.35)",
     textDecoration: "line-through",
     fontWeight: 700,
   },
   priceArrow: {
     fontSize: 22,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.55)",
     fontWeight: 700,
   },
   priceNew: {
     fontSize: 52,
     fontWeight: 900,
-    background: "#b3291e",
+    background: "linear-gradient(90deg,#f97316,#ef4444)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     lineHeight: 1,
   },
   priceNote: {
     fontSize: 12,
-    color: "#8a5207",
+    color: "#fdba74",
     marginBottom: 16,
     fontWeight: 700,
   },
@@ -571,7 +571,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     flexWrap: "wrap" as const,
   },
   feedTime: {
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.35)",
     fontSize: 11,
   },
   ctaLink: {
@@ -580,26 +580,26 @@ const pageStyles: Record<string, React.CSSProperties> = {
     marginBottom: 10,
   },
   ctaButton: {
-    background: "#b3291e",
+    background: "linear-gradient(90deg,#f97316,#ef4444)",
     borderRadius: 16,
     padding: "20px 24px",
     fontSize: 17,
     fontWeight: 900,
     color: "#fff",
     cursor: "pointer",
-    boxShadow: "0 8px 30px rgba(179,41,30,0.45)",
+    boxShadow: "0 8px 30px rgba(239,68,68,0.45)",
     letterSpacing: "0.02em",
   },
   ctaSub: {
     fontSize: 12,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.35)",
     marginBottom: 18,
   },
   skipLink: {
     background: "transparent",
     border: "none",
     fontSize: 13,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.35)",
     fontWeight: 600,
     cursor: "pointer",
     fontFamily: "inherit",
@@ -610,7 +610,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   footer: {
     textAlign: "center",
     fontSize: 11,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.18)",
     marginTop: 8,
   },
   modalOverlay: {
@@ -626,19 +626,19 @@ const pageStyles: Record<string, React.CSSProperties> = {
     animation: "down1FadeIn 0.25s ease",
   },
   modalCard: {
-    background: "#eef1fe",
-    border: "1px solid rgba(179,41,30,0.4)",
+    background: "linear-gradient(160deg,#1A0B2E,#0F0820)",
+    border: "1px solid rgba(239,68,68,0.4)",
     borderRadius: 22,
     padding: "28px 26px",
     maxWidth: 440,
     width: "100%",
     color: "#fff",
     fontFamily: "'Plus Jakarta Sans', system-ui, sans-serif",
-    boxShadow: "0 20px 80px rgba(179,41,30,0.25)",
+    boxShadow: "0 20px 80px rgba(239,68,68,0.25)",
   },
   welcomeCard: {
-    border: "1px solid rgba(138,82,7,0.5)",
-    boxShadow: "0 20px 80px rgba(138,82,7,0.3)",
+    border: "1px solid rgba(249,115,22,0.5)",
+    boxShadow: "0 20px 80px rgba(249,115,22,0.3)",
     textAlign: "center",
   },
   welcomeEmoji: {
@@ -650,14 +650,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontWeight: 900,
     margin: 0,
     marginBottom: 12,
-    background: "#b3291e",
+    background: "linear-gradient(90deg,#f97316,#ef4444)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     lineHeight: 1.25,
   },
   welcomeText: {
     fontSize: 14,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.7)",
     margin: 0,
     marginBottom: 12,
   },
@@ -671,14 +671,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   welcomeExpire: {
     fontSize: 13,
-    color: "#8a5207",
+    color: "#fdba74",
     fontWeight: 700,
     margin: 0,
     marginBottom: 22,
   },
   welcomeBtn: {
     width: "100%",
-    background: "#b3291e",
+    background: "linear-gradient(90deg,#f97316,#ef4444)",
     border: "none",
     borderRadius: 14,
     padding: "18px",
@@ -687,7 +687,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     color: "#fff",
     cursor: "pointer",
     fontFamily: "inherit",
-    boxShadow: "0 8px 28px rgba(179,41,30,0.45)",
+    boxShadow: "0 8px 28px rgba(239,68,68,0.45)",
     letterSpacing: "0.02em",
   },
   modalTitle: {
@@ -695,12 +695,12 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontWeight: 900,
     margin: 0,
     marginBottom: 14,
-    color: "#1e3ad6",
+    color: "#fca5a5",
     lineHeight: 1.3,
   },
   modalLede: {
     fontSize: 14,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.7)",
     margin: 0,
     marginBottom: 14,
     lineHeight: 1.6,
@@ -714,11 +714,11 @@ const pageStyles: Record<string, React.CSSProperties> = {
     flexDirection: "column",
     gap: 8,
     fontSize: 13.5,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.75)",
   },
   modalPrimary: {
     width: "100%",
-    background: "#b3291e",
+    background: "linear-gradient(90deg,#f97316,#ef4444)",
     border: "none",
     borderRadius: 14,
     padding: "16px 18px",
@@ -728,14 +728,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
     cursor: "pointer",
     fontFamily: "inherit",
     marginBottom: 10,
-    boxShadow: "0 6px 24px rgba(179,41,30,0.45)",
+    boxShadow: "0 6px 24px rgba(239,68,68,0.45)",
   },
   modalSecondary: {
     width: "100%",
     background: "transparent",
     border: "none",
     fontSize: 12.5,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.4)",
     cursor: "pointer",
     fontFamily: "inherit",
     fontWeight: 600,

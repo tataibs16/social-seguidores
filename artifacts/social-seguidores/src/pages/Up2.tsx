@@ -24,11 +24,11 @@ export default function Up2() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#eef1fe", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{
-        background: "#2340e0",
+        background: "linear-gradient(90deg, #6d28d9, #7c3aed)",
         color: "#fff",
         textAlign: "center",
         padding: "10px 16px",
@@ -47,9 +47,9 @@ export default function Up2() {
         {/* Badge */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
           <span style={{
-            background: "rgba(35,64,224,0.15)",
-            border: "1px solid rgba(35,64,224,0.4)",
-            color: "#1e3ad6",
+            background: "rgba(139,92,246,0.15)",
+            border: "1px solid rgba(139,92,246,0.4)",
+            color: "#a78bfa",
             borderRadius: 20,
             padding: "5px 14px",
             fontSize: 12,
@@ -63,18 +63,18 @@ export default function Up2() {
         {/* Title */}
         <h1 style={{ textAlign: "center", fontSize: "clamp(28px, 6vw, 42px)", fontWeight: 800, lineHeight: 1.2, marginBottom: 16 }}>
           {tr("Confirm your", "Confirma que tu")}{" "}
-          <span style={{ background: "#ccd5fb", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #a78bfa, #ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             Instagram
           </span>
           <br />
           {tr("is really", "realmente es")}{" "}
-          <span style={{ background: "#2340e0", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #ec4899, #f97316)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             {tr("yours", "tuyo")}
           </span>
         </h1>
 
         {/* Subtitle */}
-        <p style={{ textAlign: "center", color: "#55617a", fontSize: 15, lineHeight: 1.6, marginBottom: 32 }}>
+        <p style={{ textAlign: "center", color: "rgba(255,255,255,0.55)", fontSize: 15, lineHeight: 1.6, marginBottom: 32 }}>
           {tr(
             "Many people were entering other people's Instagram accounts. To protect every customer, we now require a quick ownership check.",
             "Muchas personas estaban ingresando cuentas de Instagram ajenas. Para proteger a cada cliente, ahora requerimos una verificación rápida de propiedad.",
@@ -83,24 +83,24 @@ export default function Up2() {
 
         {/* Refundable fee card */}
         <div style={{
-          background: "rgba(11,130,87,0.07)",
-          border: "1px solid rgba(11,130,87,0.3)",
+          background: "rgba(16,185,129,0.07)",
+          border: "1px solid rgba(16,185,129,0.3)",
           borderRadius: 14,
           padding: "20px 24px",
           marginBottom: 20,
           textAlign: "center",
         }}>
-          <div style={{ color: "#0b8257", fontWeight: 700, fontSize: 15, marginBottom: 8 }}>
+          <div style={{ color: "#34d399", fontWeight: 700, fontSize: 15, marginBottom: 8 }}>
             💚 {tr("100% Refundable Verification Fee", "Tarifa de Verificación 100% Reembolsable")}
           </div>
-          <p style={{ color: "#55617a", fontSize: 14, lineHeight: 1.6, margin: 0 }}>
+          <p style={{ color: "rgba(255,255,255,0.65)", fontSize: 14, lineHeight: 1.6, margin: 0 }}>
             {tr("We charge a", "Cobramos una tarifa de")}{" "}
             <strong style={{ color: "#fff" }}>$29.90</strong>{" "}
             {tr(
               "fee to confirm the account belongs to you — and the full amount is",
               "para confirmar que la cuenta te pertenece — y el monto total es",
             )}{" "}
-            <strong style={{ color: "#0b8257" }}>
+            <strong style={{ color: "#34d399" }}>
               {tr("credited back to your account", "acreditado de vuelta en tu cuenta")}
             </strong>{" "}
             {tr("the moment ownership is confirmed.", "en el momento en que se confirma la propiedad.")}
@@ -111,12 +111,12 @@ export default function Up2() {
         <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 12, marginBottom: 20 }}>
           {/* Without verification */}
           <div style={{
-            background: "rgba(179,41,30,0.07)",
-            border: "1px solid rgba(179,41,30,0.25)",
+            background: "rgba(239,68,68,0.07)",
+            border: "1px solid rgba(239,68,68,0.25)",
             borderRadius: 14,
             padding: "18px 16px",
           }}>
-            <div style={{ color: "#b3291e", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
+            <div style={{ color: "#f87171", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
               ✗ {tr("WITHOUT VERIFICATION", "SIN VERIFICACIÓN")}
             </div>
             {[
@@ -126,8 +126,8 @@ export default function Up2() {
               tr("Refunds and refills become impossible", "Reembolsos y recargas se vuelven imposibles"),
               tr("Real owners get scammed by strangers", "Los dueños reales son estafados por extraños"),
             ].map((item, i) => (
-              <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "#55617a" }}>
-                <span style={{ color: "#b3291e", flexShrink: 0 }}>✗</span>
+              <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
+                <span style={{ color: "#f87171", flexShrink: 0 }}>✗</span>
                 {item}
               </div>
             ))}
@@ -135,12 +135,12 @@ export default function Up2() {
 
           {/* With verification */}
           <div style={{
-            background: "rgba(11,130,87,0.07)",
-            border: "1px solid rgba(11,130,87,0.25)",
+            background: "rgba(16,185,129,0.07)",
+            border: "1px solid rgba(16,185,129,0.25)",
             borderRadius: 14,
             padding: "18px 16px",
           }}>
-            <div style={{ color: "#0b8257", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
+            <div style={{ color: "#34d399", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
               ✓ {tr("WITH VERIFICATION", "CON VERIFICACIÓN")}
             </div>
             {[
@@ -150,8 +150,8 @@ export default function Up2() {
               tr("Order is locked to you only", "El pedido está bloqueado solo para ti"),
               tr("$29.90 returned right after confirmation", "$29.90 devuelto justo después de la confirmación"),
             ].map((item, i) => (
-              <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "#55617a" }}>
-                <span style={{ color: "#0b8257", flexShrink: 0 }}>✓</span>
+              <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
+                <span style={{ color: "#34d399", flexShrink: 0 }}>✓</span>
                 {item}
               </div>
             ))}
@@ -160,16 +160,16 @@ export default function Up2() {
 
         {/* How it works */}
         <div style={{
-          background: "rgba(35,64,224,0.08)",
-          border: "1px solid rgba(35,64,224,0.2)",
+          background: "rgba(99,102,241,0.08)",
+          border: "1px solid rgba(99,102,241,0.2)",
           borderRadius: 14,
           padding: "20px 24px",
           marginBottom: 28,
         }}>
-          <div style={{ color: "#1e3ad6", fontWeight: 700, fontSize: 14, marginBottom: 10 }}>
+          <div style={{ color: "#818cf8", fontWeight: 700, fontSize: 14, marginBottom: 10 }}>
             🔵 {tr("How verification works", "Cómo funciona la verificación")}
           </div>
-          <p style={{ color: "#55617a", fontSize: 14, lineHeight: 1.7, margin: 0 }}>
+          <p style={{ color: "rgba(255,255,255,0.6)", fontSize: 14, lineHeight: 1.7, margin: 0 }}>
             {tr(
               "We charge a small",
               "Cobramos una pequeña tarifa de",
@@ -189,20 +189,20 @@ export default function Up2() {
 
         {/* CTA card */}
         <div style={{
-          background: "rgba(35,64,224,0.1)",
-          border: "1px solid rgba(35,64,224,0.3)",
+          background: "rgba(139,92,246,0.1)",
+          border: "1px solid rgba(139,92,246,0.3)",
           borderRadius: 16,
           padding: "28px 24px",
           textAlign: "center",
         }}>
-          <div style={{ color: "#55617a", fontSize: 11, fontWeight: 700, letterSpacing: 1.2, marginBottom: 12 }}>
+          <div style={{ color: "rgba(255,255,255,0.5)", fontSize: 11, fontWeight: 700, letterSpacing: 1.2, marginBottom: 12 }}>
             🔒 {tr("CONFIRM INSTAGRAM OWNERSHIP", "CONFIRMAR PROPIEDAD DE INSTAGRAM")}
           </div>
 
           <div style={{
             fontSize: 52,
             fontWeight: 900,
-            background: "#ccd5fb",
+            background: "linear-gradient(90deg, #a78bfa, #ec4899)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             lineHeight: 1.1,
@@ -211,7 +211,7 @@ export default function Up2() {
             $29.90
           </div>
 
-          <div style={{ color: "#0b8257", fontSize: 13, fontWeight: 600, marginBottom: 20 }}>
+          <div style={{ color: "#34d399", fontSize: 13, fontWeight: 600, marginBottom: 20 }}>
             ✅ {tr("100% refunded after confirmation", "100% reembolsado tras la confirmación")}
           </div>
 
@@ -220,7 +220,7 @@ export default function Up2() {
             onClick={() => { track("up2_accepted"); try { (window as { fbq?: (...args: unknown[]) => void }).fbq?.("track", "InitiateCheckout"); } catch { /* ignore */ } }}
             style={{
               display: "block",
-              background: "#2340e0",
+              background: "linear-gradient(90deg, #7c3aed, #ec4899)",
               color: "#fff",
               borderRadius: 12,
               padding: "18px 24px",
@@ -228,7 +228,7 @@ export default function Up2() {
               fontSize: 16,
               textDecoration: "none",
               letterSpacing: 0.5,
-              boxShadow: "0 4px 24px rgba(35,64,224,0.4)",
+              boxShadow: "0 4px 24px rgba(139,92,246,0.4)",
               transition: "opacity .2s",
               marginBottom: 12,
             }}
@@ -238,7 +238,7 @@ export default function Up2() {
             🔒 {tr("CONFIRM MY INSTAGRAM — $29.90", "CONFIRMAR MI INSTAGRAM — $29.90")}
           </a>
 
-          <p style={{ color: "#646d7d", fontSize: 12, margin: 0 }}>
+          <p style={{ color: "rgba(255,255,255,0.35)", fontSize: 12, margin: 0 }}>
             ✅ {tr(
               "Fully refundable · Instant verification · Order released right after",
               "Totalmente reembolsable · Verificación instantánea · Pedido liberado justo después",
@@ -247,7 +247,7 @@ export default function Up2() {
         </div>
 
         {/* Footer */}
-        <p style={{ textAlign: "center", color: "#646d7d", fontSize: 12, marginTop: 32 }}>
+        <p style={{ textAlign: "center", color: "rgba(255,255,255,0.2)", fontSize: 12, marginTop: 32 }}>
           InstaPop · {tr("Account Verification · Available 24/7", "Verificación de Cuenta · Disponible 24/7")}
         </p>
       </div>

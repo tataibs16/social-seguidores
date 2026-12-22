@@ -5,24 +5,24 @@ import { track } from "../lib/tracking";
 type Plan = (typeof plans)[number];
 
 const COLORS = {
-  bgTop: "#eef1fe",
-  bgBottom: "#eef1fe",
-  card: "rgba(14,23,38,0.04)",
-  cardBorder: "rgba(35,64,224,0.18)",
+  bgTop: "#0F0820",
+  bgBottom: "#1A0B2E",
+  card: "rgba(255,255,255,0.04)",
+  cardBorder: "rgba(168,85,247,0.18)",
   text: "#FFFFFF",
-  textMuted: "rgba(14,23,38,0.14)",
-  textDim: "rgba(14,23,38,0.14)",
-  orange: "#b3291e",
-  violet: "#ccd5fb",
-  pink: "#2340e0",
-  green: "#0b8257",
-  gold: "#8a5207",
+  textMuted: "rgba(255,255,255,0.65)",
+  textDim: "rgba(255,255,255,0.45)",
+  orange: "#F97316",
+  violet: "#A855F7",
+  pink: "#EC4899",
+  green: "#22C55E",
+  gold: "#FACC15",
 };
 
 const GRAD_BTN =
-  "#ccd5fb";
+  "linear-gradient(90deg, #A855F7 0%, #EC4899 50%, #F97316 100%)";
 const GRAD_TEXT =
-  "#ccd5fb";
+  "linear-gradient(90deg, #C084FC 0%, #F472B6 45%, #FB923C 100%)";
 
 const FONT_STACK =
   '"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
@@ -94,7 +94,7 @@ const TESTIMONIALS = [
     text:
       "I went from 487 to 2,500 followers in less than 2 days. The method just works.",
     initials: "SK",
-    color: "#2340e0",
+    color: "#EC4899",
   },
   {
     name: "Marcus J.",
@@ -102,7 +102,7 @@ const TESTIMONIALS = [
     text:
       "Best investment I ever made for my Instagram. Wish I had this 2 years ago.",
     initials: "MJ",
-    color: "#1e3ad6",
+    color: "#A855F7",
   },
   {
     name: "Amanda R.",
@@ -110,7 +110,7 @@ const TESTIMONIALS = [
     text:
       "Finally something that delivers what it promises. Highly recommended.",
     initials: "AR",
-    color: "#b3291e",
+    color: "#F97316",
   },
 ];
 
@@ -571,12 +571,12 @@ const pageStyles: Record<string, React.CSSProperties> = {
     gap: 10,
     flexWrap: "wrap",
     padding: "10px 16px",
-    background: "#b3291e",
-    color: "#8a5207",
+    background: "linear-gradient(90deg, #B91C1C 0%, #F97316 100%)",
+    color: "#FFF8EB",
     fontSize: 14,
     fontWeight: 600,
     letterSpacing: 0.2,
-    boxShadow: "0 4px 18px rgba(138,82,7,0.35)",
+    boxShadow: "0 4px 18px rgba(249,115,22,0.35)",
   },
   countdownPill: {
     background: "rgba(0,0,0,0.32)",
@@ -607,8 +607,8 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontSize: 12,
     fontWeight: 800,
     letterSpacing: 1.4,
-    background: "rgba(138,82,7,0.10)",
-    border: "1px solid rgba(138,82,7,0.35)",
+    background: "rgba(249,115,22,0.10)",
+    border: "1px solid rgba(249,115,22,0.35)",
     padding: "6px 12px",
     borderRadius: 999,
     marginBottom: 22,
@@ -645,11 +645,11 @@ const pageStyles: Record<string, React.CSSProperties> = {
     alignItems: "center",
     gap: 8,
     padding: "8px 14px",
-    background: "rgba(11,130,87,0.10)",
-    border: "1px solid rgba(11,130,87,0.30)",
+    background: "rgba(34,197,94,0.10)",
+    border: "1px solid rgba(34,197,94,0.30)",
     borderRadius: 999,
     fontSize: 13,
-    color: "#0b7a52",
+    color: "#A7F3D0",
     fontWeight: 500,
   },
   liveDot: {
@@ -657,14 +657,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
     height: 8,
     borderRadius: "50%",
     background: COLORS.green,
-    boxShadow: "0 0 0 4px rgba(11,130,87,0.20)",
+    boxShadow: "0 0 0 4px rgba(34,197,94,0.20)",
     animation: "pulse 1.6s infinite",
   },
   salesLetter: {
     margin: "16px 0 36px",
     padding: "26px 22px",
     background:
-      "rgba(35,64,224,0.08)",
+      "linear-gradient(180deg, rgba(168,85,247,0.08) 0%, rgba(15,8,32,0.55) 100%)",
     border: `1px solid ${COLORS.cardBorder}`,
     borderRadius: 18,
   },
@@ -682,7 +682,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   salesLetterLead: {
     fontSize: 16,
     lineHeight: 1.6,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.88)",
     margin: "0 0 16px",
   },
   salesLetterBody: {
@@ -715,7 +715,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontSize: 16,
     fontWeight: 800,
     marginBottom: 10,
-    boxShadow: "0 6px 18px rgba(35,64,224,0.45)",
+    boxShadow: "0 6px 18px rgba(168,85,247,0.45)",
   },
   stepHeading: {
     fontSize: 17,
@@ -779,7 +779,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     gap: 18,
     alignItems: "flex-start",
     background:
-      "rgba(35,64,224,0.10)",
+      "linear-gradient(135deg, rgba(168,85,247,0.10) 0%, rgba(236,72,153,0.06) 100%)",
     border: `1px solid ${COLORS.cardBorder}`,
     borderRadius: 18,
     padding: 22,
@@ -812,7 +812,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   mentorQuote: {
     fontSize: 15,
     lineHeight: 1.55,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.82)",
     fontStyle: "italic",
     margin: 0,
   },
@@ -836,7 +836,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   testimonialText: {
     fontSize: 15,
     lineHeight: 1.55,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.88)",
     margin: "0 0 14px",
   },
   testimonialAuthor: {
@@ -901,10 +901,10 @@ const pageStyles: Record<string, React.CSSProperties> = {
     padding: "26px 22px",
     margin: "36px 0",
     background:
-      "rgba(35,64,224,0.12)",
-    border: "1.5px solid rgba(35,64,224,0.45)",
+      "linear-gradient(180deg, rgba(168,85,247,0.12) 0%, rgba(15,8,32,0.65) 100%)",
+    border: "1.5px solid rgba(236,72,153,0.45)",
     boxShadow:
-      "0 30px 90px -30px rgba(35,64,224,0.55), inset 0 1px 0 rgba(14,23,38,0.07)",
+      "0 30px 90px -30px rgba(168,85,247,0.55), inset 0 1px 0 rgba(255,255,255,0.08)",
     position: "relative",
   },
   offerCardPrimary: {},
@@ -913,7 +913,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   offerRibbon: {
     display: "inline-block",
-    background: "#b3291e",
+    background: "linear-gradient(90deg, #F97316 0%, #DC2626 100%)",
     color: "#FFF",
     padding: "6px 14px",
     borderRadius: 999,
@@ -965,7 +965,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   offerListItem: {
     fontSize: 15,
-    color: "#55617a",
+    color: "rgba(255,255,255,0.88)",
     fontWeight: 500,
   },
   ctaButton: {
@@ -982,7 +982,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     letterSpacing: 0.4,
     cursor: "pointer",
     boxShadow:
-      "0 18px 40px -10px rgba(35,64,224,0.55), 0 4px 12px rgba(35,64,224,0.35)",
+      "0 18px 40px -10px rgba(236,72,153,0.55), 0 4px 12px rgba(168,85,247,0.35)",
     transition: "transform 0.15s ease, box-shadow 0.15s ease",
   },
   trustRow: {
@@ -1036,7 +1036,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   footer: {
     marginTop: 48,
     paddingTop: 24,
-    borderTop: "1px solid rgba(14,23,38,0.07)",
+    borderTop: "1px solid rgba(255,255,255,0.08)",
     textAlign: "center",
   },
   disclaimer: {
@@ -1048,7 +1048,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   poweredBy: {
     fontSize: 11,
-    color: "#646d7d",
+    color: "rgba(255,255,255,0.30)",
     letterSpacing: 1.4,
     fontWeight: 600,
     textTransform: "uppercase",
