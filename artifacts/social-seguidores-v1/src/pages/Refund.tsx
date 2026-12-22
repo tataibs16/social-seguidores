@@ -131,11 +131,11 @@ export default function Refund() {
   const ig = instagram.trim().replace(/^@/, "");
 
   return (
-    <div style={S.page}>
+    <div className="flash flash-page" style={S.page}>
       <div style={S.wrap}>
 
         <div style={{ textAlign: "center", marginBottom: 4 }}>
-          <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 54, width: "auto", display: "inline-block" }} />
+          <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
           <p style={{ fontSize: 12, color: "rgba(255,255,255,0.3)", marginTop: 5, letterSpacing: "0.03em" }}>
             {t("Refund Center · 24/7 Support", "Centro de Reembolsos · Soporte 24/7")}
           </p>

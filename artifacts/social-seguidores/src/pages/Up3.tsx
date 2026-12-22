@@ -3,8 +3,6 @@ import { track } from "../lib/tracking";
 import { usePageTracking } from "../hooks/use-page-tracking";
 import { upsellCheckoutUrl } from "../lib/utm-storage";
 import { detectAndSetLang, t as tr } from "../lib/lang";
-import banImg from "@assets/528898_fc6f3fd942f3416dad318826f17fad36~mv2_1777669720008.avif";
-import protectedImg from "@assets/images_1777670723391.png";
 
 const YES_LINK = "https://go.centerpag.com/PPU38CQBBMG";
 const PRICE = "$29.90";
@@ -27,7 +25,7 @@ export default function Up3() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{
@@ -96,11 +94,7 @@ export default function Up3() {
                 width: 160,
                 boxShadow: "0 0 24px rgba(239,68,68,0.2)",
               }}>
-                <img
-                  src={banImg}
-                  alt="Instagram ban screen"
-                  style={{ width: "100%", borderRadius: 18, display: "block", filter: "brightness(0.7)" }}
-                />
+                <div className="flash-illustration" aria-hidden="true" />
               </div>
               {/* Big X overlay */}
               <div style={{
@@ -149,11 +143,7 @@ export default function Up3() {
                 width: 160,
                 boxShadow: "0 0 24px rgba(16,185,129,0.2)",
               }}>
-                <img
-                  src={protectedImg}
-                  alt="Instagram Advanced Protection"
-                  style={{ width: "100%", borderRadius: 18, display: "block" }}
-                />
+                <div className="flash-illustration flash-illustration--star" aria-hidden="true" />
               </div>
             </div>
             <span style={{
@@ -280,7 +270,7 @@ export default function Up3() {
 
         {/* Footer */}
         <p style={{ textAlign: "center", color: "rgba(255,255,255,0.2)", fontSize: 12, marginTop: 32 }}>
-          InstaPop · {tr("Account Protection · Available 24/7", "Protección de Cuenta · Disponible 24/7")}
+          Insta Flash · {tr("Account Protection · Available 24/7", "Protección de Cuenta · Disponible 24/7")}
         </p>
       </div>
     </div>

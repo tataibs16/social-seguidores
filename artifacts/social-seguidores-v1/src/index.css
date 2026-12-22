@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../../flash-ui/theme.css";
 
 /* Self-hosted fonts — eliminates Google Fonts round trips */
 @font-face {

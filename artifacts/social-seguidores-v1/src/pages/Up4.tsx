@@ -25,7 +25,7 @@ export default function Up4() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top urgency banner */}
       <div style={{

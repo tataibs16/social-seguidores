@@ -409,7 +409,7 @@ export default function Upsell02() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "var(--dark)", fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" }}>
+    <div className="flash flash-page" style={{ minHeight: "100vh", background: "var(--dark)", fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif" }}>
       <style>{`
         @keyframes u2PopIn {
           from { opacity: 0; transform: scale(0.72); }
@@ -464,7 +464,7 @@ export default function Upsell02() {
 
         <div style={{ textAlign: "center", marginBottom: "52px" }}>
           <div style={{ marginBottom: "16px" }}>
-            <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 56, width: "auto", display: "inline-block" }} />
+            <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
           </div>
 
           <div style={{

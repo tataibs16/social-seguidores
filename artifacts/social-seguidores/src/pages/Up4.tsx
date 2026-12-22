@@ -25,7 +25,7 @@ export default function Up4() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top urgency banner */}
       <div style={{
@@ -266,7 +266,7 @@ export default function Up4() {
 
         {/* Footer */}
         <p style={{ textAlign: "center", color: "rgba(255,255,255,0.15)", fontSize: 11, marginTop: 32 }}>
-          InstaPop · {tr("Follower Retention Guarantee · 30-day coverage", "Garantía de Retención · Cobertura de 30 días")}
+          Insta Flash · {tr("Follower Retention Guarantee · 30-day coverage", "Garantía de Retención · Cobertura de 30 días")}
         </p>
 
       </div>

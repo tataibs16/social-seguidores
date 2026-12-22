@@ -24,7 +24,7 @@ export default function Up2() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{

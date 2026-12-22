@@ -79,7 +79,7 @@ export default function Up1() {
   const fakeMinutesAgo = ((feedIdx * 7 + 2) % 9) + 1;
 
   return (
-    <div style={pageStyles.root}>
+    <div className="flash flash-page" style={pageStyles.root}>
       {/* TOP DANGER BAR */}
       <div
         style={{

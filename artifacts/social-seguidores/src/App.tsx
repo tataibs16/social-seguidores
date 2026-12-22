@@ -700,7 +700,7 @@ const IG_POSTS = [
   { img: "https://picsum.photos/seed/igp8/200/200", likes: "890" },
   { img: "https://picsum.photos/seed/igp9/200/200", likes: "1.5k" },
 ];
-const IG_STORIES = ["✈️ Viagem", "🍕 Food", "💪 Gym", "📸 Fotos", "🎉 Vida"];
+const IG_STORIES = ["✈️ Travel", "🍕 Food", "💪 Gym", "📸 Photos", "🎉 Life"];
 
 function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: { onDone: (ctx: UserCtx) => void; initialStep?: 1 | 2; initialSelectedCard?: "aleatorio" | "nichado" | null; hideBack?: boolean; geo: UserGeo }) {
   const [, setQuizLocation] = useUtmLocation();
@@ -832,7 +832,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
   };
 
   return (
-    <div className={`intro-quiz${hiding ? " hiding" : ""}`}>
+    <div className={`flash intro-quiz${hiding ? " hiding" : ""}`}>
       <div className="intro-quiz__bg">
         <div className="intro-quiz__orb intro-quiz__orb--1" />
         <div className="intro-quiz__orb intro-quiz__orb--2" />
@@ -879,15 +879,15 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
       <div className="intro-quiz__wrapper">
         <div className="intro-quiz__header">
           <div className="intro-quiz__logo">
-            <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 46, width: "auto", display: "block" }} />
+            <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
           </div>
-          <div className="intro-quiz__trust-badge">🔒 {tr("100% Safe · No password · Real followers", "100% Seguro · Sin contraseña · Seguidores reales")}</div>
+          <div className="intro-quiz__trust-badge">🔒 {tr("No password required", "Sin contraseña")}</div>
         </div>
 
         {quizStep === 1 ? (
           <div className="intro-quiz__content">
             <div className="intro-quiz__headline">
-              <div className="intro-quiz__eyebrow">🚀 {tr("Over 50,000 happy customers worldwide", "Más de 50,000 clientes satisfechos en todo el mundo")}</div>
+              <div className="intro-quiz__eyebrow">{tr("Profile preview", "Vista previa del perfil")}</div>
               <h1 className="intro-quiz__big-title">
                 {tr("Watch your Instagram", "Haz explotar tu")}<br />
                 <span className="intro-quiz__gradient-text">{tr("explode with followers", "Instagram con seguidores")}</span>
@@ -898,11 +898,12 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
             {/* Realistic Instagram Profile */}
             <div className="ig-sim">
               <div className="ig-sim__phone-wrap">
+                <div className="flash-art" aria-hidden="true"><i /></div>
                 <div className="ig-sim__notif ig-sim__notif--a">
                   <span>👥</span>
                   <div>
                     <strong>+{Math.floor((counter - 1243) / 10) * 10} {tr("new followers", "nuevos seguidores")}</strong>
-                    <span>{tr("right now", "ahora mismo")}</span>
+                    <span>{tr("Preview", "Vista previa")}</span>
                   </div>
                 </div>
                 <div className="ig-sim__notif ig-sim__notif--b">
@@ -980,7 +981,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
                     {IG_STORIES.map((s, i) => (
                       <div key={i} className="ig-sim__story">
                         <div className="ig-sim__story-ring">
-                          <div className="ig-sim__story-thumb">{s[0]}</div>
+                          <div className="ig-sim__story-thumb">{Array.from(s)[0]}</div>
                         </div>
                         <span className="ig-sim__story-label">{s.split(" ")[1]}</span>
                       </div>
@@ -1025,7 +1026,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
               <div className="ig-sim__counter-bar">
                 <div className="ig-sim__counter-icon">📈</div>
                 <div className="ig-sim__counter-info">
-                  <span className="ig-sim__counter-label">{tr("Followers growing in real time", "Seguidores creciendo en tiempo real")}</span>
+                  <span className="ig-sim__counter-label">{tr("Simulated profile preview", "Vista previa simulada")}</span>
                   <div className="ig-sim__counter-track">
                     <div
                       className="ig-sim__counter-fill"
@@ -1641,6 +1642,7 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
         )}
         {step === 2 && (
           <div className="modal__step modal__step--compact">
+            <h2 className="flash-checkout">{tr("Checkout", "Pago")}</h2>
             {/* Compact profile row — avatar + name + ✓ + @ · followers in a
                 single ~60px-tall row so the email field stays above the fold
                 on iPhone SE/13 mini. The full follower-sim card was removed
@@ -1758,7 +1760,7 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
                 { icon: "🔒", title: "No password", sub: "needed" },
                 { icon: "🛡️", title: "30-day", sub: "Refill" },
               ].map((item) => (
-                <div key={item.title} style={{ flex: 1, background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 10, padding: "6px 4px", textAlign: "center" }}>
+                <div key={item.title} className="flash-detail" style={{ flex: 1, background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 10, padding: "6px 4px", textAlign: "center" }}>
                   <div style={{ fontSize: 16, lineHeight: 1, marginBottom: 3 }}>{item.icon}</div>
                   <div style={{ fontSize: 11, fontWeight: 700, color: "#fff", lineHeight: 1.2, whiteSpace: "nowrap" }}>{item.title}</div>
                   <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)", lineHeight: 1.2 }}>{item.sub}</div>
@@ -2137,13 +2139,12 @@ function Header({ onBack }: { onBack?: () => void }) {
             </button>
           )}
           <a href="#" className="logo" style={{ padding: 0, background: "none" }}>
-            <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 44, width: "auto", display: "block" }} />
+            <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
           </a>
         </div>
         <nav className="nav">
           <a href="#como-funciona" className="nav__link" onClick={(e) => smoothScroll(e, "#como-funciona")}>How It Works</a>
           <a href="#planos" className="nav__link" onClick={(e) => smoothScroll(e, "#planos")}>Plans</a>
-          <a href="#depoimentos" className="nav__link" onClick={(e) => smoothScroll(e, "#depoimentos")}>Testimonials</a>
           <a href="#faq" className="nav__link" onClick={(e) => smoothScroll(e, "#faq")}>FAQ</a>
         </nav>
         <a href="#planos" className="btn btn--sm btn--white" onClick={(e) => smoothScroll(e, "#planos")}>See Plans</a>
@@ -2154,7 +2155,6 @@ function Header({ onBack }: { onBack?: () => void }) {
       <div className={`mobile-nav${menuOpen ? " open" : ""}`}>
         <a href="#como-funciona" className="mobile-nav__link" onClick={(e) => smoothScroll(e, "#como-funciona")}>How It Works</a>
         <a href="#planos" className="mobile-nav__link" onClick={(e) => smoothScroll(e, "#planos")}>Plans</a>
-        <a href="#depoimentos" className="mobile-nav__link" onClick={(e) => smoothScroll(e, "#depoimentos")}>Testimonials</a>
         <a href="#faq" className="mobile-nav__link" onClick={(e) => smoothScroll(e, "#faq")}>FAQ</a>
       </div>
     </header>
@@ -2286,7 +2286,7 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 No bots. No fakes. Real followers delivered in up to 24h. Your profile will look <strong>bigger, more credible</strong> and attract <strong>far more visitors</strong> — starting today.
               </p>
 
-              {/* Meta Ads vs InstaPop comparison */}
+              {/* Meta Ads vs Insta Flash comparison */}
               <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 14, padding: "16px 20px", margin: "20px 0" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
                   <span style={{ fontSize: 18 }}>⚡</span>
@@ -2296,7 +2296,7 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
                   <span style={{ fontSize: 18 }}>✨</span>
-                  <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>InstaPop:</strong></span>
+                  <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>Insta Flash:</strong></span>
                   <span style={{ color: "#a78bfa", fontWeight: 800, fontSize: 16 }}>$39.90</span>
                   <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
@@ -2319,18 +2319,12 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 <span>⚡ {tr("24h delivery", "Entrega 24h")}</span>
               </div>
               <div style={{ textAlign: "center", marginTop: 8, fontSize: 12, color: "rgba(255,255,255,0.4)" }}>
-                ⭐⭐⭐⭐⭐ 4.9/5 · {tr("Over 50,000 creators trust InstaPop", "Más de 50,000 creadores confían en InstaPop")}
               </div>
             </>
           ) : (
             <>
               {/* Live pill */}
-              <div className="hero__live-pill" style={{ display: "flex", justifyContent: "center", marginBottom: 16 }}>
-                <span style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 20, padding: "5px 14px", fontSize: 13, color: "rgba(255,255,255,0.75)" }}>
-                  <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#ef4444", flexShrink: 0, boxShadow: "0 0 6px #ef4444", display: "inline-block" }} />
-                  <strong style={{ color: "#fff" }}>247 creators</strong>&nbsp;are growing right now
-                </span>
-              </div>
+
 
               {/* Green smaller badge */}
               <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#34d399", fontWeight: 600, marginBottom: 16 }}>
@@ -2364,7 +2358,7 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 <strong>{tr("far more visitors", "muchos más visitantes")}</strong> — {tr("starting today.", "comenzando hoy.")}
               </p>
 
-              {/* Meta Ads vs InstaPop comparison */}
+              {/* Meta Ads vs Insta Flash comparison */}
               <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 14, padding: "16px 20px", margin: "20px 0" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
                   <span style={{ fontSize: 18 }}>⚡</span>
@@ -2374,7 +2368,7 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
                   <span style={{ fontSize: 18 }}>✨</span>
-                  <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>InstaPop:</strong></span>
+                  <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>Insta Flash:</strong></span>
                   <span style={{ color: "#a78bfa", fontWeight: 800, fontSize: 16 }}>$39.90</span>
                   <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
@@ -2397,7 +2391,6 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 <span>⚡ {tr("24h delivery", "Entrega 24h")}</span>
               </div>
               <div style={{ textAlign: "center", marginTop: 8, fontSize: 12, color: "rgba(255,255,255,0.4)" }}>
-                ⭐⭐⭐⭐⭐ 4.9/5 · {tr("Over 50,000 creators trust InstaPop", "Más de 50,000 creadores confían en InstaPop")}
               </div>
             </>
           )}
@@ -2405,7 +2398,7 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
         </div>
 
         <div className="hero__visual">
-          <div className="phone-mockup">
+          <div className="phone-mockup"><span className="flash-preview">{tr("Preview", "Vista previa")}</span>
             <div className="phone__screen">
               <div className="phone__profile">
                 {profile ? (
@@ -2585,7 +2578,6 @@ function Plans({ onOpen, ctx, plans: activePlans }: { onOpen: (i: number) => voi
           )}
         </div>
 
-        <LiveOrderCounter />
         <MetaAdsComparison ctx={ctx} />
 
         <div id="planos-grid" />
@@ -2676,7 +2668,7 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
       style={{
         transitionDelay: `${delay}s`,
         ...(plan.isPopular ? {
-          border: "2px solid #06b6d4",
+          border: "2px solid transparent",
           zIndex: 2,
           position: "relative",
         } : plan.bestOffer ? {
@@ -2734,20 +2726,7 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
       <ul className="plan-card__features">
         {displayFeatures.map((f, j) => <li key={j}>{f}</li>)}
       </ul>
-      {showCountdown && (
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, background: "rgba(239,68,68,0.12)", border: "1px solid rgba(239,68,68,0.3)", borderRadius: 8, padding: "5px 10px", marginBottom: 8, fontSize: 12, fontWeight: 700, color: "#fca5a5" }}>
-          <span style={{ fontSize: 14 }}>⏱️</span>
-          <span>{tr("Offer expires in", "Oferta expira en")} <span style={{ color: "#f87171", fontVariantNumeric: "tabular-nums" }}>{countdown}</span></span>
-        </div>
-      )}
-      <div className="plan-card__activity">
-        <span className="plan-card__activity-dot" />
-        <span className="plan-card__activity-text">
-          {minutesAgo === 1
-            ? tr("Last purchased 1 minute ago", "Última compra hace 1 minuto")
-            : tr(`Last purchased ${minutesAgo} minutes ago`, `Última compra hace ${minutesAgo} minutos`)}
-        </span>
-      </div>
+
       <button className={`plan-card__btn${isNichado ? " plan-card__btn--nichado" : ""}`} onClick={() => { track("plan_clicked", { plan_name: plan.name, plan_index: index, total_followers: plan.total, type: isNichado ? "nichado" : "aleatorio", niche: isNichado ? niche : null }); onOpen(index); }}>
         {index === 0
           ? (isNichado ? `${nicheMeta.emoji} ${tr("Get my followers in 24h →", "Obtener mis seguidores en 24h →")}` : tr("Get my followers in 24h →", "Obtener mis seguidores en 24h →"))
@@ -3086,7 +3065,7 @@ function MetaAdsComparison({ ctx }: { ctx: UserCtx }) {
         </div>
         <div className="meta-comparison__vs">VS</div>
         <div className="meta-comparison__col meta-comparison__col--viralbr">
-          <div className="meta-comparison__source">InstaPop</div>
+          <div className="meta-comparison__source">Insta Flash</div>
           <div className="meta-comparison__price">{elitePrice}</div>
           <div className="meta-comparison__sub">for 10,000 followers</div>
           <div className="meta-comparison__tags">
@@ -3138,7 +3117,7 @@ function NicheROISection({ ctx }: { ctx: UserCtx }) {
           </div>
           <div className="niche-roi__meta-compare">
             <span>📊</span>
-            <p>The same result via Meta Ads would cost <strong>{roi.metaAdsCost}</strong> — with InstaPop you invest <strong>{elitePrice}</strong> and get results in 24h</p>
+            <p>The same result via Meta Ads would cost <strong>{roi.metaAdsCost}</strong> — with Insta Flash you invest <strong>{elitePrice}</strong> and get results in 24h</p>
           </div>
           <div className="niche-roi__roi-badge">
             <span className="niche-roi__roi-label">Guaranteed result</span>
@@ -3292,7 +3271,7 @@ function Footer({ onReset }: { onReset?: () => void }) {
     <footer className="footer">
       <div className="container footer__inner">
         <a href="#" className="logo" style={{ padding: 0, background: "none" }}>
-          <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 44, width: "auto", display: "block" }} />
+          <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
         </a>
         <p className="footer__desc">Instagram growth specialists.</p>
         <a
@@ -3304,7 +3283,7 @@ function Footer({ onReset }: { onReset?: () => void }) {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
           Follow us on Instagram
         </a>
-        <p className="footer__copy">© 2025 InstaPop. All rights reserved.</p>
+        <p className="footer__copy">© 2025 Insta Flash. All rights reserved.</p>
       </div>
     </footer>
   );
@@ -3517,7 +3496,7 @@ export default function App() {
   const isNichado = userCtx.type === "nichado";
 
   return (
-    <>
+    <div className="flash flash-sales">
       <Header onBack={handleReset} />
       <Hero onOpenPlan={openModal} ctx={userCtx} geo={geo} />
       <Plans onOpen={openModal} ctx={userCtx} plans={effectivePlans} />
@@ -3525,13 +3504,11 @@ export default function App() {
       <HowItWorks />
       <Benefits ctx={userCtx} />
       {isNichado && <NicheROISection ctx={userCtx} />}
-      <Testimonials ctx={userCtx} />
       <Guarantees />
       <FAQ />
       <CtaFinal />
       <Footer onReset={handleReset} />
       <Modal plan={activePlan} onClose={closeModal} ctx={userCtx} />
-      {forcedType === null && <SocialProofToast ctx={userCtx} />}
-    </>
+      </div>
   );
 }

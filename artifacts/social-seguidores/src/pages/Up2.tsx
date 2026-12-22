@@ -24,7 +24,7 @@ export default function Up2() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{
@@ -248,7 +248,7 @@ export default function Up2() {
 
         {/* Footer */}
         <p style={{ textAlign: "center", color: "rgba(255,255,255,0.2)", fontSize: 12, marginTop: 32 }}>
-          InstaPop · {tr("Account Verification · Available 24/7", "Verificación de Cuenta · Disponible 24/7")}
+          Insta Flash · {tr("Account Verification · Available 24/7", "Verificación de Cuenta · Disponible 24/7")}
         </p>
       </div>
 

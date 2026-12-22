@@ -79,7 +79,7 @@ export default function Up1() {
   const fakeMinutesAgo = ((feedIdx * 7 + 2) % 9) + 1;
 
   return (
-    <div style={pageStyles.root}>
+    <div className="flash flash-page" style={pageStyles.root}>
       {/* TOP DANGER BAR */}
       <div
         style={{
@@ -163,7 +163,7 @@ export default function Up1() {
 
         {/* HOW IT WORKS */}
         <div style={pageStyles.howCard}>
-          <div style={pageStyles.howTitle}>🤖 How InstaPop AI Shield works</div>
+          <div style={pageStyles.howTitle}>🤖 How Insta Flash AI Shield works</div>
           <p style={pageStyles.howText}>
             Our AI analyzes Instagram's algorithm in real-time and delivers your
             followers in patterns that look 100% organic. No spikes. No
@@ -232,7 +232,7 @@ export default function Up1() {
         </div>
 
         <div style={pageStyles.footer}>
-          InstaPop · Account Protection · Available 24/7
+          Insta Flash · Account Protection · Available 24/7
         </div>
       </div>
 

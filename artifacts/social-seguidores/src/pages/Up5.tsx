@@ -237,7 +237,7 @@ export default function Up5() {
         .up5-btn:active { transform: scale(.97); }
       `}</style>
 
-      <div style={{ minHeight: "100vh", background: "#03000e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+      <div className="flash flash-page" style={{ minHeight: "100vh", background: "#03000e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
         {/* Wait banner */}
         <div style={{ background: "#dc2626", textAlign: "center", padding: "18px 16px 14px" }}>

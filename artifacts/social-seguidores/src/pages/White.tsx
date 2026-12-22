@@ -227,14 +227,8 @@ export default function White(): ReactElement {
   }
 
   return (
-    <div style={pageStyles.root}>
-      {/* Sticky urgency bar */}
-      <div style={pageStyles.urgencyBar}>
-        <span style={{ fontWeight: 700 }}>🔥 LAUNCH OFFER ENDS IN</span>
-        <span style={pageStyles.countdownPill}>{countdown}</span>
-        <span style={pageStyles.urgencyHint}>· price doubles after</span>
-      </div>
-
+    <div className="flash flash-white" style={pageStyles.root}>
+      <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
       <div style={pageStyles.container}>
         {/* Hero */}
         <header style={pageStyles.hero}>
@@ -260,10 +254,7 @@ export default function White(): ReactElement {
             already used by <strong style={{ color: COLORS.text }}>12,847 creators</strong> worldwide.
           </p>
 
-          <div style={pageStyles.liveFeed} aria-live="polite">
-            <span style={pageStyles.liveDot} />
-            {LIVE_FEED_ENTRIES[feedIndex]}
-          </div>
+
         </header>
 
         {/* Sales-letter style explanation of the method */}
@@ -379,45 +370,6 @@ export default function White(): ReactElement {
           </div>
         </section>
 
-        {/* Testimonials */}
-        <section style={pageStyles.section}>
-          <h2 style={pageStyles.sectionTitle}>What creators are saying</h2>
-          <div style={pageStyles.testimonialGrid}>
-            {TESTIMONIALS.map((t) => (
-              <div key={t.name} style={pageStyles.testimonialCard}>
-                <div style={pageStyles.testimonialStars}>★★★★★</div>
-                <p style={pageStyles.testimonialText}>"{t.text}"</p>
-                <div style={pageStyles.testimonialAuthor}>
-                  <div
-                    style={{
-                      ...pageStyles.testimonialAvatar,
-                      background: t.color,
-                    }}
-                    aria-hidden
-                  >
-                    {t.initials}
-                  </div>
-                  <div>
-                    <div style={pageStyles.testimonialName}>{t.name}</div>
-                    <div style={pageStyles.testimonialRole}>{t.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Stats */}
-        <section style={pageStyles.statsRow}>
-          {STATS.map((s) => (
-            <div key={s.label} style={pageStyles.statCell}>
-              <div style={pageStyles.statIcon}>{s.icon}</div>
-              <div style={pageStyles.statValue}>{s.value}</div>
-              <div style={pageStyles.statLabel}>{s.label}</div>
-            </div>
-          ))}
-        </section>
-
         {/* Main offer */}
         <OfferCard
           variant="primary"
@@ -469,7 +421,7 @@ export default function White(): ReactElement {
             Results vary based on individual account activity and content quality.
             By purchasing, you agree to our Terms of Service.
           </p>
-          <p style={pageStyles.poweredBy}>powered by InstaPop</p>
+          <p style={pageStyles.poweredBy}>powered by Insta Flash</p>
         </footer>
       </div>
 

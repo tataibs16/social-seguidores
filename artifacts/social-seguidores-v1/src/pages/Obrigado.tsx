@@ -59,7 +59,7 @@ export default function Obrigado() {
   const progresso = Math.round(((FILA_INICIAL - fila) / FILA_INICIAL) * 100);
 
   return (
-    <div style={{
+    <div className="flash flash-page" style={{
       minHeight: "100vh",
       background: "linear-gradient(135deg, #0a0a1a 0%, #12001f 50%, #0a0a1a 100%)",
       fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
@@ -87,7 +87,7 @@ export default function Obrigado() {
       <div style={{ position: "relative", zIndex: 1, maxWidth: 560, width: "100%", display: "flex", flexDirection: "column", gap: 20 }}>
 
         <div style={{ textAlign: "center" }}>
-          <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 54, width: "auto", display: "inline-block" }} />
+          <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
         </div>
 
         <div style={{

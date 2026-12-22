@@ -439,13 +439,13 @@ export default function App() {
   // ── Render ─────────────────────────────────────────────────────────────────
 
   return (
-    <div className="quiz-gradient-bg min-h-screen w-full flex flex-col items-center justify-start px-4 py-6 relative overflow-x-hidden">
+    <div className="flash quiz-gradient-bg min-h-screen w-full flex flex-col items-center justify-start px-4 py-6 relative overflow-x-hidden">
       <div className="blob-1" /><div className="blob-2" />
 
       {showProg && (
         <div className="w-full max-w-sm mb-5 z-10 relative">
           <div className="flex justify-between mb-1">
-            <span className="text-xs font-semibold text-[#8b5cf6]">InstaPop Quiz</span>
+            <span className="text-xs font-semibold text-[#8b5cf6]">Insta Flash Quiz</span>
             <span className="text-xs text-muted-foreground">{stepNum} / 4</span>
           </div>
           <div className="h-1.5 w-full bg-white/60 rounded-full overflow-hidden">
@@ -494,29 +494,10 @@ function WelcomeStep({ onStart }: { onStart: () => void }) {
     <div className="animate-fade-in-up text-center pt-4">
       {/* Logo */}
       <div className="flex items-center justify-center mb-6">
-        <img src={`${BASE}instapop-logo.webp`} alt="InstaPop" className="h-14 w-auto" fetchPriority="high" />
+        <span className="flash-brand"><i aria-hidden="true" />Insta Flash</span>
       </div>
 
-      {/* Social proof row: stacked real avatars + stars */}
-      <div className="flex items-center justify-center gap-2 mb-4 flex-wrap">
-        <div className="flex items-center">
-          {AVATAR_IMGS.map((src, i) => (
-            <img key={i} src={src} alt=""
-              className="w-7 h-7 rounded-full border-2 border-white object-cover flex-shrink-0"
-              style={{ marginLeft: i === 0 ? 0 : -8, zIndex: i }} />
-          ))}
-        </div>
-        <div className="flex items-center gap-0.5">
-          {[...Array(5)].map((_, i) => (
-            <svg key={i} width="13" height="13" viewBox="0 0 24 24" fill="#f59e0b" stroke="none">
-              <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
-            </svg>
-          ))}
-        </div>
-        <span className="text-xs font-semibold text-[#1a1025]">4.9</span>
-        <span className="text-xs text-muted-foreground whitespace-nowrap">· 12,400+ customers served</span>
-      </div>
-
+      <div className="flash-art" aria-hidden="true"><i /></div>
       <h1 className="text-[1.7rem] font-extrabold text-[#1a1025] leading-tight mb-3">
         Find your perfect<br />
         <span style={{ background: "linear-gradient(135deg,#ec4899,#8b5cf6)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
@@ -1046,39 +1027,6 @@ function TestimonialsAndFaq() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   return (
     <>
-      {/* Testimonials */}
-      <div className="pt-2">
-        <h3 className="text-sm font-extrabold text-[#1a1025] text-center mb-3">What creators are saying</h3>
-        <div className="flex flex-col gap-2.5">
-          {TESTIMONIALS.map((t) => (
-            <div key={t.name} className="bg-white/90 rounded-2xl border border-[#e5e7eb] shadow-sm p-3.5">
-              <div className="flex gap-0.5 mb-1.5">
-                {[...Array(5)].map((_, i) => (
-                  <svg key={i} width="12" height="12" viewBox="0 0 24 24" fill="#f59e0b" stroke="none">
-                    <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" />
-                  </svg>
-                ))}
-              </div>
-              <p className="text-xs text-[#1a1025] leading-relaxed mb-2">"{t.text}"</p>
-              <div className="flex items-center gap-2">
-                <img
-                  src={t.avatar}
-                  alt={t.name}
-                  width={28} height={28}
-                  loading="lazy"
-                  className="rounded-full object-cover flex-shrink-0"
-                  style={{ width: 28, height: 28 }}
-                />
-                <div>
-                  <div className="text-xs font-bold text-[#1a1025] leading-none">{t.name}</div>
-                  <div className="text-[10px] text-muted-foreground leading-none mt-0.5">{t.role} · {t.followers}</div>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-
       {/* FAQ */}
       <div>
         <h3 className="text-sm font-extrabold text-[#1a1025] text-center mb-3">Frequently asked questions</h3>
@@ -1380,7 +1328,7 @@ function ResultStep({ handle, igProfile, profileSize, profileType, objective, se
 
   return (
     <div className="animate-fade-in-up flex flex-col gap-3.5 pb-4">
-      <SocialProofToast />
+
       {/* Badge */}
       <div className="text-center">
         <span className="inline-block bg-gradient-to-r from-pink-100 to-purple-100 text-[#8b5cf6] text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full border border-purple-200">
@@ -1429,14 +1377,6 @@ function ResultStep({ handle, igProfile, profileSize, profileType, objective, se
             <div className="text-[11px] text-muted-foreground">one-time</div>
           </div>
         </div>
-      </div>
-
-      {/* Urgency */}
-      <div className="flex items-center gap-2 bg-amber-50 border border-amber-200 rounded-xl px-3 py-2">
-        <span className="text-base flex-shrink-0">⚡</span>
-        <span className="text-xs text-amber-800 font-medium">
-          Only <strong>{urgency} spots</strong> left at this price today
-        </span>
       </div>
 
       {/* CTA */}
