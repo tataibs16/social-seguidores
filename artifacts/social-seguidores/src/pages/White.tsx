@@ -7,11 +7,11 @@ type Plan = (typeof plans)[number];
 const COLORS = {
   bgTop: "#eef1fe",
   bgBottom: "#eef1fe",
-  card: "rgba(255,255,255,0.04)",
-  cardBorder: "rgba(168,85,247,0.18)",
+  card: "rgba(14,23,38,0.04)",
+  cardBorder: "rgba(35,64,224,0.18)",
   text: "#FFFFFF",
-  textMuted: "rgba(255,255,255,0.65)",
-  textDim: "rgba(255,255,255,0.45)",
+  textMuted: "rgba(14,23,38,0.14)",
+  textDim: "rgba(14,23,38,0.14)",
   orange: "#b3291e",
   violet: "#ccd5fb",
   pink: "#2340e0",
@@ -20,9 +20,9 @@ const COLORS = {
 };
 
 const GRAD_BTN =
-  "linear-gradient(90deg, #ccd5fb 0%, #2340e0 50%, #b3291e 100%)";
+  "#ccd5fb";
 const GRAD_TEXT =
-  "linear-gradient(90deg, #ccd5fb 0%, #ccd5fb 45%, #8a5207 100%)";
+  "#ccd5fb";
 
 const FONT_STACK =
   '"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
@@ -102,7 +102,7 @@ const TESTIMONIALS = [
     text:
       "Best investment I ever made for my Instagram. Wish I had this 2 years ago.",
     initials: "MJ",
-    color: "#ccd5fb",
+    color: "#1e3ad6",
   },
   {
     name: "Amanda R.",
@@ -571,12 +571,12 @@ const pageStyles: Record<string, React.CSSProperties> = {
     gap: 10,
     flexWrap: "wrap",
     padding: "10px 16px",
-    background: "linear-gradient(90deg, #b3291e 0%, #b3291e 100%)",
-    color: "#fdf3e3",
+    background: "#b3291e",
+    color: "#8a5207",
     fontSize: 14,
     fontWeight: 600,
     letterSpacing: 0.2,
-    boxShadow: "0 4px 18px rgba(249,115,22,0.35)",
+    boxShadow: "0 4px 18px rgba(138,82,7,0.35)",
   },
   countdownPill: {
     background: "rgba(0,0,0,0.32)",
@@ -607,8 +607,8 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontSize: 12,
     fontWeight: 800,
     letterSpacing: 1.4,
-    background: "rgba(249,115,22,0.10)",
-    border: "1px solid rgba(249,115,22,0.35)",
+    background: "rgba(138,82,7,0.10)",
+    border: "1px solid rgba(138,82,7,0.35)",
     padding: "6px 12px",
     borderRadius: 999,
     marginBottom: 22,
@@ -645,11 +645,11 @@ const pageStyles: Record<string, React.CSSProperties> = {
     alignItems: "center",
     gap: 8,
     padding: "8px 14px",
-    background: "rgba(34,197,94,0.10)",
-    border: "1px solid rgba(34,197,94,0.30)",
+    background: "rgba(11,130,87,0.10)",
+    border: "1px solid rgba(11,130,87,0.30)",
     borderRadius: 999,
     fontSize: 13,
-    color: "#bfe3d3",
+    color: "#0b7a52",
     fontWeight: 500,
   },
   liveDot: {
@@ -657,14 +657,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
     height: 8,
     borderRadius: "50%",
     background: COLORS.green,
-    boxShadow: "0 0 0 4px rgba(34,197,94,0.20)",
+    boxShadow: "0 0 0 4px rgba(11,130,87,0.20)",
     animation: "pulse 1.6s infinite",
   },
   salesLetter: {
     margin: "16px 0 36px",
     padding: "26px 22px",
     background:
-      "linear-gradient(180deg, rgba(168,85,247,0.08) 0%, rgba(15,8,32,0.55) 100%)",
+      "rgba(35,64,224,0.08)",
     border: `1px solid ${COLORS.cardBorder}`,
     borderRadius: 18,
   },
@@ -682,7 +682,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   salesLetterLead: {
     fontSize: 16,
     lineHeight: 1.6,
-    color: "rgba(255,255,255,0.88)",
+    color: "#55617a",
     margin: "0 0 16px",
   },
   salesLetterBody: {
@@ -715,7 +715,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontSize: 16,
     fontWeight: 800,
     marginBottom: 10,
-    boxShadow: "0 6px 18px rgba(168,85,247,0.45)",
+    boxShadow: "0 6px 18px rgba(35,64,224,0.45)",
   },
   stepHeading: {
     fontSize: 17,
@@ -779,7 +779,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     gap: 18,
     alignItems: "flex-start",
     background:
-      "linear-gradient(135deg, rgba(168,85,247,0.10) 0%, rgba(236,72,153,0.06) 100%)",
+      "rgba(35,64,224,0.10)",
     border: `1px solid ${COLORS.cardBorder}`,
     borderRadius: 18,
     padding: 22,
@@ -812,7 +812,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   mentorQuote: {
     fontSize: 15,
     lineHeight: 1.55,
-    color: "rgba(255,255,255,0.82)",
+    color: "#55617a",
     fontStyle: "italic",
     margin: 0,
   },
@@ -836,7 +836,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   testimonialText: {
     fontSize: 15,
     lineHeight: 1.55,
-    color: "rgba(255,255,255,0.88)",
+    color: "#55617a",
     margin: "0 0 14px",
   },
   testimonialAuthor: {
@@ -901,10 +901,10 @@ const pageStyles: Record<string, React.CSSProperties> = {
     padding: "26px 22px",
     margin: "36px 0",
     background:
-      "linear-gradient(180deg, rgba(168,85,247,0.12) 0%, rgba(15,8,32,0.65) 100%)",
-    border: "1.5px solid rgba(236,72,153,0.45)",
+      "rgba(35,64,224,0.12)",
+    border: "1.5px solid rgba(35,64,224,0.45)",
     boxShadow:
-      "0 30px 90px -30px rgba(168,85,247,0.55), inset 0 1px 0 rgba(255,255,255,0.08)",
+      "0 30px 90px -30px rgba(35,64,224,0.55), inset 0 1px 0 rgba(14,23,38,0.07)",
     position: "relative",
   },
   offerCardPrimary: {},
@@ -913,7 +913,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   offerRibbon: {
     display: "inline-block",
-    background: "linear-gradient(90deg, #b3291e 0%, #b3291e 100%)",
+    background: "#b3291e",
     color: "#FFF",
     padding: "6px 14px",
     borderRadius: 999,
@@ -965,7 +965,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   offerListItem: {
     fontSize: 15,
-    color: "rgba(255,255,255,0.88)",
+    color: "#55617a",
     fontWeight: 500,
   },
   ctaButton: {
@@ -982,7 +982,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     letterSpacing: 0.4,
     cursor: "pointer",
     boxShadow:
-      "0 18px 40px -10px rgba(236,72,153,0.55), 0 4px 12px rgba(168,85,247,0.35)",
+      "0 18px 40px -10px rgba(35,64,224,0.55), 0 4px 12px rgba(35,64,224,0.35)",
     transition: "transform 0.15s ease, box-shadow 0.15s ease",
   },
   trustRow: {
@@ -1036,7 +1036,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   footer: {
     marginTop: 48,
     paddingTop: 24,
-    borderTop: "1px solid rgba(255,255,255,0.08)",
+    borderTop: "1px solid rgba(14,23,38,0.07)",
     textAlign: "center",
   },
   disclaimer: {
@@ -1048,7 +1048,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   poweredBy: {
     fontSize: 11,
-    color: "rgba(255,255,255,0.30)",
+    color: "#646d7d",
     letterSpacing: 1.4,
     fontWeight: 600,
     textTransform: "uppercase",

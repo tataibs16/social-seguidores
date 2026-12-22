@@ -371,7 +371,7 @@ const duplicateStyles: Record<string, React.CSSProperties> = {
   },
   detailsBox: {
     background: "#eef1fe",
-    borderLeft: "4px solid #ccd5fb",
+    border: "1px solid #ccd5fb",
     padding: "14px 16px",
     borderRadius: 4,
     marginBottom: 20,
@@ -391,7 +391,7 @@ const duplicateStyles: Record<string, React.CSSProperties> = {
     fontWeight: 600,
   },
   detailValue: {
-    color: "#eef1fe",
+    color: "#0e1726",
     fontWeight: 700,
     textAlign: "right",
   },
@@ -403,7 +403,7 @@ const duplicateStyles: Record<string, React.CSSProperties> = {
     margin: "0 0 8px",
   },
   supportLink: {
-    color: "#ccd5fb",
+    color: "#1e3ad6",
     textDecoration: "none",
     fontWeight: 700,
   },
@@ -524,7 +524,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
   heading: {
     fontSize: 18,
     fontWeight: 800,
-    color: "#eef1fe",
+    color: "#0e1726",
     textAlign: "center",
     marginBottom: 4,
   },
@@ -551,16 +551,16 @@ const upsellStyles: Record<string, React.CSSProperties> = {
     position: "relative",
   },
   cardHot: {
-    background: "linear-gradient(180deg, #fdf3e3 0%, #eef1fe 100%)",
+    background: "#fdf3e3",
     border: "2px solid #b3291e",
-    boxShadow: "0 8px 24px rgba(249,115,22,0.2)",
+    boxShadow: "0 8px 24px rgba(138,82,7,0.2)",
   },
   hotBadge: {
     position: "absolute",
     top: -10,
     left: "50%",
     transform: "translateX(-50%)",
-    background: "linear-gradient(135deg, #b3291e, #2340e0)",
+    background: "#b3291e",
     color: "#fff",
     fontSize: 10,
     fontWeight: 800,
@@ -572,7 +572,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
   qtyLine: {
     fontSize: 22,
     fontWeight: 800,
-    color: "#eef1fe",
+    color: "#0e1726",
     fontFamily: "'Courier New', monospace",
     marginTop: 4,
   },
@@ -593,7 +593,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
   price: {
     fontSize: 20,
     fontWeight: 800,
-    color: "#eef1fe",
+    color: "#0e1726",
   },
   oldPrice: {
     fontSize: 13,
@@ -601,7 +601,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
     textDecoration: "line-through",
   },
   cta: {
-    background: "linear-gradient(135deg, #ccd5fb, #2340e0)",
+    background: "#ccd5fb",
     color: "#fff",
     border: "none",
     padding: "10px 14px",
@@ -612,7 +612,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
     marginTop: 10,
   },
   ctaHot: {
-    background: "linear-gradient(135deg, #b3291e, #2340e0)",
+    background: "#b3291e",
   },
   backRow: {
     display: "flex",
@@ -620,7 +620,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
     marginTop: 24,
   },
   backBtn: {
-    color: "#ccd5fb",
+    color: "#1e3ad6",
     textDecoration: "none",
     fontSize: 14,
     fontWeight: 600,
@@ -634,7 +634,7 @@ const upsellStyles: Record<string, React.CSSProperties> = {
 const styles: Record<string, React.CSSProperties> = {
   page: {
     minHeight: "100vh",
-    background: "radial-gradient(ellipse at top, #eef1fe 0%, #eef1fe 60%)",
+    background: "#eef1fe",
     display: "flex",
     alignItems: "center",
     justifyContent: "center",
@@ -652,7 +652,7 @@ const styles: Record<string, React.CSSProperties> = {
     flexDirection: "column",
   },
   planBadge: {
-    background: "linear-gradient(135deg, #ccd5fb, #2340e0)",
+    background: "#ccd5fb",
     color: "#fff",
     fontSize: 12,
     fontWeight: 800,
@@ -668,7 +668,7 @@ const styles: Record<string, React.CSSProperties> = {
     width: 72,
     height: 72,
     borderRadius: "50%",
-    background: "linear-gradient(135deg, #ccd5fb, #2340e0)",
+    background: "#ccd5fb",
     color: "#fff",
     fontSize: 40,
     fontWeight: 800,
@@ -680,7 +680,7 @@ const styles: Record<string, React.CSSProperties> = {
   title: {
     fontSize: 28,
     fontWeight: 800,
-    color: "#eef1fe",
+    color: "#0e1726",
     margin: "0 0 8px",
     textAlign: "center",
   },
@@ -704,7 +704,7 @@ const styles: Record<string, React.CSSProperties> = {
   label: {
     fontSize: 13,
     fontWeight: 700,
-    color: "#eef1fe",
+    color: "#0e1726",
   },
   input: {
     padding: "12px 14px",
@@ -715,14 +715,14 @@ const styles: Record<string, React.CSSProperties> = {
     outline: "none",
     transition: "border-color 150ms ease",
     background: "#fff",
-    color: "#eef1fe",
+    color: "#0e1726",
   },
   hint: {
     fontSize: 12,
     color: "#888",
   },
   button: {
-    background: "linear-gradient(135deg, #ccd5fb, #2340e0)",
+    background: "#ccd5fb",
     color: "#fff",
     fontSize: 16,
     fontWeight: 700,
@@ -742,12 +742,12 @@ const styles: Record<string, React.CSSProperties> = {
   },
   infoBox: {
     background: "#eef1fe",
-    borderLeft: "4px solid #ccd5fb",
+    border: "1px solid #ccd5fb",
     padding: 16,
     borderRadius: 4,
     marginTop: 24,
     fontSize: 14,
-    color: "#eef1fe",
+    color: "#0e1726",
   },
   list: {
     margin: "8px 0 0",

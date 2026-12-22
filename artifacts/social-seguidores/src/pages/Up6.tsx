@@ -241,10 +241,10 @@ export default function Up6() {
 
         {/* Wait banner */}
         <div style={{ background: "#b3291e", textAlign: "center", padding: "18px 16px 14px" }}>
-          <div style={{ fontSize: "clamp(15px,4vw,20px)", fontWeight: 900, color: "#f0dcb4", letterSpacing: .4, lineHeight: 1.25, marginBottom: 6 }}>
+          <div style={{ fontSize: "clamp(15px,4vw,20px)", fontWeight: 900, color: "#8a5207", letterSpacing: .4, lineHeight: 1.25, marginBottom: 6 }}>
             WAIT! YOUR PURCHASE IS NOT COMPLETE YET...
           </div>
-          <div style={{ fontSize: 13, color: "rgba(255,255,255,0.88)", fontWeight: 500 }}>
+          <div style={{ fontSize: 13, color: "#55617a", fontWeight: 500 }}>
             Do not press "back", do not reload or close this page.
           </div>
         </div>
@@ -252,16 +252,16 @@ export default function Up6() {
         {/* Steps */}
         <div style={{ background: "#eef1fe", padding: "16px 14px 4px", display: "flex", gap: 10, justifyContent: "center", flexWrap: "wrap" }}>
           <div style={{ background: "#e7f5ef", border: "2px solid #0b8257", borderRadius: 10, padding: "10px 16px", textAlign: "center", flex: "1 1 120px", maxWidth: 190 }}>
-            <div style={{ fontSize: 10, fontWeight: 700, color: "#bfe3d3", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 1</div>
+            <div style={{ fontSize: 10, fontWeight: 700, color: "#0b7a52", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 1</div>
             <div style={{ fontSize: 11, fontWeight: 800, color: "#fff", lineHeight: 1.3 }}>YOUR POSTS ARE ENGAGED</div>
           </div>
-          <div style={{ background: "rgba(99,102,241,0.12)", border: "2px solid #ccd5fb", borderRadius: 10, padding: "10px 16px", textAlign: "center", flex: "1 1 120px", maxWidth: 190 }}>
-            <div style={{ fontSize: 10, fontWeight: 700, color: "#ccd5fb", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 2</div>
+          <div style={{ background: "rgba(35,64,224,0.12)", border: "2px solid #ccd5fb", borderRadius: 10, padding: "10px 16px", textAlign: "center", flex: "1 1 120px", maxWidth: 190 }}>
+            <div style={{ fontSize: 10, fontWeight: 700, color: "#1e3ad6", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 2</div>
             <div style={{ fontSize: 11, fontWeight: 800, color: "#fff", lineHeight: 1.3 }}>SHOW YOUR PROFILE HAS RELEVANCE</div>
           </div>
-          <div style={{ background: "transparent", border: "2px solid rgba(255,255,255,0.18)", borderRadius: 10, padding: "10px 16px", textAlign: "center", flex: "1 1 120px", maxWidth: 190 }}>
-            <div style={{ fontSize: 10, fontWeight: 700, color: "rgba(255,255,255,0.35)", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 3</div>
-            <div style={{ fontSize: 11, fontWeight: 800, color: "rgba(255,255,255,0.35)", lineHeight: 1.3 }}>PURCHASE COMPLETE</div>
+          <div style={{ background: "transparent", border: "2px solid rgba(14,23,38,0.10)", borderRadius: 10, padding: "10px 16px", textAlign: "center", flex: "1 1 120px", maxWidth: 190 }}>
+            <div style={{ fontSize: 10, fontWeight: 700, color: "#646d7d", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 3</div>
+            <div style={{ fontSize: 11, fontWeight: 800, color: "#646d7d", lineHeight: 1.3 }}>PURCHASE COMPLETE</div>
           </div>
         </div>
 
@@ -274,15 +274,15 @@ export default function Up6() {
 
           <div style={{ display: "flex", justifyContent: "center", marginBottom: 16 }}>
             <span style={{
-              background: "rgba(99,102,241,0.12)", border: "1px solid rgba(99,102,241,0.4)",
-              color: "#ccd5fb", borderRadius: 20, padding: "5px 16px",
+              background: "rgba(35,64,224,0.12)", border: "1px solid rgba(35,64,224,0.4)",
+              color: "#1e3ad6", borderRadius: 20, padding: "5px 16px",
               fontSize: 12, fontWeight: 700, letterSpacing: 1,
             }}>🎬 INSTAGRAM VIDEO VIEWS</span>
           </div>
 
           <h1 style={{ textAlign: "center", fontSize: "clamp(26px,6vw,38px)", fontWeight: 900, lineHeight: 1.2, marginBottom: 12 }}>
             Skyrocket Your{" "}
-            <span style={{ background: "linear-gradient(90deg,#ccd5fb,#ccd5fb)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+            <span style={{ background: "#ccd5fb", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
               Video Views
             </span>
             {" "}Today
@@ -297,7 +297,7 @@ export default function Up6() {
           </div>
 
           <p style={{
-            textAlign: "center", color: "rgba(255,255,255,0.5)", fontSize: 14,
+            textAlign: "center", color: "#55617a", fontSize: 14,
             lineHeight: 1.7, maxWidth: 480, margin: "0 auto 24px",
           }}>
             Instagram Reels with high view counts get pushed to millions automatically.
@@ -306,14 +306,14 @@ export default function Up6() {
 
           <div style={{
             textAlign: "center", marginBottom: 32, padding: "10px 18px",
-            background: "rgba(16,185,129,0.08)", border: "1px solid rgba(16,185,129,0.25)",
+            background: "rgba(11,130,87,0.08)", border: "1px solid rgba(11,130,87,0.25)",
             borderRadius: 10, fontSize: 13, lineHeight: 1.6,
           }}>
             <span style={{ display: "inline-block", width: 8, height: 8, borderRadius: "50%", background: "#0b8257", boxShadow: "0 0 6px #0b8257", verticalAlign: "middle", marginRight: 6 }} />
             <span style={{ opacity: feedVisible ? 1 : 0, transition: "opacity .35s" }}>
               <strong style={{ color: "#fff" }}>{activity?.name}</strong>
-              <span style={{ color: "rgba(255,255,255,0.55)" }}> from {activity?.city} just boosted a video</span>
-              <span style={{ color: "rgba(255,255,255,0.3)", marginLeft: 4 }}>· {((feedIdx * 5 + 2) % 9) + 1}m ago</span>
+              <span style={{ color: "#55617a" }}> from {activity?.city} just boosted a video</span>
+              <span style={{ color: "#646d7d", marginLeft: 4 }}>· {((feedIdx * 5 + 2) % 9) + 1}m ago</span>
             </span>
           </div>
 
@@ -326,7 +326,7 @@ export default function Up6() {
           <div style={{ textAlign: "center", marginTop: 8 }}>
             <a
               href={appendUtmsToPath(NO_PATH)}
-              style={{ color: "rgba(255,255,255,0.25)", fontSize: 12, textDecoration: "none" }}
+              style={{ color: "#646d7d", fontSize: 12, textDecoration: "none" }}
               onClick={() => track("up6_declined")}
             >
               No thanks, I don't need more views →
@@ -335,8 +335,8 @@ export default function Up6() {
 
           <div style={{
             marginTop: 36, padding: "14px 18px",
-            background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.07)",
-            borderRadius: 10, textAlign: "center", fontSize: 12, color: "rgba(255,255,255,0.3)",
+            background: "rgba(14,23,38,0.04)", border: "1px solid rgba(14,23,38,0.04)",
+            borderRadius: 10, textAlign: "center", fontSize: 12, color: "#646d7d",
           }}>
             🔒 Secure checkout &nbsp;·&nbsp; 🚀 Starts within 24h &nbsp;·&nbsp; ✅ Reels & videos supported
           </div>
@@ -359,36 +359,36 @@ export default function Up6() {
           position: "fixed", left: 0, right: 0, bottom: 0,
           zIndex: 400, animation: "up6SlideUp .3s ease",
           background: "#eef1fe",
-          border: "1px solid rgba(99,102,241,0.3)",
+          border: "1px solid rgba(35,64,224,0.3)",
           borderBottom: "none",
           borderRadius: "20px 20px 0 0",
           padding: "24px 20px 40px",
           maxWidth: 580, margin: "0 auto",
-          boxShadow: "0 -8px 48px rgba(99,102,241,0.18)",
+          boxShadow: "0 -8px 48px rgba(35,64,224,0.18)",
         }}>
-          <div style={{ width: 36, height: 4, borderRadius: 2, background: "rgba(255,255,255,0.15)", margin: "0 auto 20px" }} />
+          <div style={{ width: 36, height: 4, borderRadius: 2, background: "rgba(14,23,38,0.07)", margin: "0 auto 20px" }} />
 
           <div style={{
             display: "flex", alignItems: "center", justifyContent: "space-between",
-            background: "rgba(99,102,241,0.08)", border: "1px solid rgba(99,102,241,0.2)",
+            background: "rgba(35,64,224,0.08)", border: "1px solid rgba(35,64,224,0.2)",
             borderRadius: 12, padding: "12px 16px", marginBottom: 22,
           }}>
             <div>
               <div style={{ fontSize: 13, fontWeight: 700, color: "#fff" }}>
                 🎬 {selectedPlan.qtyLabel} Views — {selectedPlan.label}
               </div>
-              <div style={{ fontSize: 12, color: "rgba(255,255,255,0.45)", marginTop: 2 }}>
+              <div style={{ fontSize: 12, color: "#646d7d", marginTop: 2 }}>
                 Change plan? Tap outside to close.
               </div>
             </div>
-            <div style={{ fontSize: 22, fontWeight: 900, color: "#ccd5fb" }}>
+            <div style={{ fontSize: 22, fontWeight: 900, color: "#1e3ad6" }}>
               ${selectedPlan.price.toFixed(2).replace(".00", "")}
             </div>
           </div>
 
           <div style={{ marginBottom: 14 }}>
-            <label style={{ display: "block", fontSize: 13, fontWeight: 600, color: "rgba(255,255,255,0.75)", marginBottom: 7 }}>
-              🎬 Instagram video link <span style={{ color: "#f3c7c2" }}>*</span>
+            <label style={{ display: "block", fontSize: 13, fontWeight: 600, color: "#55617a", marginBottom: 7 }}>
+              🎬 Instagram video link <span style={{ color: "#b3291e" }}>*</span>
             </label>
             <input
               ref={postLinkRef}
@@ -398,21 +398,21 @@ export default function Up6() {
               placeholder="https://www.instagram.com/reel/XXXXXXXX/"
               style={{
                 width: "100%", boxSizing: "border-box",
-                background: "rgba(255,255,255,0.06)", border: "1.5px solid rgba(255,255,255,0.12)",
+                background: "rgba(14,23,38,0.04)", border: "1.5px solid rgba(14,23,38,0.07)",
                 borderRadius: 10, padding: "12px 14px", color: "#fff", fontSize: 14,
                 outline: "none", WebkitAppearance: "none",
               }}
-              onFocus={(e) => e.currentTarget.style.borderColor = "rgba(99,102,241,0.6)"}
-              onBlur={(e) => e.currentTarget.style.borderColor = "rgba(255,255,255,0.12)"}
+              onFocus={(e) => e.currentTarget.style.borderColor = "rgba(35,64,224,0.6)"}
+              onBlur={(e) => e.currentTarget.style.borderColor = "rgba(14,23,38,0.07)"}
             />
-            <p style={{ margin: "5px 0 0", fontSize: 11, color: "rgba(255,255,255,0.35)" }}>
+            <p style={{ margin: "5px 0 0", fontSize: 11, color: "#646d7d" }}>
               Works with Reels and regular video posts. Must be public.
             </p>
           </div>
 
           <div style={{ marginBottom: 20 }}>
-            <label style={{ display: "block", fontSize: 13, fontWeight: 600, color: "rgba(255,255,255,0.75)", marginBottom: 7 }}>
-              ✉️ Order email <span style={{ color: "#f3c7c2" }}>*</span>
+            <label style={{ display: "block", fontSize: 13, fontWeight: 600, color: "#55617a", marginBottom: 7 }}>
+              ✉️ Order email <span style={{ color: "#b3291e" }}>*</span>
             </label>
             <input
               type="email"
@@ -421,20 +421,20 @@ export default function Up6() {
               placeholder="Same email you used when purchasing"
               style={{
                 width: "100%", boxSizing: "border-box",
-                background: "rgba(255,255,255,0.06)", border: "1.5px solid rgba(255,255,255,0.12)",
+                background: "rgba(14,23,38,0.04)", border: "1.5px solid rgba(14,23,38,0.07)",
                 borderRadius: 10, padding: "12px 14px", color: "#fff", fontSize: 14,
                 outline: "none", WebkitAppearance: "none",
               }}
-              onFocus={(e) => e.currentTarget.style.borderColor = "rgba(99,102,241,0.6)"}
-              onBlur={(e) => e.currentTarget.style.borderColor = "rgba(255,255,255,0.12)"}
+              onFocus={(e) => e.currentTarget.style.borderColor = "rgba(35,64,224,0.6)"}
+              onBlur={(e) => e.currentTarget.style.borderColor = "rgba(14,23,38,0.07)"}
             />
           </div>
 
           {error && (
             <div style={{
-              background: "rgba(239,68,68,0.1)", border: "1px solid rgba(239,68,68,0.3)",
+              background: "rgba(179,41,30,0.1)", border: "1px solid rgba(179,41,30,0.3)",
               borderRadius: 8, padding: "10px 14px", marginBottom: 14,
-              color: "#ccd5fb", fontSize: 13,
+              color: "#1e3ad6", fontSize: 13,
             }}>
               ⚠️ {error}
             </div>
@@ -447,10 +447,10 @@ export default function Up6() {
             style={{
               width: "100%", border: "none", borderRadius: 14,
               padding: "17px",
-              background: submitting ? "rgba(99,102,241,0.4)" : "linear-gradient(90deg,#ccd5fb,#ccd5fb)",
+              background: submitting ? "rgba(35,64,224,0.4)" : "#ccd5fb",
               color: "#fff", fontSize: 16, fontWeight: 800,
               cursor: submitting ? "not-allowed" : "pointer",
-              boxShadow: submitting ? "none" : "0 4px 24px rgba(99,102,241,0.4)",
+              boxShadow: submitting ? "none" : "0 4px 24px rgba(35,64,224,0.4)",
               letterSpacing: .3, transition: "opacity .2s",
             }}
           >
@@ -459,7 +459,7 @@ export default function Up6() {
               : `🎬 YES — Add ${selectedPlan.qtyLabel} Views for $${selectedPlan.price.toFixed(2).replace(".00", "")} →`}
           </button>
 
-          <p style={{ textAlign: "center", fontSize: 11, color: "rgba(255,255,255,0.2)", marginTop: 12 }}>
+          <p style={{ textAlign: "center", fontSize: 11, color: "#646d7d", marginTop: 12 }}>
             🔒 Secure checkout · Delivery starts within 24h
           </p>
         </div>
@@ -482,36 +482,36 @@ function PlanCard({
       style={{
         position: "relative",
         background: plan.popular
-          ? "linear-gradient(160deg,rgba(20,18,50,1),rgba(12,10,35,1))"
-          : "rgba(255,255,255,0.03)",
+          ? "rgba(246,247,249,1)"
+          : "rgba(14,23,38,0.04)",
         border: plan.popular
-          ? "2px solid rgba(99,102,241,0.65)"
-          : "1px solid rgba(255,255,255,0.1)",
+          ? "2px solid rgba(35,64,224,0.65)"
+          : "1px solid rgba(14,23,38,0.07)",
         borderRadius: 18,
         padding: "20px 16px 18px",
         cursor: "pointer",
-        boxShadow: plan.popular ? "0 0 32px rgba(99,102,241,0.2)" : "none",
+        boxShadow: plan.popular ? "0 0 32px rgba(35,64,224,0.2)" : "none",
       }}
     >
       {plan.popular && (
         <div style={{
           position: "absolute", top: -13, left: "50%", transform: "translateX(-50%)",
-          background: "linear-gradient(90deg,#2340e0,#ccd5fb)",
+          background: "#2340e0",
           color: "#fff", fontSize: 10, fontWeight: 800, padding: "4px 14px",
           borderRadius: 20, letterSpacing: .8, whiteSpace: "nowrap",
-          boxShadow: "0 2px 12px rgba(99,102,241,0.5)",
+          boxShadow: "0 2px 12px rgba(35,64,224,0.5)",
         }}>
           ⭐ MOST POPULAR
         </div>
       )}
 
-      <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: 1, color: "rgba(255,255,255,0.7)", marginBottom: 8 }}>
+      <div style={{ fontSize: 11, fontWeight: 800, letterSpacing: 1, color: "#55617a", marginBottom: 8 }}>
         {plan.label}
       </div>
 
       <div style={{
         display: "inline-flex", alignItems: "center", gap: 5,
-        background: "linear-gradient(90deg,#0b8257,#e7f5ef)",
+        background: "#0b8257",
         color: "#fff", fontSize: 11, fontWeight: 700, padding: "3px 10px",
         borderRadius: 6, marginBottom: 10,
       }}>
@@ -522,16 +522,16 @@ function PlanCard({
         <span style={{ fontSize: "clamp(28px,6vw,38px)", fontWeight: 900, lineHeight: 1.1 }}>
           {plan.qtyLabel}
         </span>
-        <span style={{ fontSize: 14, color: "rgba(255,255,255,0.5)", marginLeft: 4 }}>Views</span>
+        <span style={{ fontSize: 14, color: "#55617a", marginLeft: 4 }}>Views</span>
       </div>
 
-      <div style={{ fontSize: 12, color: "rgba(255,255,255,0.3)", textDecoration: "line-through", marginBottom: 2 }}>
+      <div style={{ fontSize: 12, color: "#646d7d", textDecoration: "line-through", marginBottom: 2 }}>
         ${plan.originalPrice.toFixed(2)}
       </div>
 
       <div style={{
         fontSize: "clamp(26px,5vw,34px)", fontWeight: 900, lineHeight: 1.1,
-        background: "linear-gradient(90deg,#ccd5fb,#ccd5fb)",
+        background: "#ccd5fb",
         WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
         marginBottom: 8,
       }}>
@@ -544,21 +544,21 @@ function PlanCard({
           fontWeight: 800, padding: "2px 8px", borderRadius: 5, letterSpacing: .4,
         }}>-50% OFF</span>
         <span style={{
-          background: "rgba(99,102,241,0.2)", color: "#ccd5fb", fontSize: 10,
-          fontWeight: 700, padding: "2px 8px", borderRadius: 5, border: "1px solid rgba(99,102,241,0.3)",
+          background: "rgba(35,64,224,0.2)", color: "#1e3ad6", fontSize: 10,
+          fontWeight: 700, padding: "2px 8px", borderRadius: 5, border: "1px solid rgba(35,64,224,0.3)",
         }}>🔴 {plan.coupons} COUPONS LEFT</span>
       </div>
 
       <div style={{ marginBottom: 14 }}>
         {BULLETS.map((b) => (
-          <div key={b} style={{ display: "flex", gap: 7, alignItems: "center", fontSize: 11, color: "rgba(255,255,255,0.6)", marginBottom: 5 }}>
+          <div key={b} style={{ display: "flex", gap: 7, alignItems: "center", fontSize: 11, color: "#55617a", marginBottom: 5 }}>
             <span style={{ color: "#0b8257", fontWeight: 700, flexShrink: 0 }}>✓</span>
             {b}
           </div>
         ))}
       </div>
 
-      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, color: "rgba(255,255,255,0.4)", marginBottom: 14 }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, color: "#646d7d", marginBottom: 14 }}>
         <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#0b8257", flexShrink: 0 }} />
         Last purchased {plan.minutesAgo} minutes ago
       </div>
@@ -569,11 +569,11 @@ function PlanCard({
           width: "100%", border: "none", borderRadius: 12,
           padding: "13px 10px",
           background: plan.popular
-            ? "linear-gradient(90deg,#ccd5fb,#ccd5fb)"
-            : "rgba(99,102,241,0.2)",
+            ? "#ccd5fb"
+            : "rgba(35,64,224,0.2)",
           color: "#fff", fontSize: 13, fontWeight: 800,
           cursor: "pointer", letterSpacing: .2,
-          boxShadow: plan.popular ? "0 3px 18px rgba(99,102,241,0.35)" : "none",
+          boxShadow: plan.popular ? "0 3px 18px rgba(35,64,224,0.35)" : "none",
           transition: "opacity .2s",
         }}
       >

@@ -29,7 +29,7 @@ export default function Up4() {
 
       {/* Top urgency banner */}
       <div style={{
-        background: "linear-gradient(90deg, #eef1fe, #2340e0)",
+        background: "#eef1fe",
         color: "#fff",
         textAlign: "center",
         padding: "10px 16px",
@@ -48,9 +48,9 @@ export default function Up4() {
         {/* Badge */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
           <span style={{
-            background: "rgba(59,130,246,0.15)",
-            border: "1px solid rgba(59,130,246,0.4)",
-            color: "#ccd5fb",
+            background: "rgba(30,58,214,0.15)",
+            border: "1px solid rgba(30,58,214,0.4)",
+            color: "#1e3ad6",
             borderRadius: 20,
             padding: "5px 14px",
             fontSize: 12,
@@ -64,13 +64,13 @@ export default function Up4() {
         {/* Headline */}
         <h1 style={{ textAlign: "center", fontSize: "clamp(26px, 6vw, 40px)", fontWeight: 900, lineHeight: 1.2, marginBottom: 16 }}>
           {tr("Your followers arrived.", "Tus seguidores llegaron.")}{" "}
-          <span style={{ background: "linear-gradient(90deg, #b3291e, #b3291e)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "#b3291e", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             {tr("Will they stay?", "¿Se quedarán?")}
           </span>
         </h1>
 
         {/* Sub */}
-        <p style={{ textAlign: "center", color: "rgba(255,255,255,0.55)", fontSize: 15, lineHeight: 1.7, marginBottom: 36 }}>
+        <p style={{ textAlign: "center", color: "#55617a", fontSize: 15, lineHeight: 1.7, marginBottom: 36 }}>
           {tr(
             "Instagram's algorithm is ruthless. When it detects a sudden spike in followers — even if they're 100% real — it quietly removes them within days. Most people don't even notice until it's too late.",
             "El algoritmo de Instagram es implacable. Cuando detecta un aumento repentino de seguidores — incluso si son 100% reales — los elimina silenciosamente en días. La mayoría no lo nota hasta que es demasiado tarde.",
@@ -79,13 +79,13 @@ export default function Up4() {
 
         {/* The hidden problem */}
         <div style={{
-          background: "rgba(239,68,68,0.07)",
-          border: "1px solid rgba(239,68,68,0.2)",
+          background: "rgba(179,41,30,0.07)",
+          border: "1px solid rgba(179,41,30,0.2)",
           borderRadius: 16,
           padding: "24px",
           marginBottom: 20,
         }}>
-          <div style={{ fontWeight: 800, fontSize: 15, marginBottom: 16, color: "#ccd5fb" }}>
+          <div style={{ fontWeight: 800, fontSize: 15, marginBottom: 16, color: "#1e3ad6" }}>
             🚨 {tr("Why Instagram removes your followers", "Por qué Instagram elimina tus seguidores")}
           </div>
 
@@ -126,8 +126,8 @@ export default function Up4() {
             }}>
               <span style={{ fontSize: 22, flexShrink: 0, lineHeight: 1 }}>{item.icon}</span>
               <div>
-                <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4, color: "#ccd5fb" }}>{item.title}</div>
-                <div style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", lineHeight: 1.6 }}>{item.desc}</div>
+                <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4, color: "#1e3ad6" }}>{item.title}</div>
+                <div style={{ fontSize: 13, color: "#55617a", lineHeight: 1.6 }}>{item.desc}</div>
               </div>
             </div>
           ))}
@@ -135,8 +135,8 @@ export default function Up4() {
 
         {/* Stat callout */}
         <div style={{
-          background: "rgba(251,191,36,0.08)",
-          border: "1px solid rgba(251,191,36,0.25)",
+          background: "rgba(138,82,7,0.08)",
+          border: "1px solid rgba(138,82,7,0.25)",
           borderRadius: 12,
           padding: "16px 20px",
           marginBottom: 20,
@@ -145,7 +145,7 @@ export default function Up4() {
           alignItems: "center",
         }}>
           <span style={{ fontSize: 28, flexShrink: 0 }}>⚠️</span>
-          <p style={{ margin: 0, fontSize: 13, color: "rgba(255,255,255,0.65)", lineHeight: 1.6 }}>
+          <p style={{ margin: 0, fontSize: 13, color: "#55617a", lineHeight: 1.6 }}>
             <strong style={{ color: "#8a5207" }}>
               {tr(
                 "Without retention protection, up to 20–30% of followers can disappear within the first 7 days.",
@@ -161,8 +161,8 @@ export default function Up4() {
 
         {/* The solution */}
         <div style={{
-          background: "rgba(16,185,129,0.07)",
-          border: "1px solid rgba(16,185,129,0.25)",
+          background: "rgba(11,130,87,0.07)",
+          border: "1px solid rgba(11,130,87,0.25)",
           borderRadius: 16,
           padding: "24px",
           marginBottom: 28,
@@ -177,7 +177,7 @@ export default function Up4() {
             tr("No need to place a new order, no questions asked", "No necesitas hacer un nuevo pedido, sin preguntas"),
             tr("Valid for the full quantity of your order", "Válido para la cantidad completa de tu pedido"),
           ].map((item, i) => (
-            <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 10, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
+            <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 10, fontSize: 13, color: "#55617a" }}>
               <span style={{ color: "#0b8257", flexShrink: 0, marginTop: 1, fontWeight: 700 }}>✓</span>
               {item}
             </div>
@@ -186,13 +186,13 @@ export default function Up4() {
 
         {/* CTA card */}
         <div style={{
-          background: "linear-gradient(135deg, rgba(29,78,216,0.15), rgba(99,102,241,0.15))",
-          border: "1px solid rgba(99,102,241,0.35)",
+          background: "rgba(35,64,224,0.15)",
+          border: "1px solid rgba(35,64,224,0.35)",
           borderRadius: 20,
           padding: "32px 24px",
           textAlign: "center",
         }}>
-          <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: 1.2, color: "rgba(255,255,255,0.4)", marginBottom: 12 }}>
+          <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: 1.2, color: "#646d7d", marginBottom: 12 }}>
             🔒 {tr("ADD TO YOUR ORDER — ONE TIME ONLY", "AÑADIR A TU PEDIDO — SOLO UNA VEZ")}
           </div>
 
@@ -200,7 +200,7 @@ export default function Up4() {
             <span style={{
               fontSize: 56,
               fontWeight: 900,
-              background: "linear-gradient(90deg, #ccd5fb, #ccd5fb)",
+              background: "#ccd5fb",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               lineHeight: 1.1,
@@ -209,7 +209,7 @@ export default function Up4() {
             </span>
           </div>
 
-          <div style={{ color: "rgba(255,255,255,0.35)", fontSize: 12, marginBottom: 24 }}>
+          <div style={{ color: "#646d7d", fontSize: 12, marginBottom: 24 }}>
             {tr("One-time · 30-day coverage · Covers your entire order", "Una sola vez · Cobertura de 30 días · Cubre todo tu pedido")}
           </div>
 
@@ -221,7 +221,7 @@ export default function Up4() {
             }}
             style={{
               display: "block",
-              background: "linear-gradient(90deg, #2340e0, #2340e0)",
+              background: "#2340e0",
               color: "#fff",
               borderRadius: 14,
               padding: "20px 24px",
@@ -229,7 +229,7 @@ export default function Up4() {
               fontSize: 16,
               textDecoration: "none",
               letterSpacing: 0.3,
-              boxShadow: "0 4px 28px rgba(99,102,241,0.45)",
+              boxShadow: "0 4px 28px rgba(35,64,224,0.45)",
               marginBottom: 14,
               transition: "opacity .2s",
             }}
@@ -244,14 +244,14 @@ export default function Up4() {
             onClick={() => track("up4_declined")}
             style={{
               display: "block",
-              color: "rgba(255,255,255,0.25)",
+              color: "#646d7d",
               fontSize: 12,
               textDecoration: "none",
               padding: "8px",
               transition: "color .2s",
             }}
-            onMouseEnter={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.5)")}
-            onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(255,255,255,0.25)")}
+            onMouseEnter={(e) => (e.currentTarget.style.color = "rgba(14,23,38,0.14)")}
+            onMouseLeave={(e) => (e.currentTarget.style.color = "rgba(14,23,38,0.10)")}
           >
             {tr(
               "No thanks — I'll risk losing my followers",
@@ -259,13 +259,13 @@ export default function Up4() {
             )}
           </a>
 
-          <p style={{ color: "rgba(255,255,255,0.3)", fontSize: 11, marginTop: 8, marginBottom: 0 }}>
+          <p style={{ color: "#646d7d", fontSize: 11, marginTop: 8, marginBottom: 0 }}>
             🔐 {tr("Secure checkout · Instant activation · Cancel anytime", "Pago seguro · Activación instantánea · Cancela cuando quieras")}
           </p>
         </div>
 
         {/* Footer */}
-        <p style={{ textAlign: "center", color: "rgba(255,255,255,0.15)", fontSize: 11, marginTop: 32 }}>
+        <p style={{ textAlign: "center", color: "#646d7d", fontSize: 11, marginTop: 32 }}>
           InstaPop · {tr("Follower Retention Guarantee · 30-day coverage", "Garantía de Retención · Cobertura de 30 días")}
         </p>
 

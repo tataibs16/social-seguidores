@@ -843,11 +843,11 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
         <div style={{ position: "fixed", inset: 0, zIndex: 999, display: "flex", alignItems: "center", justifyContent: "center", padding: 20 }}>
           <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.65)", backdropFilter: "blur(4px)" }} onClick={() => setPendingProfile(null)} />
           <div style={{ position: "relative", background: "#eef1fe", borderRadius: 20, padding: "28px 24px", maxWidth: 360, width: "100%", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
-            <button onClick={() => setPendingProfile(null)} style={{ position: "absolute", top: 12, right: 14, background: "rgba(255,255,255,0.12)", border: "none", borderRadius: "50%", width: 28, height: 28, color: "#fff", cursor: "pointer", fontSize: 14, display: "flex", alignItems: "center", justifyContent: "center" }}>✕</button>
+            <button onClick={() => setPendingProfile(null)} style={{ position: "absolute", top: 12, right: 14, background: "rgba(14,23,38,0.07)", border: "none", borderRadius: "50%", width: 28, height: 28, color: "#fff", cursor: "pointer", fontSize: 14, display: "flex", alignItems: "center", justifyContent: "center" }}>✕</button>
             <h3 style={{ margin: "0 0 6px", fontSize: 18, fontWeight: 800, textAlign: "center", color: "#fff" }}>
               {tr("Is this really your profile?", "¿Es este realmente tu perfil?")}
             </h3>
-            <p style={{ margin: "0 0 20px", fontSize: 13, color: "rgba(255,255,255,0.5)", textAlign: "center", lineHeight: 1.5 }}>
+            <p style={{ margin: "0 0 20px", fontSize: 13, color: "#55617a", textAlign: "center", lineHeight: 1.5 }}>
               {tr("Confirm so we can personalize your experience correctly.", "Confirma para que podamos personalizar tu experiencia correctamente.")}
             </p>
             <div style={{ background: "#eef1fe", borderRadius: 14, padding: "14px 16px", display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
@@ -855,20 +855,20 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
               <div>
                 <div style={{ fontWeight: 700, fontSize: 15, color: "#fff", display: "flex", alignItems: "center", gap: 5 }}>
                   {pendingProfile.full_name || `@${pendingProfile.username}`}
-                  {pendingProfile.is_verified && <span style={{ color: "#ccd5fb", fontSize: 13 }}>✓</span>}
+                  {pendingProfile.is_verified && <span style={{ color: "#1e3ad6", fontSize: 13 }}>✓</span>}
                 </div>
-                <div style={{ color: "rgba(255,255,255,0.45)", fontSize: 13, marginBottom: 4 }}>@{pendingProfile.username}</div>
-                <div style={{ display: "flex", gap: 12, fontSize: 12, color: "rgba(255,255,255,0.55)" }}>
+                <div style={{ color: "#646d7d", fontSize: 13, marginBottom: 4 }}>@{pendingProfile.username}</div>
+                <div style={{ display: "flex", gap: 12, fontSize: 12, color: "#55617a" }}>
                   <span><strong style={{ color: "#fff" }}>{formatCount(pendingProfile.follower_count)}</strong> {tr("followers", "seguidores")}</span>
                   <span><strong style={{ color: "#fff" }}>{formatCount(pendingProfile.media_count)}</strong> {tr("posts", "publicaciones")}</span>
                 </div>
               </div>
             </div>
             <div style={{ display: "flex", gap: 10 }}>
-              <button onClick={() => setPendingProfile(null)} style={{ flex: 1, background: "rgba(255,255,255,0.1)", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>
+              <button onClick={() => setPendingProfile(null)} style={{ flex: 1, background: "rgba(14,23,38,0.07)", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>
                 {tr("Change @", "Cambiar @")}
               </button>
-              <button onClick={confirmProfile} style={{ flex: 1.6, background: "linear-gradient(90deg, #ccd5fb, #2340e0)", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 800, fontSize: 14, cursor: "pointer" }}>
+              <button onClick={confirmProfile} style={{ flex: 1.6, background: "#ccd5fb", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 800, fontSize: 14, cursor: "pointer" }}>
                 {tr("Yes, that's me →", "Sí, ese soy yo →")}
               </button>
             </div>
@@ -941,8 +941,8 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
                       <div className="ig-sim__avatar-ring" />
                       <div className="ig-sim__avatar">
                         <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
-                          <circle cx="18" cy="13" r="7" fill="rgba(255,255,255,0.7)" />
-                          <ellipse cx="18" cy="30" rx="13" ry="8" fill="rgba(255,255,255,0.7)" />
+                          <circle cx="18" cy="13" r="7" fill="rgba(14,23,38,0.14)" />
+                          <ellipse cx="18" cy="30" rx="13" ry="8" fill="rgba(14,23,38,0.14)" />
                         </svg>
                       </div>
                     </div>
@@ -1719,11 +1719,11 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
             {/* Progress bar */}
             {profile && (
               <div style={{ marginBottom: 10 }}>
-                <div style={{ display: "flex", justifyContent: "space-between", fontSize: 11, fontWeight: 700, color: "rgba(255,255,255,0.5)", marginBottom: 4, letterSpacing: 0.3, textTransform: "uppercase" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", fontSize: 11, fontWeight: 700, color: "#55617a", marginBottom: 4, letterSpacing: 0.3, textTransform: "uppercase" }}>
                   <span>NOW: {formatCount(profile.follower_count)}</span>
-                  <span style={{ color: "#ccd5fb" }}>AFTER: {formatCount(profile.follower_count + parsePlanFollowers(plan.total))}</span>
+                  <span style={{ color: "#1e3ad6" }}>AFTER: {formatCount(profile.follower_count + parsePlanFollowers(plan.total))}</span>
                 </div>
-                <div style={{ height: 7, borderRadius: 99, background: "rgba(255,255,255,0.08)", overflow: "hidden", display: "flex" }}>
+                <div style={{ height: 7, borderRadius: 99, background: "rgba(14,23,38,0.07)", overflow: "hidden", display: "flex" }}>
                   {(() => {
                     const current = profile.follower_count;
                     const gain = parsePlanFollowers(plan.total);
@@ -1732,7 +1732,7 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
                     return (
                       <>
                         <div style={{ height: "100%", width: `${greyPct}%`, background: "#edeff3", flexShrink: 0 }} />
-                        <div style={{ height: "100%", flex: 1, background: "linear-gradient(90deg,#ccd5fb,#2340e0,#b3291e)" }} />
+                        <div style={{ height: "100%", flex: 1, background: "#ccd5fb" }} />
                       </>
                     );
                   })()}
@@ -1742,7 +1742,7 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
 
             {/* FREE BONUS box */}
             {plan.name !== "Starter" && plan.name !== "Growth" && (
-              <div style={{ background: "rgba(16,185,129,0.1)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 10, padding: "7px 12px", marginBottom: 8, display: "flex", alignItems: "center", gap: 8 }}>
+              <div style={{ background: "rgba(11,130,87,0.1)", border: "1px solid rgba(11,130,87,0.3)", borderRadius: 10, padding: "7px 12px", marginBottom: 8, display: "flex", alignItems: "center", gap: 8 }}>
                 <span style={{ fontSize: 18, flexShrink: 0 }}>🎁</span>
                 <div>
                   <div style={{ fontSize: 9, fontWeight: 800, color: "#0b8257", letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 1 }}>FREE BONUS INCLUDED</div>
@@ -1758,29 +1758,29 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
                 { icon: "🔒", title: "No password", sub: "needed" },
                 { icon: "🛡️", title: "30-day", sub: "Refill" },
               ].map((item) => (
-                <div key={item.title} style={{ flex: 1, background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", borderRadius: 10, padding: "6px 4px", textAlign: "center" }}>
+                <div key={item.title} style={{ flex: 1, background: "rgba(14,23,38,0.04)", border: "1px solid rgba(14,23,38,0.07)", borderRadius: 10, padding: "6px 4px", textAlign: "center" }}>
                   <div style={{ fontSize: 16, lineHeight: 1, marginBottom: 3 }}>{item.icon}</div>
                   <div style={{ fontSize: 11, fontWeight: 700, color: "#fff", lineHeight: 1.2, whiteSpace: "nowrap" }}>{item.title}</div>
-                  <div style={{ fontSize: 10, color: "rgba(255,255,255,0.5)", lineHeight: 1.2 }}>{item.sub}</div>
+                  <div style={{ fontSize: 10, color: "#55617a", lineHeight: 1.2 }}>{item.sub}</div>
                 </div>
               ))}
             </div>
 
             {/* ONE-TIME PAYMENT */}
-            <div style={{ background: "rgba(16,185,129,0.07)", border: "1px solid rgba(16,185,129,0.25)", borderRadius: 12, padding: "8px 12px", marginBottom: 10, display: "flex", alignItems: "center", gap: 10 }}>
+            <div style={{ background: "rgba(11,130,87,0.07)", border: "1px solid rgba(11,130,87,0.25)", borderRadius: 12, padding: "8px 12px", marginBottom: 10, display: "flex", alignItems: "center", gap: 10 }}>
               <div style={{ width: 22, height: 22, borderRadius: "50%", background: "#0b8257", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                 <span style={{ color: "#fff", fontSize: 12, fontWeight: 900 }}>✓</span>
               </div>
               <div>
                 <div style={{ fontSize: 10, fontWeight: 800, color: "#0b8257", letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 1 }}>ONE-TIME PAYMENT</div>
-                <div style={{ fontSize: 12, fontWeight: 600, color: "rgba(255,255,255,0.85)", lineHeight: 1.3 }}>Pay once. No subscription. No recurring charges.</div>
+                <div style={{ fontSize: 12, fontWeight: 600, color: "#55617a", lineHeight: 1.3 }}>Pay once. No subscription. No recurring charges.</div>
               </div>
             </div>
 
             {/* Email + name fields */}
             <div className="modal__preorder-fields" style={{ ...modalPreorderStyles.wrap, margin: "0 0 12px" }}>
               <div ref={emailFieldRef} style={modalPreorderStyles.fieldGroup}>
-                <label htmlFor="modal-step2-email" style={{ ...modalPreorderStyles.label, fontSize: 13, color: "rgba(255,255,255,0.7)" }}>
+                <label htmlFor="modal-step2-email" style={{ ...modalPreorderStyles.label, fontSize: 13, color: "#55617a" }}>
                   {tr("Email address", "Dirección de email")} <span style={modalPreorderStyles.requiredMark}>*</span>
                 </label>
                 <input
@@ -1890,18 +1890,18 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
     width: 56,
     height: 56,
     borderRadius: "50%",
-    border: "2px solid rgba(139, 92, 246, 0.4)",
+    border: "2px solid rgba(35,64,224, 0.4)",
     objectFit: "cover",
     flexShrink: 0,
-    background: "rgba(255, 255, 255, 0.05)",
+    background: "rgba(14,23,38,0.04)",
   },
   profileAvatarFallback: {
     width: 56,
     height: 56,
     borderRadius: "50%",
-    border: "2px solid rgba(139, 92, 246, 0.4)",
+    border: "2px solid rgba(35,64,224, 0.4)",
     background:
-      "linear-gradient(135deg, rgba(139,92,246,0.25), rgba(236,72,153,0.2))",
+      "rgba(35,64,224,0.25)",
     flexShrink: 0,
   },
   profileText: {
@@ -1931,7 +1931,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
   },
   profileMeta: {
     fontSize: 13,
-    color: "rgba(255, 255, 255, 0.6)",
+    color: "#55617a",
     marginTop: 2,
     overflow: "hidden",
     textOverflow: "ellipsis",
@@ -1939,8 +1939,8 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
   },
   planCard: {
     background:
-      "linear-gradient(135deg, rgba(139,92,246,0.12), rgba(236,72,153,0.08), rgba(249,115,22,0.06))",
-    border: "1px solid rgba(139, 92, 246, 0.25)",
+      "rgba(35,64,224,0.12)",
+    border: "1px solid rgba(35,64,224, 0.25)",
     borderRadius: 14,
     padding: "10px 12px",
     marginBottom: 10,
@@ -1958,7 +1958,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
     lineHeight: 1,
   },
   planHeadlineGradient: {
-    background: "linear-gradient(135deg, #ccd5fb, #2340e0, #b3291e)",
+    background: "#ccd5fb",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     backgroundClip: "text",
@@ -1969,7 +1969,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
   },
   planBreakdown: {
     fontSize: 12,
-    color: "rgba(255, 255, 255, 0.55)",
+    color: "#55617a",
     fontWeight: 600,
   },
   planStatsRow: {
@@ -1977,7 +1977,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
     justifyContent: "space-between",
     alignItems: "center",
     fontSize: 13,
-    color: "rgba(255, 255, 255, 0.85)",
+    color: "#55617a",
     gap: 12,
   },
   planStatsLeft: {
@@ -1993,7 +1993,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
   planPriceGradient: {
     fontSize: 18,
     fontWeight: 800,
-    background: "linear-gradient(135deg, #2340e0, #b3291e)",
+    background: "#2340e0",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     backgroundClip: "text",
@@ -2021,7 +2021,7 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
     margin: 0,
     fontSize: 13,
     fontWeight: 700,
-    color: "rgba(255, 255, 255, 0.85)",
+    color: "#55617a",
     lineHeight: 1.4,
     letterSpacing: 0.1,
   },
@@ -2042,14 +2042,14 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
     fontWeight: 800,
   },
   optionalMark: {
-    color: "rgba(255, 255, 255, 0.45)",
+    color: "#646d7d",
     fontWeight: 600,
     fontSize: 12,
   },
   input: {
     width: "100%",
-    background: "rgba(255, 255, 255, 0.06)",
-    border: "1.5px solid rgba(139, 92, 246, 0.3)",
+    background: "rgba(14,23,38,0.04)",
+    border: "1.5px solid rgba(35,64,224, 0.3)",
     borderRadius: 10,
     padding: "12px 14px",
     fontSize: 15,
@@ -2064,23 +2064,23 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
   },
   inputError: {
     borderColor: "#b3291e",
-    background: "rgba(239, 68, 68, 0.08)",
+    background: "rgba(179,41,30, 0.08)",
   },
   error: {
     margin: 0,
-    color: "#ccd5fb",
+    color: "#1e3ad6",
     fontSize: 12,
     fontWeight: 700,
   },
   fieldHelper: {
     margin: 0,
-    color: "rgba(255, 255, 255, 0.5)",
+    color: "#55617a",
     fontSize: 12,
     lineHeight: 1.4,
   },
   duplicateBox: {
-    background: "rgba(245, 158, 11, 0.12)",
-    border: "1.5px solid rgba(245, 158, 11, 0.55)",
+    background: "rgba(138,82,7, 0.12)",
+    border: "1.5px solid rgba(138,82,7, 0.55)",
     borderRadius: 10,
     padding: "12px 14px",
     display: "flex",
@@ -2088,18 +2088,18 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
     gap: 6,
   },
   duplicateTitle: {
-    color: "#f0dcb4",
+    color: "#8a5207",
     fontSize: 13,
     fontWeight: 800,
     lineHeight: 1.3,
   },
   duplicateBody: {
-    color: "#f0dcb4",
+    color: "#8a5207",
     fontSize: 12,
     lineHeight: 1.5,
   },
   duplicateLink: {
-    color: "#f0dcb4",
+    color: "#8a5207",
     fontWeight: 700,
     textDecoration: "underline",
   },
@@ -2129,9 +2129,9 @@ function Header({ onBack }: { onBack?: () => void }) {
           {onBack && (
             <button
               onClick={onBack}
-              style={{ background: "none", border: "none", color: "rgba(255,255,255,0.7)", cursor: "pointer", fontSize: 14, display: "flex", alignItems: "center", gap: 6, padding: "6px 10px", borderRadius: 8, transition: "color .2s" }}
+              style={{ background: "none", border: "none", color: "#55617a", cursor: "pointer", fontSize: 14, display: "flex", alignItems: "center", gap: 6, padding: "6px 10px", borderRadius: 8, transition: "color .2s" }}
               onMouseEnter={e => (e.currentTarget.style.color = "#fff")}
-              onMouseLeave={e => (e.currentTarget.style.color = "rgba(255,255,255,0.7)")}
+              onMouseLeave={e => (e.currentTarget.style.color = "rgba(14,23,38,0.14)")}
             >
               ← {tr("Back", "Atrás")}
             </button>
@@ -2257,7 +2257,7 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
           {isNichado ? (
             <>
               {/* Green badge */}
-              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#0b8257", fontWeight: 600, marginBottom: 16 }}>
+              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(11,130,87,0.12)", border: "1px solid rgba(11,130,87,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#0b8257", fontWeight: 600, marginBottom: 16 }}>
                 <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#0b8257", flexShrink: 0, display: "inline-block" }} />
                 100% Real & Active Followers
               </div>
@@ -2287,20 +2287,20 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
               </p>
 
               {/* Meta Ads vs InstaPop comparison */}
-              <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 14, padding: "16px 20px", margin: "20px 0" }}>
+              <div style={{ background: "rgba(14,23,38,0.04)", border: "1px solid rgba(14,23,38,0.07)", borderRadius: 14, padding: "16px 20px", margin: "20px 0" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
                   <span style={{ fontSize: 18 }}>⚡</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>Meta Ads:</strong></span>
                   <span style={{ color: "#b3291e", fontWeight: 700, textDecoration: "line-through", fontSize: 14 }}>$800+</span>
-                  <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
+                  <span style={{ color: "#646d7d", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
-                <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(14,23,38,0.04)" }}>
                   <span style={{ fontSize: 18 }}>✨</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>InstaPop:</strong></span>
-                  <span style={{ color: "#ccd5fb", fontWeight: 800, fontSize: 16 }}>$39.90</span>
-                  <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
+                  <span style={{ color: "#1e3ad6", fontWeight: 800, fontSize: 16 }}>$39.90</span>
+                  <span style={{ color: "#646d7d", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
-                <div style={{ fontSize: 13, color: "rgba(255,255,255,0.6)", textAlign: "center" }}>
+                <div style={{ fontSize: 13, color: "#55617a", textAlign: "center" }}>
                   💰 {tr("You save", "Ahorras")} <strong style={{ color: "#8a5207" }}>$760.1+</strong> — {tr("same result, 24h delivery", "mismo resultado, entrega en 24h")}
                 </div>
               </div>
@@ -2313,12 +2313,12 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
               </div>
 
               {/* Trust badges */}
-              <div style={{ display: "flex", gap: 18, flexWrap: "wrap", justifyContent: "center", marginTop: 14, fontSize: 12, color: "rgba(255,255,255,0.5)" }}>
+              <div style={{ display: "flex", gap: 18, flexWrap: "wrap", justifyContent: "center", marginTop: 14, fontSize: 12, color: "#55617a" }}>
                 <span>🛡️ {tr("30-day refund", "Reembolso 30 días")}</span>
                 <span>🔒 {tr("No password", "Sin contraseña")}</span>
                 <span>⚡ {tr("24h delivery", "Entrega 24h")}</span>
               </div>
-              <div style={{ textAlign: "center", marginTop: 8, fontSize: 12, color: "rgba(255,255,255,0.4)" }}>
+              <div style={{ textAlign: "center", marginTop: 8, fontSize: 12, color: "#646d7d" }}>
                 ⭐⭐⭐⭐⭐ 4.9/5 · {tr("Over 50,000 creators trust InstaPop", "Más de 50,000 creadores confían en InstaPop")}
               </div>
             </>
@@ -2326,14 +2326,14 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
             <>
               {/* Live pill */}
               <div className="hero__live-pill" style={{ display: "flex", justifyContent: "center", marginBottom: 16 }}>
-                <span style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 20, padding: "5px 14px", fontSize: 13, color: "rgba(255,255,255,0.75)" }}>
+                <span style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "#646d7d", border: "1px solid #646d7d", borderRadius: 20, padding: "5px 14px", fontSize: 13, color: "#55617a" }}>
                   <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#b3291e", flexShrink: 0, boxShadow: "0 0 6px #b3291e", display: "inline-block" }} />
                   <strong style={{ color: "#fff" }}>247 creators</strong>&nbsp;are growing right now
                 </span>
               </div>
 
               {/* Green smaller badge */}
-              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#0b8257", fontWeight: 600, marginBottom: 16 }}>
+              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(11,130,87,0.12)", border: "1px solid rgba(11,130,87,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#0b8257", fontWeight: 600, marginBottom: 16 }}>
                 <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#0b8257", flexShrink: 0, display: "inline-block" }} />
                 100% Real & Active Followers
               </div>
@@ -2365,20 +2365,20 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
               </p>
 
               {/* Meta Ads vs InstaPop comparison */}
-              <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 14, padding: "16px 20px", margin: "20px 0" }}>
+              <div style={{ background: "rgba(14,23,38,0.04)", border: "1px solid rgba(14,23,38,0.07)", borderRadius: 14, padding: "16px 20px", margin: "20px 0" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
                   <span style={{ fontSize: 18 }}>⚡</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>Meta Ads:</strong></span>
                   <span style={{ color: "#b3291e", fontWeight: 700, textDecoration: "line-through", fontSize: 14 }}>$800+</span>
-                  <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
+                  <span style={{ color: "#646d7d", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
-                <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(14,23,38,0.04)" }}>
                   <span style={{ fontSize: 18 }}>✨</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>InstaPop:</strong></span>
-                  <span style={{ color: "#ccd5fb", fontWeight: 800, fontSize: 16 }}>$39.90</span>
-                  <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
+                  <span style={{ color: "#1e3ad6", fontWeight: 800, fontSize: 16 }}>$39.90</span>
+                  <span style={{ color: "#646d7d", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
-                <div style={{ fontSize: 13, color: "rgba(255,255,255,0.6)", textAlign: "center" }}>
+                <div style={{ fontSize: 13, color: "#55617a", textAlign: "center" }}>
                   💰 {tr("You save", "Ahorras")} <strong style={{ color: "#8a5207" }}>$760.1+</strong> — {tr("same result, 24h delivery", "mismo resultado, entrega en 24h")}
                 </div>
               </div>
@@ -2391,12 +2391,12 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
               </div>
 
               {/* Trust badges */}
-              <div style={{ display: "flex", gap: 18, flexWrap: "wrap", justifyContent: "center", marginTop: 14, fontSize: 12, color: "rgba(255,255,255,0.5)" }}>
+              <div style={{ display: "flex", gap: 18, flexWrap: "wrap", justifyContent: "center", marginTop: 14, fontSize: 12, color: "#55617a" }}>
                 <span>🛡️ {tr("30-day refund", "Reembolso 30 días")}</span>
                 <span>🔒 {tr("No password", "Sin contraseña")}</span>
                 <span>⚡ {tr("24h delivery", "Entrega 24h")}</span>
               </div>
-              <div style={{ textAlign: "center", marginTop: 8, fontSize: 12, color: "rgba(255,255,255,0.4)" }}>
+              <div style={{ textAlign: "center", marginTop: 8, fontSize: 12, color: "#646d7d" }}>
                 ⭐⭐⭐⭐⭐ 4.9/5 · {tr("Over 50,000 creators trust InstaPop", "Más de 50,000 creadores confían en InstaPop")}
               </div>
             </>
@@ -2700,11 +2700,11 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
 
       {plan.couponSoldOut ? (
         <>
-          <div style={{ fontSize: "0.75rem", color: "rgba(255,255,255,0.38)", fontWeight: 400, marginBottom: 2, textDecoration: "line-through" }}>
+          <div style={{ fontSize: "0.75rem", color: "#646d7d", fontWeight: 400, marginBottom: 2, textDecoration: "line-through" }}>
             {tr("Was", "Era")} {displayWasPrice} {tr("with coupon", "con cupón")}
           </div>
           <div className="plan-card__price" style={{ color: "#fff", WebkitTextFillColor: "#fff", background: "none" }}>{displayPrice}</div>
-          <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 6, padding: "4px 10px", fontSize: 11, fontWeight: 700, color: "#f3c7c2", letterSpacing: 0.4, marginBottom: 8 }}>
+          <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(14,23,38,0.07)", border: "1px solid rgba(14,23,38,0.07)", borderRadius: 6, padding: "4px 10px", fontSize: 11, fontWeight: 700, color: "#b3291e", letterSpacing: 0.4, marginBottom: 8 }}>
             ✕ {tr("COUPON SOLD OUT", "CUPÓN AGOTADO")}
           </div>
         </>
@@ -2718,9 +2718,9 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
             </span>
             {plan.couponLabel && (
               <span style={{
-                background: isLastCoupon ? "rgba(180,30,30,0.25)" : "rgba(255,255,255,0.06)",
-                border: `1px solid ${isLastCoupon ? "rgba(240,80,80,0.4)" : "rgba(255,255,255,0.14)"}`,
-                color: isLastCoupon ? "#f3c7c2" : "rgba(255,255,255,0.65)",
+                background: isLastCoupon ? "rgba(143,33,24,0.25)" : "rgba(14,23,38,0.04)",
+                border: `1px solid ${isLastCoupon ? "rgba(179,41,30,0.4)" : "rgba(14,23,38,0.07)"}`,
+                color: isLastCoupon ? "#f3c7c2" : "rgba(14,23,38,0.14)",
                 borderRadius: 6, padding: "3px 8px", fontSize: 10, fontWeight: 700,
                 display: "flex", alignItems: "center", gap: 4,
               }}>
@@ -2735,9 +2735,9 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
         {displayFeatures.map((f, j) => <li key={j}>{f}</li>)}
       </ul>
       {showCountdown && (
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, background: "rgba(239,68,68,0.12)", border: "1px solid rgba(239,68,68,0.3)", borderRadius: 8, padding: "5px 10px", marginBottom: 8, fontSize: 12, fontWeight: 700, color: "#ccd5fb" }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, background: "rgba(179,41,30,0.12)", border: "1px solid rgba(179,41,30,0.3)", borderRadius: 8, padding: "5px 10px", marginBottom: 8, fontSize: 12, fontWeight: 700, color: "#1e3ad6" }}>
           <span style={{ fontSize: 14 }}>⏱️</span>
-          <span>{tr("Offer expires in", "Oferta expira en")} <span style={{ color: "#f3c7c2", fontVariantNumeric: "tabular-nums" }}>{countdown}</span></span>
+          <span>{tr("Offer expires in", "Oferta expira en")} <span style={{ color: "#b3291e", fontVariantNumeric: "tabular-nums" }}>{countdown}</span></span>
         </div>
       )}
       <div className="plan-card__activity">

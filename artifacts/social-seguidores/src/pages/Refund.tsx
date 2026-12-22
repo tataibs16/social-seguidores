@@ -22,7 +22,7 @@ function randomOrderId() {
 const S: Record<string, React.CSSProperties> = {
   page: {
     minHeight: "100vh",
-    background: "linear-gradient(135deg, #eef1fe 0%, #eef1fe 50%, #eef1fe 100%)",
+    background: "#eef1fe",
     fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
     display: "flex",
     flexDirection: "column",
@@ -33,51 +33,51 @@ const S: Record<string, React.CSSProperties> = {
   },
   wrap: { maxWidth: 500, width: "100%", display: "flex", flexDirection: "column", gap: 20 },
   card: {
-    background: "rgba(255,255,255,0.05)",
-    border: "1px solid rgba(255,255,255,0.12)",
+    background: "rgba(14,23,38,0.04)",
+    border: "1px solid rgba(14,23,38,0.07)",
     borderRadius: 24,
     padding: "36px 32px",
     backdropFilter: "blur(16px)",
-    boxShadow: "0 0 60px rgba(168,85,247,0.1)",
+    boxShadow: "0 0 60px rgba(35,64,224,0.1)",
   },
   label: {
-    fontSize: 12, fontWeight: 800, color: "rgba(255,255,255,0.45)",
+    fontSize: 12, fontWeight: 800, color: "#646d7d",
     marginBottom: 8, display: "block", letterSpacing: "0.07em",
     textTransform: "uppercase" as const,
   },
   input: {
-    width: "100%", background: "rgba(255,255,255,0.06)",
-    border: "1px solid rgba(255,255,255,0.13)", borderRadius: 14,
+    width: "100%", background: "rgba(14,23,38,0.04)",
+    border: "1px solid rgba(14,23,38,0.07)", borderRadius: 14,
     padding: "14px 18px", color: "#fff", fontSize: 15,
     fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
     outline: "none", boxSizing: "border-box" as const,
     marginBottom: 20, transition: "border-color 0.2s",
   },
   select: {
-    width: "100%", background: "rgba(20,5,40,0.97)",
-    border: "1px solid rgba(255,255,255,0.13)", borderRadius: 14,
+    width: "100%", background: "rgba(246,247,249,0.97)",
+    border: "1px solid rgba(14,23,38,0.07)", borderRadius: 14,
     padding: "14px 18px", color: "#fff", fontSize: 15,
     fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
     outline: "none", boxSizing: "border-box" as const,
     marginBottom: 28, appearance: "none" as const,
   },
   btnPrimary: {
-    width: "100%", background: "linear-gradient(90deg, #ccd5fb, #2340e0)",
+    width: "100%", background: "#ccd5fb",
     border: "none", borderRadius: 14, padding: "17px", color: "#fff",
     fontSize: 16, fontWeight: 900, cursor: "pointer", letterSpacing: "0.01em",
-    boxShadow: "0 4px 24px rgba(168,85,247,0.45)",
+    boxShadow: "0 4px 24px rgba(35,64,224,0.45)",
   },
   btnOutline: {
     width: "100%", background: "transparent",
-    border: "1px solid rgba(255,255,255,0.15)", borderRadius: 14,
-    padding: "14px", color: "rgba(255,255,255,0.5)",
+    border: "1px solid rgba(14,23,38,0.07)", borderRadius: 14,
+    padding: "14px", color: "#55617a",
     fontSize: 14, fontWeight: 700, cursor: "pointer", marginTop: 10,
   },
   btnRed: {
-    width: "100%", background: "linear-gradient(90deg, #b3291e, #b3291e)",
+    width: "100%", background: "#b3291e",
     border: "none", borderRadius: 14, padding: "17px", color: "#fff",
     fontSize: 16, fontWeight: 900, cursor: "pointer",
-    boxShadow: "0 4px 20px rgba(220,38,38,0.35)", marginBottom: 10,
+    boxShadow: "0 4px 20px rgba(143,33,24,0.35)", marginBottom: 10,
   },
   tag: {
     display: "inline-block", borderRadius: 999, padding: "5px 16px",
@@ -136,20 +136,20 @@ export default function Refund() {
 
         <div style={{ textAlign: "center", marginBottom: 4 }}>
           <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 54, width: "auto", display: "inline-block" }} />
-          <p style={{ fontSize: 12, color: "rgba(255,255,255,0.3)", marginTop: 5, letterSpacing: "0.03em" }}>
+          <p style={{ fontSize: 12, color: "#646d7d", marginTop: 5, letterSpacing: "0.03em" }}>
             {t("Refund Center · 24/7 Support", "Centro de Reembolsos · Soporte 24/7")}
           </p>
         </div>
 
         {step === "form" && (
           <div style={S.card}>
-            <span style={{ ...S.tag, background: "rgba(168,85,247,0.15)", border: "1px solid rgba(168,85,247,0.35)", color: "#ccd5fb" }}>
+            <span style={{ ...S.tag, background: "rgba(35,64,224,0.15)", border: "1px solid rgba(35,64,224,0.35)", color: "#1e3ad6" }}>
               🛡️ {t("Money-Back Guarantee", "Garantía de Devolución")}
             </span>
             <h1 style={{ fontSize: 22, fontWeight: 900, marginBottom: 8, lineHeight: 1.3 }}>
               {t("Request a Refund", "Solicitar un Reembolso")}
             </h1>
-            <p style={{ fontSize: 14, color: "rgba(255,255,255,0.5)", marginBottom: 28, lineHeight: 1.75 }}>
+            <p style={{ fontSize: 14, color: "#55617a", marginBottom: 28, lineHeight: 1.75 }}>
               {t(
                 "Fill in the details below. We'll locate your order and process your refund quickly and securely.",
                 "Completa los datos a continuación. Localizaremos tu pedido y procesaremos tu reembolso de forma rápida y segura."
@@ -182,7 +182,7 @@ export default function Refund() {
               </select>
 
               {error && (
-                <div style={{ background: "rgba(239,68,68,0.1)", border: "1px solid rgba(239,68,68,0.3)", borderRadius: 12, padding: "11px 16px", fontSize: 13, color: "#ccd5fb", marginBottom: 18, lineHeight: 1.5 }}>
+                <div style={{ background: "rgba(179,41,30,0.1)", border: "1px solid rgba(179,41,30,0.3)", borderRadius: 12, padding: "11px 16px", fontSize: 13, color: "#1e3ad6", marginBottom: 18, lineHeight: 1.5 }}>
                   ⚠️ {error}
                 </div>
               )}
@@ -198,7 +198,7 @@ export default function Refund() {
                 t("⚡ Fast Process", "⚡ Proceso Rápido"),
                 t("✅ Real Guarantee", "✅ Garantía Real"),
               ].map(b => (
-                <span key={b} style={{ fontSize: 11, color: "rgba(255,255,255,0.28)", fontWeight: 700 }}>{b}</span>
+                <span key={b} style={{ fontSize: 11, color: "#646d7d", fontWeight: 700 }}>{b}</span>
               ))}
             </div>
           </div>
@@ -210,16 +210,16 @@ export default function Refund() {
             <h2 style={{ fontSize: 21, fontWeight: 900, marginBottom: 10 }}>
               {t("Looking up your order", "Buscando tu pedido")}{dots}
             </h2>
-            <p style={{ fontSize: 14, color: "rgba(255,255,255,0.45)", marginBottom: 28, lineHeight: 1.7 }}>
-              {t("Searching for", "Buscando")} <strong style={{ color: "#ccd5fb" }}>@{ig}</strong> {t("in our system. Just a moment.", "en nuestro sistema. Un momento.")}
+            <p style={{ fontSize: 14, color: "#646d7d", marginBottom: 28, lineHeight: 1.7 }}>
+              {t("Searching for", "Buscando")} <strong style={{ color: "#1e3ad6" }}>@{ig}</strong> {t("in our system. Just a moment.", "en nuestro sistema. Un momento.")}
             </p>
 
-            <div style={{ background: "rgba(255,255,255,0.06)", borderRadius: 99, height: 7, overflow: "hidden", marginBottom: 24 }}>
+            <div style={{ background: "rgba(14,23,38,0.04)", borderRadius: 99, height: 7, overflow: "hidden", marginBottom: 24 }}>
               <div style={{
                 height: "100%", width: `${Math.min(progress, 100)}%`,
-                background: "linear-gradient(90deg, #ccd5fb, #2340e0)",
+                background: "#ccd5fb",
                 borderRadius: 99, transition: "width 0.3s ease",
-                boxShadow: "0 0 10px rgba(168,85,247,0.5)",
+                boxShadow: "0 0 10px rgba(35,64,224,0.5)",
               }} />
             </div>
 
@@ -229,7 +229,7 @@ export default function Refund() {
                 { label: t("Locating account", "Localizando cuenta") + " @" + ig, done: progress > 55 },
                 { label: t("Confirming order details", "Confirmando detalles del pedido"), done: progress > 85 },
               ].map((item, i) => (
-                <div key={i} style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 13.5, color: item.done ? "#bfe3d3" : "rgba(255,255,255,0.3)", fontWeight: item.done ? 700 : 500, transition: "color 0.4s" }}>
+                <div key={i} style={{ display: "flex", alignItems: "center", gap: 12, fontSize: 13.5, color: item.done ? "#bfe3d3" : "rgba(14,23,38,0.10)", fontWeight: item.done ? 700 : 500, transition: "color 0.4s" }}>
                   <span style={{ fontSize: 15, flexShrink: 0 }}>{item.done ? "✅" : "⏳"}</span>
                   {item.label}
                 </div>
@@ -240,36 +240,36 @@ export default function Refund() {
 
         {step === "confirm" && (
           <div style={S.card}>
-            <span style={{ ...S.tag, background: "rgba(34,197,94,0.1)", border: "1px solid rgba(34,197,94,0.3)", color: "#bfe3d3" }}>
+            <span style={{ ...S.tag, background: "rgba(11,130,87,0.1)", border: "1px solid rgba(11,130,87,0.3)", color: "#0b7a52" }}>
               ✅ {t("Order Found", "Pedido Encontrado")}
             </span>
             <h2 style={{ fontSize: 21, fontWeight: 900, marginBottom: 8 }}>{t("Confirm your refund", "Confirma tu reembolso")}</h2>
-            <p style={{ fontSize: 14, color: "rgba(255,255,255,0.45)", marginBottom: 24, lineHeight: 1.7 }}>
+            <p style={{ fontSize: 14, color: "#646d7d", marginBottom: 24, lineHeight: 1.7 }}>
               {t(
                 "We found your order. Review the details below and confirm if you'd like to proceed with the refund.",
                 "Encontramos tu pedido. Revisa los detalles a continuación y confirma si deseas proceder con el reembolso."
               )}
             </p>
 
-            <div style={{ background: "rgba(168,85,247,0.06)", border: "1px solid rgba(168,85,247,0.2)", borderRadius: 18, padding: "20px 22px", marginBottom: 20, display: "flex", flexDirection: "column", gap: 14 }}>
+            <div style={{ background: "rgba(35,64,224,0.06)", border: "1px solid rgba(35,64,224,0.2)", borderRadius: 18, padding: "20px 22px", marginBottom: 20, display: "flex", flexDirection: "column", gap: 14 }}>
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <span style={{ fontSize: 12, fontWeight: 800, color: "rgba(255,255,255,0.4)", letterSpacing: "0.06em", textTransform: "uppercase" as const }}>{t("Order ID", "ID del Pedido")}</span>
-                <span style={{ fontWeight: 900, fontFamily: "monospace", fontSize: 15, color: "#ccd5fb", letterSpacing: "0.05em" }}>{orderId}</span>
+                <span style={{ fontSize: 12, fontWeight: 800, color: "#646d7d", letterSpacing: "0.06em", textTransform: "uppercase" as const }}>{t("Order ID", "ID del Pedido")}</span>
+                <span style={{ fontWeight: 900, fontFamily: "monospace", fontSize: 15, color: "#1e3ad6", letterSpacing: "0.05em" }}>{orderId}</span>
               </div>
-              <div style={{ height: 1, background: "rgba(255,255,255,0.06)" }} />
+              <div style={{ height: 1, background: "rgba(14,23,38,0.04)" }} />
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                <span style={{ fontSize: 12, fontWeight: 800, color: "rgba(255,255,255,0.4)", letterSpacing: "0.06em", textTransform: "uppercase" as const }}>Instagram</span>
+                <span style={{ fontSize: 12, fontWeight: 800, color: "#646d7d", letterSpacing: "0.06em", textTransform: "uppercase" as const }}>Instagram</span>
                 <span style={{ fontWeight: 900, fontSize: 15 }}>@{ig}</span>
               </div>
             </div>
 
-            <div style={{ background: "rgba(234,179,8,0.07)", border: "1px solid rgba(234,179,8,0.2)", borderRadius: 12, padding: "12px 16px", fontSize: 13, color: "rgba(255,255,255,0.55)", lineHeight: 1.7, marginBottom: 24 }}>
-              <strong style={{ color: "#f0dcb4" }}>{t("Reason:", "Motivo:")}</strong> {reason}
+            <div style={{ background: "rgba(138,82,7,0.07)", border: "1px solid rgba(138,82,7,0.2)", borderRadius: 12, padding: "12px 16px", fontSize: 13, color: "#55617a", lineHeight: 1.7, marginBottom: 24 }}>
+              <strong style={{ color: "#8a5207" }}>{t("Reason:", "Motivo:")}</strong> {reason}
             </div>
 
-            <p style={{ fontSize: 13, color: "rgba(255,255,255,0.35)", lineHeight: 1.7, marginBottom: 22, textAlign: "center" }}>
+            <p style={{ fontSize: 13, color: "#646d7d", lineHeight: 1.7, marginBottom: 22, textAlign: "center" }}>
               {t("By confirming, we'll open the refund process. The amount will be returned in", "Al confirmar, iniciaremos el proceso de reembolso. El monto será devuelto en")}{" "}
-              <strong style={{ color: "rgba(255,255,255,0.6)" }}>30 {t("days", "días")}</strong>.
+              <strong style={{ color: "#55617a" }}>30 {t("days", "días")}</strong>.
             </p>
 
             <button style={S.btnRed} onClick={() => setStep("done")}>
@@ -285,25 +285,25 @@ export default function Refund() {
           <div style={{ ...S.card, textAlign: "center" }}>
             <div style={{
               width: 72, height: 72, borderRadius: "50%",
-              background: "linear-gradient(135deg, #ccd5fb, #2340e0)",
+              background: "#ccd5fb",
               display: "flex", alignItems: "center", justifyContent: "center",
               fontSize: 32, margin: "0 auto 20px",
-              boxShadow: "0 0 40px rgba(168,85,247,0.4)",
+              boxShadow: "0 0 40px rgba(35,64,224,0.4)",
             }}>✓</div>
 
-            <span style={{ ...S.tag, background: "rgba(168,85,247,0.15)", border: "1px solid rgba(168,85,247,0.35)", color: "#ccd5fb" }}>
+            <span style={{ ...S.tag, background: "rgba(35,64,224,0.15)", border: "1px solid rgba(35,64,224,0.35)", color: "#1e3ad6" }}>
               {t("Refund Submitted", "Reembolso Enviado")}
             </span>
 
             <h2 style={{ fontSize: 22, fontWeight: 900, marginBottom: 12, lineHeight: 1.3 }}>
               {t("All done! Your refund has been submitted.", "¡Listo! Tu reembolso ha sido enviado.")}
             </h2>
-            <p style={{ fontSize: 14, color: "rgba(255,255,255,0.55)", lineHeight: 1.85, marginBottom: 28 }}>
+            <p style={{ fontSize: 14, color: "#55617a", lineHeight: 1.85, marginBottom: 28 }}>
               {t(
                 "We've received your request. The amount will be returned to your original payment method in",
                 "Hemos recibido tu solicitud. El monto será devuelto a tu método de pago original en"
               )}{" "}
-              <strong style={{ color: "#ccd5fb" }}>30 {t("days", "días")}</strong>.
+              <strong style={{ color: "#1e3ad6" }}>30 {t("days", "días")}</strong>.
             </p>
 
             <div style={{ display: "flex", flexDirection: "column", gap: 0, textAlign: "left", marginBottom: 28 }}>
@@ -314,29 +314,29 @@ export default function Refund() {
               ].map((item, i) => (
                 <div key={i} style={{ display: "flex", gap: 14, alignItems: "flex-start", paddingBottom: i < 2 ? 20 : 0, position: "relative" }}>
                   {i < 2 && (
-                    <div style={{ position: "absolute", left: 15, top: 32, width: 2, height: "calc(100% - 10px)", background: "rgba(255,255,255,0.07)" }} />
+                    <div style={{ position: "absolute", left: 15, top: 32, width: 2, height: "calc(100% - 10px)", background: "rgba(14,23,38,0.04)" }} />
                   )}
                   <div style={{
                     width: 32, height: 32, borderRadius: "50%", flexShrink: 0,
-                    background: item.done ? "linear-gradient(135deg,#ccd5fb,#2340e0)" : "rgba(255,255,255,0.06)",
-                    border: item.done ? "none" : "1px solid rgba(255,255,255,0.1)",
+                    background: item.done ? "#ccd5fb" : "rgba(14,23,38,0.04)",
+                    border: item.done ? "none" : "1px solid rgba(14,23,38,0.07)",
                     display: "flex", alignItems: "center", justifyContent: "center", fontSize: 14, zIndex: 1,
                   }}>{item.icon}</div>
                   <div style={{ paddingTop: 4 }}>
-                    <div style={{ fontWeight: 800, fontSize: 14, marginBottom: 2, color: item.done ? "#fff" : "rgba(255,255,255,0.5)" }}>{item.title}</div>
-                    <div style={{ fontSize: 12, color: "rgba(255,255,255,0.3)" }}>{item.sub}</div>
+                    <div style={{ fontWeight: 800, fontSize: 14, marginBottom: 2, color: item.done ? "#fff" : "rgba(14,23,38,0.14)" }}>{item.title}</div>
+                    <div style={{ fontSize: 12, color: "#646d7d" }}>{item.sub}</div>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div style={{ fontSize: 12, color: "rgba(255,255,255,0.25)", letterSpacing: "0.02em" }}>
-              ID: <span style={{ fontFamily: "monospace", color: "rgba(255,255,255,0.4)" }}>{orderId}-REF</span>
+            <div style={{ fontSize: 12, color: "#646d7d", letterSpacing: "0.02em" }}>
+              ID: <span style={{ fontFamily: "monospace", color: "#646d7d" }}>{orderId}-REF</span>
             </div>
           </div>
         )}
 
-        <div style={{ textAlign: "center", fontSize: 11, color: "rgba(255,255,255,0.18)", letterSpacing: "0.03em" }}>
+        <div style={{ textAlign: "center", fontSize: 11, color: "#646d7d", letterSpacing: "0.03em" }}>
           Instapop · {t("Customer Support · Available 24/7", "Soporte al Cliente · Disponible 24/7")}
         </div>
       </div>
@@ -344,8 +344,8 @@ export default function Refund() {
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
         * { box-sizing: border-box; margin: 0; padding: 0; }
-        input::placeholder { color: rgba(255,255,255,0.25); }
-        input:focus, select:focus { border-color: rgba(168,85,247,0.55) !important; box-shadow: 0 0 0 3px rgba(168,85,247,0.12); }
+        input::placeholder { color: #646d7d; }
+        input:focus, select:focus { border-color: rgba(35,64,224,0.55) !important; box-shadow: 0 0 0 3px rgba(35,64,224,0.12); }
       `}</style>
     </div>
   );
