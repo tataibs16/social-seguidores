@@ -293,7 +293,7 @@ const UNS = (id: string) => `https://images.unsplash.com/photo-${id}?w=300&h=300
 
 const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
   "Fitness": {
-    accentColor: "#22c55e",
+    accentColor: "#0b8257",
     galleryTitle: "Top Fitness Profiles Blowing Up Worldwide",
     featuresLabel: "Followers Who Love Fitness",
     images: [
@@ -309,7 +309,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Fashion": {
-    accentColor: "#ec4899",
+    accentColor: "#2340e0",
     galleryTitle: "Top Fashion Influencers in the Spotlight",
     featuresLabel: "Followers Who Love Fashion",
     images: [
@@ -325,7 +325,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Food": {
-    accentColor: "#f97316",
+    accentColor: "#b3291e",
     galleryTitle: "Top Chefs and Foodies on Instagram",
     featuresLabel: "Followers Who Love Food",
     images: [
@@ -341,7 +341,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Business": {
-    accentColor: "#6366f1",
+    accentColor: "#ccd5fb",
     galleryTitle: "Top Entrepreneurs and Leaders in the Spotlight",
     featuresLabel: "Followers from the Business World",
     images: [
@@ -357,7 +357,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Gaming": {
-    accentColor: "#8b5cf6",
+    accentColor: "#ccd5fb",
     galleryTitle: "Top Gamers and Streamers Trending Worldwide",
     featuresLabel: "Followers Who Love Gaming",
     images: [
@@ -373,7 +373,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Music": {
-    accentColor: "#ec4899",
+    accentColor: "#2340e0",
     galleryTitle: "Top Artists and Musicians on the Rise Worldwide",
     featuresLabel: "Fans and Music Lovers",
     images: [
@@ -389,7 +389,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Travel": {
-    accentColor: "#06b6d4",
+    accentColor: "#0b8257",
     galleryTitle: "Top Travelers and Travel Bloggers in the Spotlight",
     featuresLabel: "Followers Who Love Travel",
     images: [
@@ -405,7 +405,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Pets": {
-    accentColor: "#f59e0b",
+    accentColor: "#8a5207",
     galleryTitle: "Top Pet Lovers and Vets in the Spotlight",
     featuresLabel: "Followers Who Love Pets",
     images: [
@@ -421,7 +421,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Photography": {
-    accentColor: "#64748b",
+    accentColor: "#2340e0",
     galleryTitle: "Award-Winning Photographers in the Spotlight",
     featuresLabel: "Followers Who Love Photography",
     images: [
@@ -437,7 +437,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Wellness": {
-    accentColor: "#10b981",
+    accentColor: "#0b8257",
     galleryTitle: "Top Wellness and Health Experts in the Spotlight",
     featuresLabel: "Followers Who Love Wellness",
     images: [
@@ -453,7 +453,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Art & Design": {
-    accentColor: "#a855f7",
+    accentColor: "#ccd5fb",
     galleryTitle: "Top Artists and Designers in the Spotlight",
     featuresLabel: "Followers Who Love Art & Design",
     images: [
@@ -469,7 +469,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
     ],
   },
   "Technology": {
-    accentColor: "#3b82f6",
+    accentColor: "#2340e0",
     galleryTitle: "Top Tech Leaders and Devs in the Spotlight",
     featuresLabel: "Followers Who Love Technology",
     images: [
@@ -487,7 +487,7 @@ const NICHE_PAGE_CONFIGS: Record<string, NichePageConfig> = {
 };
 
 const DEFAULT_NICHE_PAGE: NichePageConfig = {
-  accentColor: "#EC4899",
+  accentColor: "#2340e0",
   galleryTitle: "Top Profiles in Your Niche Right Now",
   featuresLabel: "Qualified Niche Followers",
   images: [
@@ -842,7 +842,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
       {pendingProfile && (
         <div style={{ position: "fixed", inset: 0, zIndex: 999, display: "flex", alignItems: "center", justifyContent: "center", padding: 20 }}>
           <div style={{ position: "absolute", inset: 0, background: "rgba(0,0,0,0.65)", backdropFilter: "blur(4px)" }} onClick={() => setPendingProfile(null)} />
-          <div style={{ position: "relative", background: "#1a1730", borderRadius: 20, padding: "28px 24px", maxWidth: 360, width: "100%", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
+          <div style={{ position: "relative", background: "#eef1fe", borderRadius: 20, padding: "28px 24px", maxWidth: 360, width: "100%", boxShadow: "0 20px 60px rgba(0,0,0,0.6)" }}>
             <button onClick={() => setPendingProfile(null)} style={{ position: "absolute", top: 12, right: 14, background: "rgba(255,255,255,0.12)", border: "none", borderRadius: "50%", width: 28, height: 28, color: "#fff", cursor: "pointer", fontSize: 14, display: "flex", alignItems: "center", justifyContent: "center" }}>✕</button>
             <h3 style={{ margin: "0 0 6px", fontSize: 18, fontWeight: 800, textAlign: "center", color: "#fff" }}>
               {tr("Is this really your profile?", "¿Es este realmente tu perfil?")}
@@ -850,12 +850,12 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
             <p style={{ margin: "0 0 20px", fontSize: 13, color: "rgba(255,255,255,0.5)", textAlign: "center", lineHeight: 1.5 }}>
               {tr("Confirm so we can personalize your experience correctly.", "Confirma para que podamos personalizar tu experiencia correctamente.")}
             </p>
-            <div style={{ background: "#0f0d1e", borderRadius: 14, padding: "14px 16px", display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
+            <div style={{ background: "#eef1fe", borderRadius: 14, padding: "14px 16px", display: "flex", alignItems: "center", gap: 14, marginBottom: 20 }}>
               <ProfileAvatar username={pendingProfile.username} picUrl={pendingProfile.profile_pic_url} />
               <div>
                 <div style={{ fontWeight: 700, fontSize: 15, color: "#fff", display: "flex", alignItems: "center", gap: 5 }}>
                   {pendingProfile.full_name || `@${pendingProfile.username}`}
-                  {pendingProfile.is_verified && <span style={{ color: "#60a5fa", fontSize: 13 }}>✓</span>}
+                  {pendingProfile.is_verified && <span style={{ color: "#ccd5fb", fontSize: 13 }}>✓</span>}
                 </div>
                 <div style={{ color: "rgba(255,255,255,0.45)", fontSize: 13, marginBottom: 4 }}>@{pendingProfile.username}</div>
                 <div style={{ display: "flex", gap: 12, fontSize: 12, color: "rgba(255,255,255,0.55)" }}>
@@ -868,7 +868,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
               <button onClick={() => setPendingProfile(null)} style={{ flex: 1, background: "rgba(255,255,255,0.1)", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>
                 {tr("Change @", "Cambiar @")}
               </button>
-              <button onClick={confirmProfile} style={{ flex: 1.6, background: "linear-gradient(90deg, #a855f7, #ec4899)", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 800, fontSize: 14, cursor: "pointer" }}>
+              <button onClick={confirmProfile} style={{ flex: 1.6, background: "linear-gradient(90deg, #ccd5fb, #2340e0)", border: "none", borderRadius: 12, padding: "13px 0", color: "#fff", fontWeight: 800, fontSize: 14, cursor: "pointer" }}>
                 {tr("Yes, that's me →", "Sí, ese soy yo →")}
               </button>
             </div>
@@ -1721,7 +1721,7 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
               <div style={{ marginBottom: 10 }}>
                 <div style={{ display: "flex", justifyContent: "space-between", fontSize: 11, fontWeight: 700, color: "rgba(255,255,255,0.5)", marginBottom: 4, letterSpacing: 0.3, textTransform: "uppercase" }}>
                   <span>NOW: {formatCount(profile.follower_count)}</span>
-                  <span style={{ color: "#a78bfa" }}>AFTER: {formatCount(profile.follower_count + parsePlanFollowers(plan.total))}</span>
+                  <span style={{ color: "#ccd5fb" }}>AFTER: {formatCount(profile.follower_count + parsePlanFollowers(plan.total))}</span>
                 </div>
                 <div style={{ height: 7, borderRadius: 99, background: "rgba(255,255,255,0.08)", overflow: "hidden", display: "flex" }}>
                   {(() => {
@@ -1731,8 +1731,8 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
                     const greyPct = total > 0 ? Math.round((current / total) * 100) : 0;
                     return (
                       <>
-                        <div style={{ height: "100%", width: `${greyPct}%`, background: "#4b5563", flexShrink: 0 }} />
-                        <div style={{ height: "100%", flex: 1, background: "linear-gradient(90deg,#8B5CF6,#EC4899,#F97316)" }} />
+                        <div style={{ height: "100%", width: `${greyPct}%`, background: "#edeff3", flexShrink: 0 }} />
+                        <div style={{ height: "100%", flex: 1, background: "linear-gradient(90deg,#ccd5fb,#2340e0,#b3291e)" }} />
                       </>
                     );
                   })()}
@@ -1745,7 +1745,7 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
               <div style={{ background: "rgba(16,185,129,0.1)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 10, padding: "7px 12px", marginBottom: 8, display: "flex", alignItems: "center", gap: 8 }}>
                 <span style={{ fontSize: 18, flexShrink: 0 }}>🎁</span>
                 <div>
-                  <div style={{ fontSize: 9, fontWeight: 800, color: "#34d399", letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 1 }}>FREE BONUS INCLUDED</div>
+                  <div style={{ fontSize: 9, fontWeight: 800, color: "#0b8257", letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 1 }}>FREE BONUS INCLUDED</div>
                   <div style={{ fontSize: 12, fontWeight: 700, color: "#fff" }}>+{plan.bonus} followers — yours for free</div>
                 </div>
               </div>
@@ -1768,11 +1768,11 @@ export function Modal({ plan, onClose, ctx, onSubmitted }: { plan: Plan | null; 
 
             {/* ONE-TIME PAYMENT */}
             <div style={{ background: "rgba(16,185,129,0.07)", border: "1px solid rgba(16,185,129,0.25)", borderRadius: 12, padding: "8px 12px", marginBottom: 10, display: "flex", alignItems: "center", gap: 10 }}>
-              <div style={{ width: 22, height: 22, borderRadius: "50%", background: "#10b981", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+              <div style={{ width: 22, height: 22, borderRadius: "50%", background: "#0b8257", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                 <span style={{ color: "#fff", fontSize: 12, fontWeight: 900 }}>✓</span>
               </div>
               <div>
-                <div style={{ fontSize: 10, fontWeight: 800, color: "#34d399", letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 1 }}>ONE-TIME PAYMENT</div>
+                <div style={{ fontSize: 10, fontWeight: 800, color: "#0b8257", letterSpacing: 0.8, textTransform: "uppercase", marginBottom: 1 }}>ONE-TIME PAYMENT</div>
                 <div style={{ fontSize: 12, fontWeight: 600, color: "rgba(255,255,255,0.85)", lineHeight: 1.3 }}>Pay once. No subscription. No recurring charges.</div>
               </div>
             </div>
@@ -1924,7 +1924,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
     minWidth: 0,
   },
   profileVerified: {
-    color: "#10B981",
+    color: "#0b8257",
     fontSize: 14,
     fontWeight: 800,
     flexShrink: 0,
@@ -1958,7 +1958,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
     lineHeight: 1,
   },
   planHeadlineGradient: {
-    background: "linear-gradient(135deg, #8B5CF6, #EC4899, #F97316)",
+    background: "linear-gradient(135deg, #ccd5fb, #2340e0, #b3291e)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     backgroundClip: "text",
@@ -1993,7 +1993,7 @@ const modalStep2Styles: Record<string, React.CSSProperties> = {
   planPriceGradient: {
     fontSize: 18,
     fontWeight: 800,
-    background: "linear-gradient(135deg, #EC4899, #F97316)",
+    background: "linear-gradient(135deg, #2340e0, #b3291e)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     backgroundClip: "text",
@@ -2038,7 +2038,7 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
     letterSpacing: 0.2,
   },
   requiredMark: {
-    color: "#EC4899",
+    color: "#2340e0",
     fontWeight: 800,
   },
   optionalMark: {
@@ -2060,15 +2060,15 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
     boxSizing: "border-box",
     transition: "border-color 0.18s ease, background 0.18s ease",
     WebkitTextFillColor: "#FFFFFF",
-    caretColor: "#EC4899",
+    caretColor: "#2340e0",
   },
   inputError: {
-    borderColor: "#EF4444",
+    borderColor: "#b3291e",
     background: "rgba(239, 68, 68, 0.08)",
   },
   error: {
     margin: 0,
-    color: "#FCA5A5",
+    color: "#ccd5fb",
     fontSize: 12,
     fontWeight: 700,
   },
@@ -2088,18 +2088,18 @@ const modalPreorderStyles: Record<string, React.CSSProperties> = {
     gap: 6,
   },
   duplicateTitle: {
-    color: "#FCD34D",
+    color: "#f0dcb4",
     fontSize: 13,
     fontWeight: 800,
     lineHeight: 1.3,
   },
   duplicateBody: {
-    color: "#FDE68A",
+    color: "#f0dcb4",
     fontSize: 12,
     lineHeight: 1.5,
   },
   duplicateLink: {
-    color: "#FCD34D",
+    color: "#f0dcb4",
     fontWeight: 700,
     textDecoration: "underline",
   },
@@ -2257,8 +2257,8 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
           {isNichado ? (
             <>
               {/* Green badge */}
-              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#34d399", fontWeight: 600, marginBottom: 16 }}>
-                <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#34d399", flexShrink: 0, display: "inline-block" }} />
+              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#0b8257", fontWeight: 600, marginBottom: 16 }}>
+                <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#0b8257", flexShrink: 0, display: "inline-block" }} />
                 100% Real & Active Followers
               </div>
 
@@ -2291,17 +2291,17 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
                   <span style={{ fontSize: 18 }}>⚡</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>Meta Ads:</strong></span>
-                  <span style={{ color: "#ef4444", fontWeight: 700, textDecoration: "line-through", fontSize: 14 }}>$800+</span>
+                  <span style={{ color: "#b3291e", fontWeight: 700, textDecoration: "line-through", fontSize: 14 }}>$800+</span>
                   <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
                   <span style={{ fontSize: 18 }}>✨</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>InstaPop:</strong></span>
-                  <span style={{ color: "#a78bfa", fontWeight: 800, fontSize: 16 }}>$39.90</span>
+                  <span style={{ color: "#ccd5fb", fontWeight: 800, fontSize: 16 }}>$39.90</span>
                   <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
                 <div style={{ fontSize: 13, color: "rgba(255,255,255,0.6)", textAlign: "center" }}>
-                  💰 {tr("You save", "Ahorras")} <strong style={{ color: "#fbbf24" }}>$760.1+</strong> — {tr("same result, 24h delivery", "mismo resultado, entrega en 24h")}
+                  💰 {tr("You save", "Ahorras")} <strong style={{ color: "#8a5207" }}>$760.1+</strong> — {tr("same result, 24h delivery", "mismo resultado, entrega en 24h")}
                 </div>
               </div>
 
@@ -2327,14 +2327,14 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
               {/* Live pill */}
               <div className="hero__live-pill" style={{ display: "flex", justifyContent: "center", marginBottom: 16 }}>
                 <span style={{ display: "inline-flex", alignItems: "center", gap: 7, background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 20, padding: "5px 14px", fontSize: 13, color: "rgba(255,255,255,0.75)" }}>
-                  <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#ef4444", flexShrink: 0, boxShadow: "0 0 6px #ef4444", display: "inline-block" }} />
+                  <span style={{ width: 7, height: 7, borderRadius: "50%", background: "#b3291e", flexShrink: 0, boxShadow: "0 0 6px #b3291e", display: "inline-block" }} />
                   <strong style={{ color: "#fff" }}>247 creators</strong>&nbsp;are growing right now
                 </span>
               </div>
 
               {/* Green smaller badge */}
-              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#34d399", fontWeight: 600, marginBottom: 16 }}>
-                <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#34d399", flexShrink: 0, display: "inline-block" }} />
+              <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(16,185,129,0.12)", border: "1px solid rgba(16,185,129,0.3)", borderRadius: 20, padding: "4px 12px", fontSize: 12, color: "#0b8257", fontWeight: 600, marginBottom: 16 }}>
+                <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#0b8257", flexShrink: 0, display: "inline-block" }} />
                 100% Real & Active Followers
               </div>
 
@@ -2369,17 +2369,17 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
                   <span style={{ fontSize: 18 }}>⚡</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>Meta Ads:</strong></span>
-                  <span style={{ color: "#ef4444", fontWeight: 700, textDecoration: "line-through", fontSize: 14 }}>$800+</span>
+                  <span style={{ color: "#b3291e", fontWeight: 700, textDecoration: "line-through", fontSize: 14 }}>$800+</span>
                   <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 14, paddingBottom: 14, borderBottom: "1px solid rgba(255,255,255,0.07)" }}>
                   <span style={{ fontSize: 18 }}>✨</span>
                   <span style={{ fontSize: 14, flex: 1 }}><strong style={{ color: "#fff" }}>InstaPop:</strong></span>
-                  <span style={{ color: "#a78bfa", fontWeight: 800, fontSize: 16 }}>$39.90</span>
+                  <span style={{ color: "#ccd5fb", fontWeight: 800, fontSize: 16 }}>$39.90</span>
                   <span style={{ color: "rgba(255,255,255,0.4)", fontSize: 12, marginLeft: 4 }}>{tr("for 10.0k followers", "por 10.0k seguidores")}</span>
                 </div>
                 <div style={{ fontSize: 13, color: "rgba(255,255,255,0.6)", textAlign: "center" }}>
-                  💰 {tr("You save", "Ahorras")} <strong style={{ color: "#fbbf24" }}>$760.1+</strong> — {tr("same result, 24h delivery", "mismo resultado, entrega en 24h")}
+                  💰 {tr("You save", "Ahorras")} <strong style={{ color: "#8a5207" }}>$760.1+</strong> — {tr("same result, 24h delivery", "mismo resultado, entrega en 24h")}
                 </div>
               </div>
 
@@ -2450,9 +2450,9 @@ function Hero({ onOpenPlan, ctx, geo }: { onOpenPlan: (i: number) => void; ctx: 
               </>
             ) : (
               <>
-                <div className="notification-bubble notif-1" style={{ background: "#059669", color: "#fff", fontWeight: 700, border: "none" }}><span>✅</span> +10,000 followers</div>
+                <div className="notification-bubble notif-1" style={{ background: "#0b8257", color: "#fff", fontWeight: 700, border: "none" }}><span>✅</span> +10,000 followers</div>
                 <div className="notification-bubble notif-2"><span>❤️</span> +1,200 likes</div>
-                <div className="notification-bubble notif-3" style={{ background: "#059669", color: "#fff", fontWeight: 700, border: "none" }}><span>✅</span> Delivery complete!</div>
+                <div className="notification-bubble notif-3" style={{ background: "#0b8257", color: "#fff", fontWeight: 700, border: "none" }}><span>✅</span> Delivery complete!</div>
               </>
             )}
           </div>
@@ -2676,7 +2676,7 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
       style={{
         transitionDelay: `${delay}s`,
         ...(plan.isPopular ? {
-          border: "2px solid #06b6d4",
+          border: "2px solid #0b8257",
           zIndex: 2,
           position: "relative",
         } : plan.bestOffer ? {
@@ -2704,7 +2704,7 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
             {tr("Was", "Era")} {displayWasPrice} {tr("with coupon", "con cupón")}
           </div>
           <div className="plan-card__price" style={{ color: "#fff", WebkitTextFillColor: "#fff", background: "none" }}>{displayPrice}</div>
-          <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 6, padding: "4px 10px", fontSize: 11, fontWeight: 700, color: "#f87171", letterSpacing: 0.4, marginBottom: 8 }}>
+          <div style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 6, padding: "4px 10px", fontSize: 11, fontWeight: 700, color: "#f3c7c2", letterSpacing: 0.4, marginBottom: 8 }}>
             ✕ {tr("COUPON SOLD OUT", "CUPÓN AGOTADO")}
           </div>
         </>
@@ -2713,14 +2713,14 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
           <div className="plan-card__old-price">{displayOldPrice}</div>
           <div className="plan-card__price">{displayPrice}</div>
           <div style={{ display: "flex", flexDirection: "column", gap: 5, alignItems: "flex-start", marginBottom: 8 }}>
-            <span style={{ background: "#f97316", color: "#fff", borderRadius: 6, padding: "3px 10px", fontSize: 11, fontWeight: 800, letterSpacing: 0.3 }}>
+            <span style={{ background: "#b3291e", color: "#fff", borderRadius: 6, padding: "3px 10px", fontSize: 11, fontWeight: 800, letterSpacing: 0.3 }}>
               {tr("-50% OFF", "-50% OFF")}
             </span>
             {plan.couponLabel && (
               <span style={{
                 background: isLastCoupon ? "rgba(180,30,30,0.25)" : "rgba(255,255,255,0.06)",
                 border: `1px solid ${isLastCoupon ? "rgba(240,80,80,0.4)" : "rgba(255,255,255,0.14)"}`,
-                color: isLastCoupon ? "#f87171" : "rgba(255,255,255,0.65)",
+                color: isLastCoupon ? "#f3c7c2" : "rgba(255,255,255,0.65)",
                 borderRadius: 6, padding: "3px 8px", fontSize: 10, fontWeight: 700,
                 display: "flex", alignItems: "center", gap: 4,
               }}>
@@ -2735,9 +2735,9 @@ function PlanCard({ plan, index, isNichado, niche, nicheMeta, onOpen }: {
         {displayFeatures.map((f, j) => <li key={j}>{f}</li>)}
       </ul>
       {showCountdown && (
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, background: "rgba(239,68,68,0.12)", border: "1px solid rgba(239,68,68,0.3)", borderRadius: 8, padding: "5px 10px", marginBottom: 8, fontSize: 12, fontWeight: 700, color: "#fca5a5" }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, background: "rgba(239,68,68,0.12)", border: "1px solid rgba(239,68,68,0.3)", borderRadius: 8, padding: "5px 10px", marginBottom: 8, fontSize: 12, fontWeight: 700, color: "#ccd5fb" }}>
           <span style={{ fontSize: 14 }}>⏱️</span>
-          <span>{tr("Offer expires in", "Oferta expira en")} <span style={{ color: "#f87171", fontVariantNumeric: "tabular-nums" }}>{countdown}</span></span>
+          <span>{tr("Offer expires in", "Oferta expira en")} <span style={{ color: "#f3c7c2", fontVariantNumeric: "tabular-nums" }}>{countdown}</span></span>
         </div>
       )}
       <div className="plan-card__activity">
@@ -3115,7 +3115,7 @@ function NicheROISection({ ctx }: { ctx: UserCtx }) {
       <div className="container">
         <div className="section__header reveal">
           <span className="section__tag section__tag--nichado">{nicheMeta.emoji} ROI Calculator</span>
-          <h2 className="section__title">How much will you <span style={{ color: "#22c55e" }}>earn</span> with {niche} followers?</h2>
+          <h2 className="section__title">How much will you <span style={{ color: "#0b8257" }}>earn</span> with {niche} followers?</h2>
           <p className="section__sub">See the real return our {niche} customers are getting</p>
         </div>
         <div className="niche-roi__card reveal">

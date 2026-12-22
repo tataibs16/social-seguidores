@@ -25,11 +25,11 @@ export default function Up4() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div style={{ minHeight: "100vh", background: "#eef1fe", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top urgency banner */}
       <div style={{
-        background: "linear-gradient(90deg, #1e3a5f, #1d4ed8)",
+        background: "linear-gradient(90deg, #eef1fe, #2340e0)",
         color: "#fff",
         textAlign: "center",
         padding: "10px 16px",
@@ -50,7 +50,7 @@ export default function Up4() {
           <span style={{
             background: "rgba(59,130,246,0.15)",
             border: "1px solid rgba(59,130,246,0.4)",
-            color: "#93c5fd",
+            color: "#ccd5fb",
             borderRadius: 20,
             padding: "5px 14px",
             fontSize: 12,
@@ -64,7 +64,7 @@ export default function Up4() {
         {/* Headline */}
         <h1 style={{ textAlign: "center", fontSize: "clamp(26px, 6vw, 40px)", fontWeight: 900, lineHeight: 1.2, marginBottom: 16 }}>
           {tr("Your followers arrived.", "Tus seguidores llegaron.")}{" "}
-          <span style={{ background: "linear-gradient(90deg, #f97316, #ef4444)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #b3291e, #b3291e)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             {tr("Will they stay?", "¿Se quedarán?")}
           </span>
         </h1>
@@ -85,7 +85,7 @@ export default function Up4() {
           padding: "24px",
           marginBottom: 20,
         }}>
-          <div style={{ fontWeight: 800, fontSize: 15, marginBottom: 16, color: "#fca5a5" }}>
+          <div style={{ fontWeight: 800, fontSize: 15, marginBottom: 16, color: "#ccd5fb" }}>
             🚨 {tr("Why Instagram removes your followers", "Por qué Instagram elimina tus seguidores")}
           </div>
 
@@ -126,7 +126,7 @@ export default function Up4() {
             }}>
               <span style={{ fontSize: 22, flexShrink: 0, lineHeight: 1 }}>{item.icon}</span>
               <div>
-                <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4, color: "#fca5a5" }}>{item.title}</div>
+                <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4, color: "#ccd5fb" }}>{item.title}</div>
                 <div style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", lineHeight: 1.6 }}>{item.desc}</div>
               </div>
             </div>
@@ -146,7 +146,7 @@ export default function Up4() {
         }}>
           <span style={{ fontSize: 28, flexShrink: 0 }}>⚠️</span>
           <p style={{ margin: 0, fontSize: 13, color: "rgba(255,255,255,0.65)", lineHeight: 1.6 }}>
-            <strong style={{ color: "#fbbf24" }}>
+            <strong style={{ color: "#8a5207" }}>
               {tr(
                 "Without retention protection, up to 20–30% of followers can disappear within the first 7 days.",
                 "Sin protección de retención, hasta el 20–30% de los seguidores puede desaparecer en los primeros 7 días.",
@@ -167,7 +167,7 @@ export default function Up4() {
           padding: "24px",
           marginBottom: 28,
         }}>
-          <div style={{ fontWeight: 800, fontSize: 15, marginBottom: 16, color: "#34d399" }}>
+          <div style={{ fontWeight: 800, fontSize: 15, marginBottom: 16, color: "#0b8257" }}>
             ✅ {tr("What the Retention Guarantee covers", "Qué cubre la Garantía de Retención")}
           </div>
           {[
@@ -178,7 +178,7 @@ export default function Up4() {
             tr("Valid for the full quantity of your order", "Válido para la cantidad completa de tu pedido"),
           ].map((item, i) => (
             <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 10, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
-              <span style={{ color: "#34d399", flexShrink: 0, marginTop: 1, fontWeight: 700 }}>✓</span>
+              <span style={{ color: "#0b8257", flexShrink: 0, marginTop: 1, fontWeight: 700 }}>✓</span>
               {item}
             </div>
           ))}
@@ -200,7 +200,7 @@ export default function Up4() {
             <span style={{
               fontSize: 56,
               fontWeight: 900,
-              background: "linear-gradient(90deg, #60a5fa, #818cf8)",
+              background: "linear-gradient(90deg, #ccd5fb, #ccd5fb)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               lineHeight: 1.1,
@@ -221,7 +221,7 @@ export default function Up4() {
             }}
             style={{
               display: "block",
-              background: "linear-gradient(90deg, #1d4ed8, #4f46e5)",
+              background: "linear-gradient(90deg, #2340e0, #2340e0)",
               color: "#fff",
               borderRadius: 14,
               padding: "20px 24px",

@@ -27,11 +27,11 @@ export default function Up3() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div style={{ minHeight: "100vh", background: "#eef1fe", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{
-        background: "linear-gradient(90deg, #7c2d12, #dc2626)",
+        background: "linear-gradient(90deg, #fdecea, #b3291e)",
         color: "#fff",
         textAlign: "center",
         padding: "10px 16px",
@@ -52,7 +52,7 @@ export default function Up3() {
           <span style={{
             background: "rgba(239,68,68,0.15)",
             border: "1px solid rgba(239,68,68,0.4)",
-            color: "#fca5a5",
+            color: "#ccd5fb",
             borderRadius: 20,
             padding: "5px 14px",
             fontSize: 12,
@@ -66,7 +66,7 @@ export default function Up3() {
         {/* Title */}
         <h1 style={{ textAlign: "center", fontSize: "clamp(28px, 6vw, 42px)", fontWeight: 800, lineHeight: 1.2, marginBottom: 16 }}>
           {tr("Protect your", "Protege tu")}{" "}
-          <span style={{ background: "linear-gradient(90deg, #a78bfa, #ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #ccd5fb, #2340e0)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             Instagram
           </span>
           <br />
@@ -89,7 +89,7 @@ export default function Up3() {
             <div style={{ position: "relative" }}>
               {/* Phone frame */}
               <div style={{
-                background: "#1a1a2e",
+                background: "#eef1fe",
                 border: "2px solid rgba(239,68,68,0.4)",
                 borderRadius: 24,
                 padding: 8,
@@ -114,7 +114,7 @@ export default function Up3() {
                 <div style={{
                   fontSize: 64,
                   fontWeight: 900,
-                  color: "#ef4444",
+                  color: "#b3291e",
                   textShadow: "0 0 20px rgba(239,68,68,0.8)",
                   lineHeight: 1,
                 }}>✕</div>
@@ -123,7 +123,7 @@ export default function Up3() {
             <span style={{
               background: "rgba(239,68,68,0.15)",
               border: "1px solid rgba(239,68,68,0.3)",
-              color: "#f87171",
+              color: "#f3c7c2",
               fontSize: 11,
               fontWeight: 700,
               padding: "4px 12px",
@@ -142,7 +142,7 @@ export default function Up3() {
             <div style={{ position: "relative" }}>
               {/* Phone frame */}
               <div style={{
-                background: "#1a1a2e",
+                background: "#eef1fe",
                 border: "2px solid rgba(16,185,129,0.5)",
                 borderRadius: 24,
                 padding: 8,
@@ -159,7 +159,7 @@ export default function Up3() {
             <span style={{
               background: "rgba(16,185,129,0.15)",
               border: "1px solid rgba(16,185,129,0.3)",
-              color: "#34d399",
+              color: "#0b8257",
               fontSize: 11,
               fontWeight: 700,
               padding: "4px 12px",
@@ -179,7 +179,7 @@ export default function Up3() {
           padding: "20px 24px",
           marginBottom: 16,
         }}>
-          <div style={{ color: "#f87171", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
+          <div style={{ color: "#f3c7c2", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
             ⚠️ {tr("What happens without protection", "Qué pasa sin protección")}
           </div>
           {[
@@ -189,7 +189,7 @@ export default function Up3() {
             tr("No way to recover — Instagram rarely restores banned accounts", "Sin forma de recuperarla — Instagram rara vez restaura cuentas suspendidas"),
           ].map((item, i) => (
             <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
-              <span style={{ color: "#f87171", flexShrink: 0, marginTop: 1 }}>✗</span>
+              <span style={{ color: "#f3c7c2", flexShrink: 0, marginTop: 1 }}>✗</span>
               {item}
             </div>
           ))}
@@ -203,7 +203,7 @@ export default function Up3() {
           padding: "20px 24px",
           marginBottom: 24,
         }}>
-          <div style={{ color: "#34d399", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
+          <div style={{ color: "#0b8257", fontWeight: 700, fontSize: 14, marginBottom: 12 }}>
             🛡️ {tr("What our protection does", "Qué hace nuestra protección")}
           </div>
           {[
@@ -213,7 +213,7 @@ export default function Up3() {
             tr("If anything happens, your order is re-delivered for free", "Si algo ocurre, tu pedido se re-entrega gratis"),
           ].map((item, i) => (
             <div key={i} style={{ display: "flex", gap: 10, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
-              <span style={{ color: "#34d399", flexShrink: 0, marginTop: 1 }}>✓</span>
+              <span style={{ color: "#0b8257", flexShrink: 0, marginTop: 1 }}>✓</span>
               {item}
             </div>
           ))}
@@ -234,7 +234,7 @@ export default function Up3() {
           <div style={{
             fontSize: 52,
             fontWeight: 900,
-            background: "linear-gradient(90deg, #a78bfa, #ec4899)",
+            background: "linear-gradient(90deg, #ccd5fb, #2340e0)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             lineHeight: 1.1,
@@ -252,7 +252,7 @@ export default function Up3() {
             onClick={() => { track("up3_accepted"); try { (window as { fbq?: (...args: unknown[]) => void }).fbq?.("track", "InitiateCheckout"); } catch { /* ignore */ } }}
             style={{
               display: "block",
-              background: "linear-gradient(90deg, #7c3aed, #ec4899)",
+              background: "linear-gradient(90deg, #2340e0, #2340e0)",
               color: "#fff",
               borderRadius: 12,
               padding: "18px 24px",

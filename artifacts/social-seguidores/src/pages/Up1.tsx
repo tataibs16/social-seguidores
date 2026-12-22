@@ -85,8 +85,8 @@ export default function Up1() {
         style={{
           ...pageStyles.topBar,
           background: isUrgent
-            ? "linear-gradient(90deg,#dc2626,#991b1b)"
-            : "linear-gradient(90deg,#ef4444,#dc2626)",
+            ? "linear-gradient(90deg,#b3291e,#b3291e)"
+            : "linear-gradient(90deg,#b3291e,#b3291e)",
           animation: isUrgent ? "up1Pulse 0.9s infinite" : "up1Pulse 1.6s infinite",
         }}
       >
@@ -98,7 +98,7 @@ export default function Up1() {
         <div style={{ textAlign: "center", paddingTop: 28 }}>
           <span style={pageStyles.eyebrow}>🔒 ONE-TIME PROTECTION OFFER</span>
           <h1 style={pageStyles.h1}>
-            <span style={{ color: "#fbbf24" }}>WAIT</span> — Your Account Is{" "}
+            <span style={{ color: "#8a5207" }}>WAIT</span> — Your Account Is{" "}
             <span style={pageStyles.dangerText}>At Risk</span>
           </h1>
           <p style={pageStyles.lede}>
@@ -120,7 +120,7 @@ export default function Up1() {
               "Account at real risk",
             ].map((line) => (
               <div key={line} style={pageStyles.bulletRowDanger}>
-                <span style={{ color: "#ef4444", flexShrink: 0 }}>✗</span>
+                <span style={{ color: "#b3291e", flexShrink: 0 }}>✗</span>
                 {line}
               </div>
             ))}
@@ -135,7 +135,7 @@ export default function Up1() {
               "Account stays safe",
             ].map((line) => (
               <div key={line} style={pageStyles.bulletRowSafe}>
-                <span style={{ color: "#10b981", flexShrink: 0 }}>✓</span>
+                <span style={{ color: "#0b8257", flexShrink: 0 }}>✓</span>
                 {line}
               </div>
             ))}
@@ -147,15 +147,15 @@ export default function Up1() {
           <div style={pageStyles.statsTitle}>📊 Stats from the last 7 days</div>
           <div style={pageStyles.statsRow}>
             <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#ef4444" }}>2,847</div>
+              <div style={{ ...pageStyles.statNum, color: "#b3291e" }}>2,847</div>
               <div style={pageStyles.statLabel}>shadowbanned without protection</div>
             </div>
             <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#f97316" }}>187</div>
+              <div style={{ ...pageStyles.statNum, color: "#b3291e" }}>187</div>
               <div style={pageStyles.statLabel}>permanently banned</div>
             </div>
             <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#10b981" }}>99.3%</div>
+              <div style={{ ...pageStyles.statNum, color: "#0b8257" }}>99.3%</div>
               <div style={pageStyles.statLabel}>protected = zero issues</div>
             </div>
           </div>
@@ -190,7 +190,7 @@ export default function Up1() {
               opacity: feedVisible ? 1 : 0,
             }}
           >
-            <span style={{ color: "#10b981" }}>✅</span>
+            <span style={{ color: "#0b8257" }}>✅</span>
             <strong style={{ color: "#fff" }}>{activity.name}</strong>
             <span style={{ color: "rgba(255,255,255,0.55)" }}>
               from {activity.city} activated
@@ -312,7 +312,7 @@ export default function Up1() {
 const pageStyles: Record<string, React.CSSProperties> = {
   root: {
     minHeight: "100vh",
-    background: "linear-gradient(135deg, #0F0820 0%, #1A0B2E 60%, #0F0820 100%)",
+    background: "linear-gradient(135deg, #eef1fe 0%, #eef1fe 60%, #eef1fe 100%)",
     fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
     color: "#fff",
     display: "flex",
@@ -346,7 +346,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     padding: "5px 16px",
     fontSize: 11,
     fontWeight: 800,
-    color: "#fde68a",
+    color: "#f0dcb4",
     letterSpacing: "0.07em",
     marginBottom: 14,
   },
@@ -358,7 +358,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     marginBottom: 12,
   },
   dangerText: {
-    background: "linear-gradient(90deg,#ef4444,#f97316)",
+    background: "linear-gradient(90deg,#b3291e,#b3291e)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
   },
@@ -388,14 +388,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
   cardTitleDanger: {
     fontWeight: 900,
     fontSize: 13,
-    color: "#fca5a5",
+    color: "#ccd5fb",
     marginBottom: 14,
     letterSpacing: "0.04em",
   },
   cardTitleSafe: {
     fontWeight: 900,
     fontSize: 13,
-    color: "#6ee7b7",
+    color: "#bfe3d3",
     marginBottom: 14,
     letterSpacing: "0.04em",
   },
@@ -462,7 +462,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   howTitle: {
     fontSize: 14,
     fontWeight: 900,
-    color: "#c4b5fd",
+    color: "#ccd5fb",
     marginBottom: 8,
   },
   howText: {
@@ -508,14 +508,14 @@ const pageStyles: Record<string, React.CSSProperties> = {
   priceNew: {
     fontSize: 52,
     fontWeight: 900,
-    background: "linear-gradient(90deg,#f97316,#ef4444)",
+    background: "linear-gradient(90deg,#b3291e,#b3291e)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
     lineHeight: 1,
   },
   priceNote: {
     fontSize: 12,
-    color: "#fde68a",
+    color: "#f0dcb4",
     marginBottom: 16,
     fontWeight: 700,
   },
@@ -539,7 +539,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     marginBottom: 10,
   },
   ctaButton: {
-    background: "linear-gradient(90deg,#f97316,#ef4444)",
+    background: "linear-gradient(90deg,#b3291e,#b3291e)",
     borderRadius: 16,
     padding: "20px 24px",
     fontSize: 17,
@@ -585,7 +585,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     animation: "up1FadeIn 0.25s ease",
   },
   modalCard: {
-    background: "linear-gradient(160deg,#1A0B2E,#0F0820)",
+    background: "linear-gradient(160deg,#eef1fe,#eef1fe)",
     border: "1px solid rgba(239,68,68,0.4)",
     borderRadius: 22,
     padding: "28px 26px",
@@ -600,7 +600,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     fontWeight: 900,
     margin: 0,
     marginBottom: 14,
-    color: "#fca5a5",
+    color: "#ccd5fb",
     lineHeight: 1.3,
   },
   modalLede: {
@@ -623,7 +623,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   modalPrimary: {
     width: "100%",
-    background: "linear-gradient(90deg,#8b5cf6,#a855f7)",
+    background: "linear-gradient(90deg,#ccd5fb,#ccd5fb)",
     border: "none",
     borderRadius: 14,
     padding: "16px 18px",

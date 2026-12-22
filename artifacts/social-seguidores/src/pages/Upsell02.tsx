@@ -133,7 +133,7 @@ function HandleCapturePopup({ onConfirm, onSkip }: { onConfirm: (handle: string,
 
   return (
     <div style={{ position: "fixed", inset: 0, zIndex: 10000, background: "rgba(0,0,0,0.88)", display: "flex", alignItems: "center", justifyContent: "center", padding: "16px", backdropFilter: "blur(6px)" }}>
-      <div style={{ background: "linear-gradient(145deg, #1a1025, #120d1e)", border: "2px solid rgba(236,72,153,0.55)", borderRadius: "20px", padding: "36px 28px", maxWidth: "420px", width: "100%", textAlign: "center", boxShadow: "0 0 80px rgba(236,72,153,0.25), 0 20px 60px rgba(0,0,0,0.7)", animation: "u2PopIn 0.4s cubic-bezier(0.34,1.56,0.64,1)" }}>
+      <div style={{ background: "linear-gradient(145deg, #eef1fe, #eef1fe)", border: "2px solid rgba(236,72,153,0.55)", borderRadius: "20px", padding: "36px 28px", maxWidth: "420px", width: "100%", textAlign: "center", boxShadow: "0 0 80px rgba(236,72,153,0.25), 0 20px 60px rgba(0,0,0,0.7)", animation: "u2PopIn 0.4s cubic-bezier(0.34,1.56,0.64,1)" }}>
         <div style={{ fontSize: "2.6rem", marginBottom: "8px" }}>📸</div>
         <h2 style={{ fontSize: "1.55rem", fontWeight: 900, color: "#fff", lineHeight: 1.2, marginBottom: "10px" }}>
           {t("Where should we send\nyour followers?", "¿A dónde enviamos\ntus seguidores?")}
@@ -145,7 +145,7 @@ function HandleCapturePopup({ onConfirm, onSkip }: { onConfirm: (handle: string,
         <div style={{ display: "flex", flexDirection: "column", gap: "14px", textAlign: "left", marginBottom: "22px" }}>
           <div>
             <label style={{ display: "block", fontSize: "0.75rem", fontWeight: 700, color: "rgba(255,255,255,0.55)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "6px" }}>
-              Instagram Username <span style={{ color: "#ec4899" }}>*</span>
+              Instagram Username <span style={{ color: "#2340e0" }}>*</span>
             </label>
             <input
               type="text"
@@ -154,13 +154,13 @@ function HandleCapturePopup({ onConfirm, onSkip }: { onConfirm: (handle: string,
               onChange={e => { setHandle(e.target.value); if (handleError) setHandleError(""); }}
               onKeyDown={e => e.key === "Enter" && submit()}
               autoFocus
-              style={{ width: "100%", background: "rgba(255,255,255,0.07)", border: `1.5px solid ${handleError ? "#f87171" : "rgba(255,255,255,0.18)"}`, borderRadius: "10px", color: "#fff", padding: "12px 14px", fontSize: "1rem", fontWeight: 600, outline: "none", fontFamily: "inherit", boxSizing: "border-box" }}
+              style={{ width: "100%", background: "rgba(255,255,255,0.07)", border: `1.5px solid ${handleError ? "#f3c7c2" : "rgba(255,255,255,0.18)"}`, borderRadius: "10px", color: "#fff", padding: "12px 14px", fontSize: "1rem", fontWeight: 600, outline: "none", fontFamily: "inherit", boxSizing: "border-box" }}
             />
-            {handleError && <p style={{ color: "#f87171", fontSize: "0.78rem", marginTop: "5px", fontWeight: 600 }}>{handleError}</p>}
+            {handleError && <p style={{ color: "#f3c7c2", fontSize: "0.78rem", marginTop: "5px", fontWeight: 600 }}>{handleError}</p>}
           </div>
           <div>
             <label style={{ display: "block", fontSize: "0.75rem", fontWeight: 700, color: "rgba(255,255,255,0.55)", textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "6px" }}>
-              Email address <span style={{ color: "#ec4899" }}>*</span>
+              Email address <span style={{ color: "#2340e0" }}>*</span>
             </label>
             <input
               type="email"
@@ -170,15 +170,15 @@ function HandleCapturePopup({ onConfirm, onSkip }: { onConfirm: (handle: string,
               onKeyDown={e => e.key === "Enter" && submit()}
               inputMode="email"
               autoComplete="email"
-              style={{ width: "100%", background: "rgba(255,255,255,0.07)", border: `1.5px solid ${emailError ? "#f87171" : "rgba(255,255,255,0.18)"}`, borderRadius: "10px", color: "#fff", padding: "12px 14px", fontSize: "1rem", fontWeight: 600, outline: "none", fontFamily: "inherit", boxSizing: "border-box" }}
+              style={{ width: "100%", background: "rgba(255,255,255,0.07)", border: `1.5px solid ${emailError ? "#f3c7c2" : "rgba(255,255,255,0.18)"}`, borderRadius: "10px", color: "#fff", padding: "12px 14px", fontSize: "1rem", fontWeight: 600, outline: "none", fontFamily: "inherit", boxSizing: "border-box" }}
             />
-            {emailError && <p style={{ color: "#f87171", fontSize: "0.78rem", marginTop: "5px", fontWeight: 600 }}>{emailError}</p>}
+            {emailError && <p style={{ color: "#f3c7c2", fontSize: "0.78rem", marginTop: "5px", fontWeight: 600 }}>{emailError}</p>}
           </div>
         </div>
 
         <button
           onClick={submit}
-          style={{ width: "100%", background: "linear-gradient(135deg, #EC4899, #8B5CF6)", color: "#fff", border: "none", borderRadius: "50px", padding: "15px", fontSize: "1rem", fontWeight: 900, cursor: "pointer", fontFamily: "inherit", letterSpacing: "0.3px", boxShadow: "0 6px 30px rgba(236,72,153,0.4)" }}
+          style={{ width: "100%", background: "linear-gradient(135deg, #2340e0, #ccd5fb)", color: "#fff", border: "none", borderRadius: "50px", padding: "15px", fontSize: "1rem", fontWeight: 900, cursor: "pointer", fontFamily: "inherit", letterSpacing: "0.3px", boxShadow: "0 6px 30px rgba(236,72,153,0.4)" }}
         >
           {t("Continue to Checkout →", "Continuar al Checkout →")}
         </button>
@@ -197,7 +197,7 @@ function WelcomePopup({ onClose }: { onClose: () => void }) {
       backdropFilter: "blur(6px)",
     }}>
       <div style={{
-        background: "linear-gradient(145deg, #1a1025, #120d1e)",
+        background: "linear-gradient(145deg, #eef1fe, #eef1fe)",
         border: "2px solid rgba(236,72,153,0.55)",
         borderRadius: "20px",
         padding: "40px 32px",
@@ -211,7 +211,7 @@ function WelcomePopup({ onClose }: { onClose: () => void }) {
 
         <div style={{
           display: "inline-block",
-          background: "linear-gradient(135deg, #EC4899, #8B5CF6)",
+          background: "linear-gradient(135deg, #2340e0, #ccd5fb)",
           color: "#fff",
           fontSize: "0.7rem",
           fontWeight: 800,
@@ -231,7 +231,7 @@ function WelcomePopup({ onClose }: { onClose: () => void }) {
         }}>
           {t("Congratulations!", "¡Felicitaciones!")}<br />
           <span style={{
-            background: "linear-gradient(135deg, #EC4899, #FB923C)",
+            background: "linear-gradient(135deg, #2340e0, #8a5207)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
           }}>{t("You Won 50% OFF", "Ganaste 50% DE DESCUENTO")}</span>
@@ -247,7 +247,7 @@ function WelcomePopup({ onClose }: { onClose: () => void }) {
           {t("Because you just completed your order, you unlocked a", "Como completaste tu pedido, desbloqueaste un")}{" "}
           <strong style={{ color: "#fff" }}>{t("one-time 50% discount", "descuento único del 50%")}</strong>{" "}
           {t("on our premium", "en nuestros planes premium de")}{" "}
-          <strong style={{ color: "#FB923C" }}>{t("Niche-Targeted Engagement", "Engagement de Nicho Segmentado")}</strong>{" "}
+          <strong style={{ color: "#8a5207" }}>{t("Niche-Targeted Engagement", "Engagement de Nicho Segmentado")}</strong>{" "}
           {t("plans — never shown again.", "— nunca más se mostrará.")}
         </p>
 
@@ -270,10 +270,10 @@ function WelcomePopup({ onClose }: { onClose: () => void }) {
           </div>
           <div style={{ fontSize: "1.6rem", color: "rgba(255,255,255,0.18)" }}>→</div>
           <div style={{ textAlign: "center" }}>
-            <div style={{ fontSize: "0.68rem", color: "#22c55e", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "3px" }}>
+            <div style={{ fontSize: "0.68rem", color: "#0b8257", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.5px", marginBottom: "3px" }}>
               {t("Your price today", "Tu precio hoy")}
             </div>
-            <div style={{ fontSize: "1.5rem", fontWeight: 900, color: "#22c55e" }}>From $34.95</div>
+            <div style={{ fontSize: "1.5rem", fontWeight: 900, color: "#0b8257" }}>From $34.95</div>
           </div>
         </div>
 
@@ -281,7 +281,7 @@ function WelcomePopup({ onClose }: { onClose: () => void }) {
           onClick={onClose}
           style={{
             width: "100%",
-            background: "linear-gradient(135deg, #EC4899, #8B5CF6)",
+            background: "linear-gradient(135deg, #2340e0, #ccd5fb)",
             color: "#fff",
             border: "none",
             borderRadius: "50px",
@@ -435,8 +435,8 @@ export default function Upsell02() {
 
       <div style={{
         background: urgent
-          ? "linear-gradient(90deg, #dc2626, #991b1b)"
-          : "linear-gradient(90deg, #8B5CF6, #EC4899)",
+          ? "linear-gradient(90deg, #b3291e, #b3291e)"
+          : "linear-gradient(90deg, #ccd5fb, #2340e0)",
         color: "#fff",
         textAlign: "center",
         padding: "12px 16px",
@@ -471,7 +471,7 @@ export default function Upsell02() {
 
           <div style={{
             display: "inline-block",
-            background: "linear-gradient(135deg, #EC4899, #8B5CF6)",
+            background: "linear-gradient(135deg, #2340e0, #ccd5fb)",
             color: "#fff",
             fontSize: "0.7rem",
             fontWeight: 800,
@@ -491,7 +491,7 @@ export default function Upsell02() {
           }}>
             {t("Wait! Upgrade Your Order", "¡Espera! Actualiza tu Pedido")}<br />
             <span style={{
-              background: "linear-gradient(135deg, #EC4899, #FB923C)",
+              background: "linear-gradient(135deg, #2340e0, #8a5207)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
             }}>{t("50% OFF — Today Only", "50% OFF — Solo Hoy")}</span>
@@ -523,7 +523,7 @@ export default function Upsell02() {
                   position: "absolute",
                   top: plan.isPopular || plan.isBestOffer ? "22px" : "10px",
                   right: "14px",
-                  background: "linear-gradient(135deg, #16a34a, #22c55e)",
+                  background: "linear-gradient(135deg, #0b8257, #0b8257)",
                   color: "#fff",
                   fontSize: "0.68rem",
                   fontWeight: 900,
@@ -565,7 +565,7 @@ export default function Upsell02() {
         </div>
 
         {checkoutError && (
-          <p style={{ margin: "-22px 0 34px", color: "#fca5a5", textAlign: "center", fontSize: "0.9rem", fontWeight: 700 }}>
+          <p style={{ margin: "-22px 0 34px", color: "#ccd5fb", textAlign: "center", fontSize: "0.9rem", fontWeight: 700 }}>
             {checkoutError}
           </p>
         )}
@@ -611,7 +611,7 @@ export default function Upsell02() {
               padding: "14px 40px",
               fontSize: "1rem",
               fontWeight: 700,
-              color: "#f87171",
+              color: "#f3c7c2",
               textDecoration: "none",
               fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
               letterSpacing: "0.2px",
@@ -621,12 +621,12 @@ export default function Upsell02() {
             }}
             onMouseOver={e => {
               e.currentTarget.style.borderColor = "rgba(239,68,68,0.9)";
-              e.currentTarget.style.color = "#ef4444";
+              e.currentTarget.style.color = "#b3291e";
               e.currentTarget.style.background = "rgba(239,68,68,0.15)";
             }}
             onMouseOut={e => {
               e.currentTarget.style.borderColor = "rgba(239,68,68,0.6)";
-              e.currentTarget.style.color = "#f87171";
+              e.currentTarget.style.color = "#f3c7c2";
               e.currentTarget.style.background = "rgba(239,68,68,0.08)";
             }}
           >

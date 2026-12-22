@@ -61,7 +61,7 @@ export default function Obrigado() {
   return (
     <div style={{
       minHeight: "100vh",
-      background: "linear-gradient(135deg, #0a0a1a 0%, #12001f 50%, #0a0a1a 100%)",
+      background: "linear-gradient(135deg, #eef1fe 0%, #eef1fe 50%, #eef1fe 100%)",
       fontFamily: "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif",
       display: "flex",
       flexDirection: "column",
@@ -101,7 +101,7 @@ export default function Obrigado() {
         }}>
           <div style={{
             width: 84, height: 84, borderRadius: "50%",
-            background: "linear-gradient(135deg, #22c55e, #16a34a)",
+            background: "linear-gradient(135deg, #0b8257, #0b8257)",
             display: "flex", alignItems: "center", justifyContent: "center",
             fontSize: 38, margin: "0 auto 20px",
             boxShadow: "0 0 40px rgba(34,197,94,0.4)",
@@ -113,13 +113,13 @@ export default function Obrigado() {
             border: "1px solid rgba(34,197,94,0.4)",
             borderRadius: 999,
             padding: "6px 20px",
-            fontSize: 13, fontWeight: 700, color: "#4ade80",
+            fontSize: 13, fontWeight: 700, color: "#0b8257",
             letterSpacing: "0.05em", marginBottom: 18,
           }}>🎉 {t("ORDER APPROVED", "PEDIDO APROBADO")}</div>
 
           <h1 style={{ fontSize: "clamp(26px, 5vw, 36px)", fontWeight: 900, lineHeight: 1.25, marginBottom: 12 }}>
             {t("Congratulations! Your order", "¡Felicitaciones! Tu pedido")}<br />
-            <span style={{ background: "linear-gradient(90deg, #a855f7, #ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+            <span style={{ background: "linear-gradient(90deg, #ccd5fb, #2340e0)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
               {t("has been confirmed ✨", "ha sido confirmado ✨")}
             </span>
           </h1>
@@ -141,14 +141,14 @@ export default function Obrigado() {
         }}>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 20 }}>
             <span style={{ fontSize: 22 }}>📋</span>
-            <h2 style={{ fontSize: 16, fontWeight: 800, color: "#e9d5ff" }}>{t("Processing queue", "Cola de procesamiento")}</h2>
+            <h2 style={{ fontSize: 16, fontWeight: 800, color: "#eef1fe" }}>{t("Processing queue", "Cola de procesamiento")}</h2>
             <span style={{
               marginLeft: "auto",
               background: "rgba(168,85,247,0.25)",
               border: "1px solid rgba(168,85,247,0.5)",
               borderRadius: 999,
               padding: "3px 12px",
-              fontSize: 12, fontWeight: 700, color: "#c4b5fd",
+              fontSize: 12, fontWeight: 700, color: "#ccd5fb",
             }}>{t("LIVE", "EN VIVO")}</span>
           </div>
 
@@ -157,7 +157,7 @@ export default function Obrigado() {
               <div style={{ fontSize: 11, color: "rgba(255,255,255,0.45)", letterSpacing: "0.08em", textTransform: "uppercase", marginBottom: 6 }}>
                 {t("Accounts in queue", "Cuentas en cola")}
               </div>
-              <div style={{ fontSize: 36, fontWeight: 900, color: "#c4b5fd", lineHeight: 1 }}>{fila}</div>
+              <div style={{ fontSize: 36, fontWeight: 900, color: "#ccd5fb", lineHeight: 1 }}>{fila}</div>
               <div style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", marginTop: 4 }}>{t("ahead of you", "antes que tú")}</div>
             </div>
 
@@ -166,11 +166,11 @@ export default function Obrigado() {
                 {t("Estimated start in", "Inicio estimado en")}
               </div>
               <div style={{ display: "flex", justifyContent: "center", alignItems: "baseline", gap: 2, lineHeight: 1 }}>
-                <span style={{ fontSize: 30, fontWeight: 900, color: "#f9a8d4" }}>{pad(horas)}</span>
+                <span style={{ fontSize: 30, fontWeight: 900, color: "#ccd5fb" }}>{pad(horas)}</span>
                 <span style={{ fontSize: 16, color: "rgba(255,255,255,0.4)", margin: "0 2px" }}>:</span>
-                <span style={{ fontSize: 30, fontWeight: 900, color: "#f9a8d4" }}>{pad(minutos)}</span>
+                <span style={{ fontSize: 30, fontWeight: 900, color: "#ccd5fb" }}>{pad(minutos)}</span>
                 <span style={{ fontSize: 16, color: "rgba(255,255,255,0.4)", margin: "0 2px" }}>:</span>
-                <span style={{ fontSize: 30, fontWeight: 900, color: "#f9a8d4" }}>{pad(segundos)}</span>
+                <span style={{ fontSize: 30, fontWeight: 900, color: "#ccd5fb" }}>{pad(segundos)}</span>
               </div>
               <div style={{ fontSize: 11, color: "rgba(255,255,255,0.4)", marginTop: 4 }}>{t("h · min · sec", "h · min · seg")}</div>
             </div>
@@ -184,7 +184,7 @@ export default function Obrigado() {
             <div style={{ height: 10, background: "rgba(255,255,255,0.08)", borderRadius: 99, overflow: "hidden" }}>
               <div style={{
                 height: "100%", width: `${Math.max(2, progresso)}%`,
-                background: "linear-gradient(90deg, #a855f7, #ec4899)",
+                background: "linear-gradient(90deg, #ccd5fb, #2340e0)",
                 borderRadius: 99, transition: "width 1s ease",
                 boxShadow: "0 0 10px rgba(168,85,247,0.6)",
               }} />
@@ -203,7 +203,7 @@ export default function Obrigado() {
         }}>
           <span style={{ fontSize: 24, flexShrink: 0 }}>⏳</span>
           <div>
-            <div style={{ fontWeight: 800, fontSize: 14, color: "#e9d5ff", marginBottom: 5 }}>
+            <div style={{ fontWeight: 800, fontSize: 14, color: "#eef1fe", marginBottom: 5 }}>
               {t("Why does delivery take up to 48 hours?", "¿Por qué la entrega tarda hasta 48 horas?")}
             </div>
             <p style={{ fontSize: 13, color: "rgba(255,255,255,0.65)", lineHeight: 1.7, margin: 0 }}>
@@ -211,9 +211,9 @@ export default function Obrigado() {
                 "We add followers in a",
                 "Añadimos seguidores de forma"
               )}{" "}
-              <strong style={{ color: "#c4b5fd" }}>{t("gradual and natural way", "gradual y natural")}</strong>{" "}
+              <strong style={{ color: "#ccd5fb" }}>{t("gradual and natural way", "gradual y natural")}</strong>{" "}
               {t("so Instagram", "para que Instagram")}{" "}
-              <strong style={{ color: "#c4b5fd" }}>{t("doesn't detect suspicious spikes", "no detecte picos sospechosos")}</strong>{" "}
+              <strong style={{ color: "#ccd5fb" }}>{t("doesn't detect suspicious spikes", "no detecte picos sospechosos")}</strong>{" "}
               {t("and flag your account. It's all for your protection! 🔒", "ni marque tu cuenta. ¡Todo es para tu protección! 🔒")}
             </p>
           </div>
@@ -227,11 +227,11 @@ export default function Obrigado() {
         }}>
           <span style={{ fontSize: 22, flexShrink: 0 }}>💡</span>
           <div>
-            <div style={{ fontWeight: 800, fontSize: 14, color: "#fde68a", marginBottom: 4 }}>
+            <div style={{ fontWeight: 800, fontSize: 14, color: "#f0dcb4", marginBottom: 4 }}>
               {t("Important tip", "Consejo importante")}
             </div>
             <p style={{ fontSize: 13, color: "rgba(255,255,255,0.65)", lineHeight: 1.6, margin: 0 }}>
-              <strong style={{ color: "#fde68a" }}>{t("Do not switch your profile to private", "No cambies tu perfil a privado")}</strong>{" "}
+              <strong style={{ color: "#f0dcb4" }}>{t("Do not switch your profile to private", "No cambies tu perfil a privado")}</strong>{" "}
               {t(
                 "and keep the same @ you used at checkout throughout the entire delivery period.",
                 "y mantén el mismo @ que usaste al pagar durante todo el período de entrega."

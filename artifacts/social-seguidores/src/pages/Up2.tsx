@@ -24,11 +24,11 @@ export default function Up2() {
   }, []);
 
   return (
-    <div style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+    <div style={{ minHeight: "100vh", background: "#eef1fe", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
 
       {/* Top banner */}
       <div style={{
-        background: "linear-gradient(90deg, #6d28d9, #7c3aed)",
+        background: "linear-gradient(90deg, #2340e0, #2340e0)",
         color: "#fff",
         textAlign: "center",
         padding: "10px 16px",
@@ -49,7 +49,7 @@ export default function Up2() {
           <span style={{
             background: "rgba(139,92,246,0.15)",
             border: "1px solid rgba(139,92,246,0.4)",
-            color: "#a78bfa",
+            color: "#ccd5fb",
             borderRadius: 20,
             padding: "5px 14px",
             fontSize: 12,
@@ -63,12 +63,12 @@ export default function Up2() {
         {/* Title */}
         <h1 style={{ textAlign: "center", fontSize: "clamp(28px, 6vw, 42px)", fontWeight: 800, lineHeight: 1.2, marginBottom: 16 }}>
           {tr("Confirm your", "Confirma que tu")}{" "}
-          <span style={{ background: "linear-gradient(90deg, #a78bfa, #ec4899)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #ccd5fb, #2340e0)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             Instagram
           </span>
           <br />
           {tr("is really", "realmente es")}{" "}
-          <span style={{ background: "linear-gradient(90deg, #ec4899, #f97316)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+          <span style={{ background: "linear-gradient(90deg, #2340e0, #b3291e)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
             {tr("yours", "tuyo")}
           </span>
         </h1>
@@ -90,7 +90,7 @@ export default function Up2() {
           marginBottom: 20,
           textAlign: "center",
         }}>
-          <div style={{ color: "#34d399", fontWeight: 700, fontSize: 15, marginBottom: 8 }}>
+          <div style={{ color: "#0b8257", fontWeight: 700, fontSize: 15, marginBottom: 8 }}>
             💚 {tr("100% Refundable Verification Fee", "Tarifa de Verificación 100% Reembolsable")}
           </div>
           <p style={{ color: "rgba(255,255,255,0.65)", fontSize: 14, lineHeight: 1.6, margin: 0 }}>
@@ -100,7 +100,7 @@ export default function Up2() {
               "fee to confirm the account belongs to you — and the full amount is",
               "para confirmar que la cuenta te pertenece — y el monto total es",
             )}{" "}
-            <strong style={{ color: "#34d399" }}>
+            <strong style={{ color: "#0b8257" }}>
               {tr("credited back to your account", "acreditado de vuelta en tu cuenta")}
             </strong>{" "}
             {tr("the moment ownership is confirmed.", "en el momento en que se confirma la propiedad.")}
@@ -116,7 +116,7 @@ export default function Up2() {
             borderRadius: 14,
             padding: "18px 16px",
           }}>
-            <div style={{ color: "#f87171", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
+            <div style={{ color: "#f3c7c2", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
               ✗ {tr("WITHOUT VERIFICATION", "SIN VERIFICACIÓN")}
             </div>
             {[
@@ -127,7 +127,7 @@ export default function Up2() {
               tr("Real owners get scammed by strangers", "Los dueños reales son estafados por extraños"),
             ].map((item, i) => (
               <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
-                <span style={{ color: "#f87171", flexShrink: 0 }}>✗</span>
+                <span style={{ color: "#f3c7c2", flexShrink: 0 }}>✗</span>
                 {item}
               </div>
             ))}
@@ -140,7 +140,7 @@ export default function Up2() {
             borderRadius: 14,
             padding: "18px 16px",
           }}>
-            <div style={{ color: "#34d399", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
+            <div style={{ color: "#0b8257", fontWeight: 700, fontSize: 12, letterSpacing: 0.8, marginBottom: 14 }}>
               ✓ {tr("WITH VERIFICATION", "CON VERIFICACIÓN")}
             </div>
             {[
@@ -151,7 +151,7 @@ export default function Up2() {
               tr("$29.90 returned right after confirmation", "$29.90 devuelto justo después de la confirmación"),
             ].map((item, i) => (
               <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, fontSize: 13, color: "rgba(255,255,255,0.65)" }}>
-                <span style={{ color: "#34d399", flexShrink: 0 }}>✓</span>
+                <span style={{ color: "#0b8257", flexShrink: 0 }}>✓</span>
                 {item}
               </div>
             ))}
@@ -166,7 +166,7 @@ export default function Up2() {
           padding: "20px 24px",
           marginBottom: 28,
         }}>
-          <div style={{ color: "#818cf8", fontWeight: 700, fontSize: 14, marginBottom: 10 }}>
+          <div style={{ color: "#ccd5fb", fontWeight: 700, fontSize: 14, marginBottom: 10 }}>
             🔵 {tr("How verification works", "Cómo funciona la verificación")}
           </div>
           <p style={{ color: "rgba(255,255,255,0.6)", fontSize: 14, lineHeight: 1.7, margin: 0 }}>
@@ -202,7 +202,7 @@ export default function Up2() {
           <div style={{
             fontSize: 52,
             fontWeight: 900,
-            background: "linear-gradient(90deg, #a78bfa, #ec4899)",
+            background: "linear-gradient(90deg, #ccd5fb, #2340e0)",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
             lineHeight: 1.1,
@@ -211,7 +211,7 @@ export default function Up2() {
             $29.90
           </div>
 
-          <div style={{ color: "#34d399", fontSize: 13, fontWeight: 600, marginBottom: 20 }}>
+          <div style={{ color: "#0b8257", fontSize: 13, fontWeight: 600, marginBottom: 20 }}>
             ✅ {tr("100% refunded after confirmation", "100% reembolsado tras la confirmación")}
           </div>
 
@@ -220,7 +220,7 @@ export default function Up2() {
             onClick={() => { track("up2_accepted"); try { (window as { fbq?: (...args: unknown[]) => void }).fbq?.("track", "InitiateCheckout"); } catch { /* ignore */ } }}
             style={{
               display: "block",
-              background: "linear-gradient(90deg, #7c3aed, #ec4899)",
+              background: "linear-gradient(90deg, #2340e0, #2340e0)",
               color: "#fff",
               borderRadius: 12,
               padding: "18px 24px",

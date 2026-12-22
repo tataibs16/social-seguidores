@@ -322,13 +322,13 @@ export default function Funnel() {
             {/* V2 column */}
             <FunnelColumn
               label="V2 (nova)"
-              color="#06b6d4"
+              color="#0b8257"
               data={v2Data}
             />
             {/* V1 column */}
             <FunnelColumn
               label="V1 (controlo)"
-              color="#f97316"
+              color="#b3291e"
               data={v1Data}
             />
           </div>
@@ -392,7 +392,7 @@ function FunnelColumn({
             <div style={fc.stats}>
               <span style={fc.count}>{stage.count}</span>
               {!isFirst && (
-                <span style={{ ...fc.pct, color: stage.pctFromPrev >= 50 ? "#4ade80" : stage.pctFromPrev >= 20 ? "#facc15" : "#f87171" }}>
+                <span style={{ ...fc.pct, color: stage.pctFromPrev >= 50 ? "#0b8257" : stage.pctFromPrev >= 20 ? "#8a5207" : "#f3c7c2" }}>
                   {stage.pctFromPrev}% anterior
                 </span>
               )}
@@ -411,38 +411,38 @@ function FunnelColumn({
 }
 
 const s = {
-  page: { minHeight: "100vh", background: "#0d0c14", color: "#fff", fontFamily: "system-ui, sans-serif" } as React.CSSProperties,
-  nav: { position: "sticky" as const, top: 0, zIndex: 100, background: "#12111a", borderBottom: "1px solid rgba(255,255,255,0.08)", display: "flex", alignItems: "stretch", padding: "0 20px", gap: 0 },
-  navBrand: { fontWeight: 900, color: "#ec4899", fontSize: 13, alignSelf: "center", marginRight: 20, letterSpacing: "-0.3px" },
+  page: { minHeight: "100vh", background: "#eef1fe", color: "#fff", fontFamily: "system-ui, sans-serif" } as React.CSSProperties,
+  nav: { position: "sticky" as const, top: 0, zIndex: 100, background: "#eef1fe", borderBottom: "1px solid rgba(255,255,255,0.08)", display: "flex", alignItems: "stretch", padding: "0 20px", gap: 0 },
+  navBrand: { fontWeight: 900, color: "#2340e0", fontSize: 13, alignSelf: "center", marginRight: 20, letterSpacing: "-0.3px" },
   navLink: { padding: "13px 18px", color: "rgba(255,255,255,0.55)", fontWeight: 600, fontSize: 13, textDecoration: "none", borderBottom: "2px solid transparent", display: "flex", alignItems: "center", gap: 6 } as React.CSSProperties,
-  navLinkActive: { color: "#fff", fontWeight: 700, borderBottom: "2px solid #ec4899", background: "rgba(236,72,153,0.07)" } as React.CSSProperties,
+  navLinkActive: { color: "#fff", fontWeight: 700, borderBottom: "2px solid #2340e0", background: "rgba(236,72,153,0.07)" } as React.CSSProperties,
   logoutBtn: { background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", color: "rgba(255,255,255,0.6)", borderRadius: 8, padding: "6px 14px", cursor: "pointer", fontSize: 12, fontWeight: 600, alignSelf: "center", marginLeft: 8 } as React.CSSProperties,
-  filterBar: { display: "flex", alignItems: "center", gap: 10, padding: "14px 24px", background: "#16141f", borderBottom: "1px solid rgba(255,255,255,0.06)", flexWrap: "wrap" as const },
+  filterBar: { display: "flex", alignItems: "center", gap: 10, padding: "14px 24px", background: "#eef1fe", borderBottom: "1px solid rgba(255,255,255,0.06)", flexWrap: "wrap" as const },
   filterLabel: { color: "rgba(255,255,255,0.5)", fontSize: 12, whiteSpace: "nowrap" as const },
-  dateInput: { background: "#1e1c2a", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 8, color: "#fff", padding: "7px 10px", fontSize: 12, colorScheme: "dark" } as React.CSSProperties,
-  applyBtn: { background: "#ec4899", border: "none", borderRadius: 8, color: "#fff", padding: "7px 16px", fontSize: 12, fontWeight: 700, cursor: "pointer" } as React.CSSProperties,
+  dateInput: { background: "#eef1fe", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 8, color: "#fff", padding: "7px 10px", fontSize: 12, colorScheme: "dark" } as React.CSSProperties,
+  applyBtn: { background: "#2340e0", border: "none", borderRadius: 8, color: "#fff", padding: "7px 16px", fontSize: 12, fontWeight: 700, cursor: "pointer" } as React.CSSProperties,
   presetRow: { display: "flex", gap: 6 },
   presetBtn: { background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 6, color: "rgba(255,255,255,0.7)", padding: "5px 12px", fontSize: 11, cursor: "pointer", fontWeight: 600 } as React.CSSProperties,
   refreshBtn: { background: "none", border: "none", color: "rgba(255,255,255,0.5)", cursor: "pointer", fontSize: 18, padding: "0 6px" } as React.CSSProperties,
   trafficRow: { display: "flex", gap: 6, marginLeft: 8 },
   trafficBtn: { background: "rgba(255,255,255,0.07)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 6, color: "rgba(255,255,255,0.6)", padding: "5px 12px", fontSize: 11, cursor: "pointer", fontWeight: 600 } as React.CSSProperties,
-  trafficBtnActive: { background: "rgba(236,72,153,0.2)", border: "1px solid rgba(236,72,153,0.5)", color: "#ec4899" } as React.CSSProperties,
-  error: { color: "#ff6b6b", padding: "12px 24px", background: "#2a1414", margin: "16px 24px", borderRadius: 8 },
+  trafficBtnActive: { background: "rgba(236,72,153,0.2)", border: "1px solid rgba(236,72,153,0.5)", color: "#2340e0" } as React.CSSProperties,
+  error: { color: "#f3c7c2", padding: "12px 24px", background: "#eef1fe", margin: "16px 24px", borderRadius: 8 },
   loading: { padding: 40, color: "#888", textAlign: "center" as const },
   content: { padding: "24px" },
   comparisonGrid: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20 },
   note: { marginTop: 16, color: "rgba(255,255,255,0.3)", fontSize: 11, padding: "0 4px" },
-  loginPage: { minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: "#0d0c14" } as React.CSSProperties,
-  loginCard: { background: "#16141f", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 16, padding: "40px 32px", display: "flex", flexDirection: "column" as const, gap: 14, width: 320 },
+  loginPage: { minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", background: "#eef1fe" } as React.CSSProperties,
+  loginCard: { background: "#eef1fe", border: "1px solid rgba(255,255,255,0.1)", borderRadius: 16, padding: "40px 32px", display: "flex", flexDirection: "column" as const, gap: 14, width: 320 },
   loginTitle: { margin: 0, fontSize: 22, fontWeight: 800, color: "#fff", textAlign: "center" as const },
   loginSub: { margin: 0, color: "rgba(255,255,255,0.4)", fontSize: 13, textAlign: "center" as const },
-  loginInput: { background: "#1e1c2a", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 10, color: "#fff", padding: "12px 16px", fontSize: 14 } as React.CSSProperties,
-  loginError: { color: "#ff6b6b", fontSize: 13, textAlign: "center" as const },
-  loginBtn: { background: "#ec4899", border: "none", borderRadius: 10, color: "#fff", padding: "12px", fontSize: 15, fontWeight: 700, cursor: "pointer" } as React.CSSProperties,
+  loginInput: { background: "#eef1fe", border: "1px solid rgba(255,255,255,0.12)", borderRadius: 10, color: "#fff", padding: "12px 16px", fontSize: 14 } as React.CSSProperties,
+  loginError: { color: "#f3c7c2", fontSize: 13, textAlign: "center" as const },
+  loginBtn: { background: "#2340e0", border: "none", borderRadius: 10, color: "#fff", padding: "12px", fontSize: 15, fontWeight: 700, cursor: "pointer" } as React.CSSProperties,
 };
 
 const fc = {
-  col: { background: "#16141f", borderRadius: 14, padding: 20, border: "1px solid rgba(255,255,255,0.07)" } as React.CSSProperties,
+  col: { background: "#eef1fe", borderRadius: 14, padding: 20, border: "1px solid rgba(255,255,255,0.07)" } as React.CSSProperties,
   header: { display: "flex", alignItems: "center", gap: 8, fontWeight: 700, fontSize: 14, marginBottom: 20 } as React.CSSProperties,
   headerDot: (color: string) => ({ width: 10, height: 10, borderRadius: "50%", background: color, flexShrink: 0, display: "inline-block" } as React.CSSProperties),
   headerTotal: { marginLeft: "auto", color: "rgba(255,255,255,0.4)", fontSize: 12, fontWeight: 400 } as React.CSSProperties,

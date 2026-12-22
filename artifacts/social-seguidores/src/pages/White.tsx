@@ -5,24 +5,24 @@ import { track } from "../lib/tracking";
 type Plan = (typeof plans)[number];
 
 const COLORS = {
-  bgTop: "#0F0820",
-  bgBottom: "#1A0B2E",
+  bgTop: "#eef1fe",
+  bgBottom: "#eef1fe",
   card: "rgba(255,255,255,0.04)",
   cardBorder: "rgba(168,85,247,0.18)",
   text: "#FFFFFF",
   textMuted: "rgba(255,255,255,0.65)",
   textDim: "rgba(255,255,255,0.45)",
-  orange: "#F97316",
-  violet: "#A855F7",
-  pink: "#EC4899",
-  green: "#22C55E",
-  gold: "#FACC15",
+  orange: "#b3291e",
+  violet: "#ccd5fb",
+  pink: "#2340e0",
+  green: "#0b8257",
+  gold: "#8a5207",
 };
 
 const GRAD_BTN =
-  "linear-gradient(90deg, #A855F7 0%, #EC4899 50%, #F97316 100%)";
+  "linear-gradient(90deg, #ccd5fb 0%, #2340e0 50%, #b3291e 100%)";
 const GRAD_TEXT =
-  "linear-gradient(90deg, #C084FC 0%, #F472B6 45%, #FB923C 100%)";
+  "linear-gradient(90deg, #ccd5fb 0%, #ccd5fb 45%, #8a5207 100%)";
 
 const FONT_STACK =
   '"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
@@ -94,7 +94,7 @@ const TESTIMONIALS = [
     text:
       "I went from 487 to 2,500 followers in less than 2 days. The method just works.",
     initials: "SK",
-    color: "#EC4899",
+    color: "#2340e0",
   },
   {
     name: "Marcus J.",
@@ -102,7 +102,7 @@ const TESTIMONIALS = [
     text:
       "Best investment I ever made for my Instagram. Wish I had this 2 years ago.",
     initials: "MJ",
-    color: "#A855F7",
+    color: "#ccd5fb",
   },
   {
     name: "Amanda R.",
@@ -110,7 +110,7 @@ const TESTIMONIALS = [
     text:
       "Finally something that delivers what it promises. Highly recommended.",
     initials: "AR",
-    color: "#F97316",
+    color: "#b3291e",
   },
 ];
 
@@ -571,8 +571,8 @@ const pageStyles: Record<string, React.CSSProperties> = {
     gap: 10,
     flexWrap: "wrap",
     padding: "10px 16px",
-    background: "linear-gradient(90deg, #B91C1C 0%, #F97316 100%)",
-    color: "#FFF8EB",
+    background: "linear-gradient(90deg, #b3291e 0%, #b3291e 100%)",
+    color: "#fdf3e3",
     fontSize: 14,
     fontWeight: 600,
     letterSpacing: 0.2,
@@ -649,7 +649,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
     border: "1px solid rgba(34,197,94,0.30)",
     borderRadius: 999,
     fontSize: 13,
-    color: "#A7F3D0",
+    color: "#bfe3d3",
     fontWeight: 500,
   },
   liveDot: {
@@ -913,7 +913,7 @@ const pageStyles: Record<string, React.CSSProperties> = {
   },
   offerRibbon: {
     display: "inline-block",
-    background: "linear-gradient(90deg, #F97316 0%, #DC2626 100%)",
+    background: "linear-gradient(90deg, #b3291e 0%, #b3291e 100%)",
     color: "#FFF",
     padding: "6px 14px",
     borderRadius: 999,
