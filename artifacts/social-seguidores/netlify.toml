@@ -1,0 +1,16 @@
+[[redirects]]
+  from = "/api/instagram/profile"
+  to = "/.netlify/functions/instagram-profile"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/instagram/image-proxy"
+  to = "/.netlify/functions/instagram-image-proxy"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
