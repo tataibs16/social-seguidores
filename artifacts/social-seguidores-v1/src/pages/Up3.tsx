@@ -14,48 +14,9 @@ export default function Up3() {
   useEffect(() => { track("up3_viewed"); }, []);
 
   return (
-    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
-
-      {/* Wait banner */}
-      <div style={{ background: "#dc2626", textAlign: "center", padding: "18px 16px 14px" }}>
-        <div style={{ fontSize: "clamp(15px,4vw,20px)", fontWeight: 900, color: "#fef08a", letterSpacing: .4, lineHeight: 1.25, marginBottom: 6 }}>
-          WAIT! YOUR PURCHASE IS NOT COMPLETE YET...
-        </div>
-        <div style={{ fontSize: 13, color: "rgba(255,255,255,0.88)", fontWeight: 500 }}>
-          Do not press "back", do not reload or close this page.
-        </div>
-      </div>
-
-      {/* Steps */}
-      <div style={{ background: "#0d0d0d", padding: "16px 14px 4px", display: "flex", gap: 8, justifyContent: "center", flexWrap: "nowrap" }}>
-        <div style={{ background: "#14532d", border: "2px solid #16a34a", borderRadius: 10, padding: "10px 10px", textAlign: "center", flex: "1 1 0", minWidth: 0 }}>
-          <div style={{ fontSize: 10, fontWeight: 700, color: "#86efac", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 1</div>
-          <div style={{ fontSize: 11, fontWeight: 800, color: "#fff", lineHeight: 1.3 }}>YOU HAVE NEW FOLLOWERS</div>
-        </div>
-        <div style={{ background: "rgba(220,38,38,0.12)", border: "2px solid #dc2626", borderRadius: 10, padding: "10px 10px", textAlign: "center", flex: "1 1 0", minWidth: 0 }}>
-          <div style={{ fontSize: 10, fontWeight: 700, color: "#fca5a5", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 2</div>
-          <div style={{ fontSize: 11, fontWeight: 800, color: "#fff", lineHeight: 1.3 }}>PROTECT YOUR ACCOUNT AGAINST BANNING</div>
-        </div>
-        <div style={{ background: "transparent", border: "2px solid rgba(255,255,255,0.18)", borderRadius: 10, padding: "10px 10px", textAlign: "center", flex: "1 1 0", minWidth: 0 }}>
-          <div style={{ fontSize: 10, fontWeight: 700, color: "rgba(255,255,255,0.35)", letterSpacing: .8, marginBottom: 4 }}>✓ STEP 3</div>
-          <div style={{ fontSize: 11, fontWeight: 800, color: "rgba(255,255,255,0.35)", lineHeight: 1.3 }}>PURCHASE COMPLETE</div>
-        </div>
-      </div>
-
-      {/* Warning above one-time notice */}
-      <div style={{ background: "#0d0d0d", textAlign: "center", padding: "10px 16px 4px" }}>
-        <span style={{ fontSize: 13, fontWeight: 600, color: "#fca5a5" }}>
-          ⚠️ This step is very important to prevent Instagram from taking down your account
-        </span>
-      </div>
-
-      {/* One-time access warning */}
-      <div style={{ background: "#0d0d0d", textAlign: "center", padding: "6px 16px 14px" }}>
-        <span style={{ fontSize: 14, fontWeight: 700, color: "#fff" }}>You only get access to this page once!</span>
-      </div>
-
-      <div style={{ maxWidth: 620, margin: "0 auto", padding: "40px 20px 60px" }}>
-
+    <div className="flash flash-page orbit orbit-3" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+      <header className="boost-nav"><strong className="flash-brand"><i aria-hidden="true"/>Insta Flash</strong><span>Optional add-on</span></header>
+      <div className="orbit-shell">
         {/* Badge */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
           <span style={{

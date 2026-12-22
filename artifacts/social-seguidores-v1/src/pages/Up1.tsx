@@ -6,46 +6,14 @@ import { upsellCheckoutUrl, appendUtmsToPath } from "../lib/utm-storage";
 const YES_LINK = "https://go.centerpag.com/PPU38CQB37R";
 const NO_PATH = "/down1";
 
-const ACTIVITY_FEED = [
-  { name: "Marcos", city: "São Paulo" },
-  { name: "Sarah", city: "Miami" },
-  { name: "Lukas", city: "Berlin" },
-  { name: "Amanda", city: "New York" },
-  { name: "Carlos", city: "Madrid" },
-  { name: "Yuki", city: "Tokyo" },
-  { name: "Emma", city: "London" },
-  { name: "Diego", city: "Mexico City" },
-  { name: "Sophie", city: "Paris" },
-  { name: "James", city: "Sydney" },
-];
-
 export default function Up1() {
   usePageTracking();
-  const [seconds, setSeconds] = useState(4 * 60 + 59);
-  const [feedIdx, setFeedIdx] = useState(0);
-  const [feedVisible, setFeedVisible] = useState(true);
   const [showSkipModal, setShowSkipModal] = useState(false);
   const [shake, setShake] = useState(false);
   const yesBtnRef = useRef<HTMLAnchorElement | null>(null);
 
   useEffect(() => {
     track("up1_viewed");
-  }, []);
-
-  useEffect(() => {
-    const iv = setInterval(() => setSeconds((s) => (s > 0 ? s - 1 : 0)), 1000);
-    return () => clearInterval(iv);
-  }, []);
-
-  useEffect(() => {
-    const iv = setInterval(() => {
-      setFeedVisible(false);
-      setTimeout(() => {
-        setFeedIdx((i) => (i + 1) % ACTIVITY_FEED.length);
-        setFeedVisible(true);
-      }, 350);
-    }, 4000);
-    return () => clearInterval(iv);
   }, []);
 
   useEffect(() => {
@@ -71,29 +39,10 @@ export default function Up1() {
     return () => document.removeEventListener("mouseleave", onLeave);
   }, []);
 
-  const mm = String(Math.floor(seconds / 60)).padStart(2, "0");
-  const ss = String(seconds % 60).padStart(2, "0");
-  const isUrgent = seconds < 60;
-
-  const activity = ACTIVITY_FEED[feedIdx];
-  const fakeMinutesAgo = ((feedIdx * 7 + 2) % 9) + 1;
-
   return (
-    <div className="flash flash-page" style={pageStyles.root}>
-      {/* TOP DANGER BAR */}
-      <div
-        style={{
-          ...pageStyles.topBar,
-          background: isUrgent
-            ? "linear-gradient(90deg,#dc2626,#991b1b)"
-            : "linear-gradient(90deg,#ef4444,#dc2626)",
-          animation: isUrgent ? "up1Pulse 0.9s infinite" : "up1Pulse 1.6s infinite",
-        }}
-      >
-        ⚠️ ACCOUNT VULNERABILITY DETECTED — Time left: {mm}:{ss}
-      </div>
-
-      <div style={pageStyles.shell}>
+    <div className="flash flash-page orbit orbit-1" style={pageStyles.root}>
+<header className="boost-nav"><strong className="flash-brand"><i aria-hidden="true"/>Insta Flash</strong><span>Optional add-on</span></header>
+      <div className="orbit-shell" style={pageStyles.shell}>
         {/* HEADLINE */}
         <div style={{ textAlign: "center", paddingTop: 28 }}>
           <span style={pageStyles.eyebrow}>🔒 ONE-TIME PROTECTION OFFER</span>
@@ -142,25 +91,6 @@ export default function Up1() {
           </div>
         </div>
 
-        {/* STATS */}
-        <div style={pageStyles.statsCard}>
-          <div style={pageStyles.statsTitle}>📊 Stats from the last 7 days</div>
-          <div style={pageStyles.statsRow}>
-            <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#ef4444" }}>2,847</div>
-              <div style={pageStyles.statLabel}>shadowbanned without protection</div>
-            </div>
-            <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#F97316" }}>187</div>
-              <div style={pageStyles.statLabel}>permanently banned</div>
-            </div>
-            <div style={pageStyles.statBox}>
-              <div style={{ ...pageStyles.statNum, color: "#10b981" }}>99.3%</div>
-              <div style={pageStyles.statLabel}>protected = zero issues</div>
-            </div>
-          </div>
-        </div>
-
         {/* HOW IT WORKS */}
         <div style={pageStyles.howCard}>
           <div style={pageStyles.howTitle}>🤖 How Follow-me AI Shield works</div>
@@ -181,21 +111,6 @@ export default function Up1() {
           </div>
           <div style={pageStyles.priceNote}>
             60% OFF · Only available for new orders
-          </div>
-
-          {/* LIVE ACTIVITY FEED */}
-          <div
-            style={{
-              ...pageStyles.feedRow,
-              opacity: feedVisible ? 1 : 0,
-            }}
-          >
-            <span style={{ color: "#10b981" }}>✅</span>
-            <strong style={{ color: "#fff" }}>{activity.name}</strong>
-            <span style={{ color: "rgba(255,255,255,0.55)" }}>
-              from {activity.city} activated
-            </span>
-            <span style={pageStyles.feedTime}>· {fakeMinutesAgo} min ago</span>
           </div>
 
           <a

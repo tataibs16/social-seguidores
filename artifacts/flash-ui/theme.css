@@ -1,3 +1,4 @@
+@import "./offers.css";
 /* Shared by the three public experiences. Scoped away from admin. */
 @font-face {
   font-family: Flash;

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { track } from "../lib/tracking";
 import { usePageTracking } from "../hooks/use-page-tracking";
 import { upsellCheckoutUrl } from "../lib/utm-storage";
@@ -7,44 +7,19 @@ import { detectAndSetLang, t as tr } from "../lib/lang";
 const YES_LINK = "https://go.centerpag.com/PLACEHOLDER_UP4";
 const PRICE = "$19.90";
 
-function fmt(s: number) {
-  const m = Math.floor(s / 60);
-  const sc = s % 60;
-  return `${String(m).padStart(2, "0")}:${String(sc).padStart(2, "0")}`;
-}
+
 
 export default function Up4() {
   usePageTracking();
-  const [seconds, setSeconds] = useState(9 * 60 + 59);
 
   useEffect(() => { detectAndSetLang(); }, []);
   useEffect(() => { track("up4_viewed"); }, []);
-  useEffect(() => {
-    const iv = setInterval(() => setSeconds((s) => (s > 0 ? s - 1 : 0)), 1000);
-    return () => clearInterval(iv);
-  }, []);
+
 
   return (
-    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
-
-      {/* Top urgency banner */}
-      <div style={{
-        background: "linear-gradient(90deg, #1e3a5f, #1d4ed8)",
-        color: "#fff",
-        textAlign: "center",
-        padding: "10px 16px",
-        fontSize: 13,
-        fontWeight: 700,
-        letterSpacing: 0.5,
-        position: "sticky",
-        top: 0,
-        zIndex: 100,
-      }}>
-        ⏳ {tr("OFFER EXPIRES IN:", "OFERTA EXPIRA EN:")} {fmt(seconds)} — {tr("One-time add-on for your order", "Complemento único para tu pedido")}
-      </div>
-
-      <div style={{ maxWidth: 620, margin: "0 auto", padding: "40px 20px 60px" }}>
-
+    <div className="flash flash-page orbit orbit-4" style={{ minHeight: "100vh", background: "#0a0a14", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+      <header className="boost-nav"><strong className="flash-brand"><i aria-hidden="true"/>Insta Flash</strong><span>Optional add-on</span></header>
+      <div className="orbit-shell">
         {/* Badge */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
           <span style={{

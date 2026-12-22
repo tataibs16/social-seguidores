@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { track } from "../lib/tracking";
 import { usePageTracking } from "../hooks/use-page-tracking";
 import { upsellCheckoutUrl } from "../lib/utm-storage";
@@ -7,44 +7,19 @@ import { detectAndSetLang, t as tr } from "../lib/lang";
 const YES_LINK = "https://go.centerpag.com/PPU38CQBBMG";
 const PRICE = "$29.90";
 
-function fmt(s: number) {
-  const m = Math.floor(s / 60);
-  const sc = s % 60;
-  return `${String(m).padStart(2, "0")}:${String(sc).padStart(2, "0")}`;
-}
+
 
 export default function Up3() {
   usePageTracking();
-  const [seconds, setSeconds] = useState(4 * 60 + 59);
 
   useEffect(() => { detectAndSetLang(); }, []);
   useEffect(() => { track("up3_viewed"); }, []);
-  useEffect(() => {
-    const iv = setInterval(() => setSeconds((s) => (s > 0 ? s - 1 : 0)), 1000);
-    return () => clearInterval(iv);
-  }, []);
+
 
   return (
-    <div className="flash flash-page" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
-
-      {/* Top banner */}
-      <div style={{
-        background: "linear-gradient(90deg, #7c2d12, #dc2626)",
-        color: "#fff",
-        textAlign: "center",
-        padding: "10px 16px",
-        fontSize: 13,
-        fontWeight: 700,
-        letterSpacing: 0.5,
-        position: "sticky",
-        top: 0,
-        zIndex: 100,
-      }}>
-        ⚠️ {tr("INSTAGRAM ACCOUNT AT RISK — Protection expires in:", "CUENTA EN RIESGO — La protección expira en:")} {fmt(seconds)}
-      </div>
-
-      <div style={{ maxWidth: 620, margin: "0 auto", padding: "40px 20px 60px" }}>
-
+    <div className="flash flash-page orbit orbit-3" style={{ minHeight: "100vh", background: "#0d0b1e", color: "#fff", fontFamily: "'Inter', sans-serif" }}>
+      <header className="boost-nav"><strong className="flash-brand"><i aria-hidden="true"/>Insta Flash</strong><span>Optional add-on</span></header>
+      <div className="orbit-shell">
         {/* Badge */}
         <div style={{ display: "flex", justifyContent: "center", marginBottom: 24 }}>
           <span style={{

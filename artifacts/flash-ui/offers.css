@@ -1,0 +1,535 @@
+.flash.boost,
+.flash.orbit {
+  --tone: #ff8bbc;
+  --light: #ff3993;
+  --tint: #ed1565;
+  --shade: #81155e;
+  --glow: #ff20781a;
+  --edge: #64304e;
+  --blend: linear-gradient(105deg, #eb6eff, #ff5493 56%, #ffb269);
+  --button: linear-gradient(110deg, #a31699, #cf145e 65%, #c53727);
+  background:
+    radial-gradient(ellipse 60% 420px at 72% 220px, var(--glow), transparent),
+    #050308 !important;
+  min-height: 100svh;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  color: white;
+}
+.flash.boost--views,
+.flash.orbit {
+  --tone: #cfafff;
+  --light: #a678ff;
+  --tint: #8029ef;
+  --shade: #46217d;
+  --glow: #7530ff24;
+  --edge: #49346c;
+  --blend: linear-gradient(110deg, #87baff, #bd71ff 55%, #fa76ee);
+  --button: linear-gradient(110deg, #5536da, #8525de 64%, #b01d9f);
+}
+.flash .boost-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 66px;
+  padding-inline: max(16px, calc((100% - 1100px) / 2));
+  border-bottom: 1px solid #ffffff1c;
+  background: #060409;
+}
+.boost-nav > span,
+.boost-tag,
+.boost-label {
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+.boost-nav > span {
+  color: #d9cde8;
+  font-size: 10px;
+}
+.boost main {
+  width: min(92%, 1100px);
+  margin: auto;
+  padding-bottom: 32px;
+}
+.boost-hero {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 5% 12px;
+  border-bottom: 1px solid #ffffff24;
+}
+.boost-art {
+  background: url(./boost.webp) left center/200% 100% no-repeat;
+  aspect-ratio: 1;
+  width: 39%;
+  mix-blend-mode: screen;
+  flex: none;
+}
+.boost--views .boost-art {
+  background-position: right center;
+}
+.boost-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--tone);
+  background: var(--glow);
+  border: 1px solid var(--edge);
+  border-radius: 24px;
+  padding: 8px 14px;
+}
+.boost-tag:before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--light);
+  box-shadow: 0 0 10px var(--light);
+}
+.boost h1 {
+  font:
+    850 clamp(36px, 5.4vw, 72px)/1.04 Flash,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.055em;
+  margin: 20px 0 14px;
+}
+.boost h1 em,
+.orbit .orbit-shell h1 span:last-child {
+  background: var(--blend) !important;
+  background-clip: text !important;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent;
+  font-style: normal;
+}
+.boost-hero p {
+  color: #d4cadd;
+  font-size: clamp(15px, 1.5vw, 18px);
+  max-width: 43ch;
+  line-height: 1.55;
+  margin: 0;
+}
+.boost-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 24px;
+}
+.boost h2 {
+  font:
+    720 clamp(16px, 2vw, 24px)/1.25 Flash,
+    sans-serif;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+.boost-heading a {
+  font-size: 14px;
+  font-weight: 650;
+  color: #e8dcef;
+  text-decoration: none;
+  padding-block: 14px;
+  white-space: nowrap;
+}
+.boost-heading a:hover {
+  text-decoration: underline;
+}
+.boost-grid {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.boost .boost-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  flex: 1 0 21%;
+  max-width: 360px;
+  min-width: 0;
+  cursor: pointer;
+  border-radius: 24px;
+  background: linear-gradient(150deg, #22192c, #0f0b16 64%);
+  border: 1px solid #46394f;
+  padding: 28px 16px 16px;
+  color: #fff;
+  font-family: inherit;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+.boost .boost-card.featured {
+  border-color: var(--light);
+  background: linear-gradient(155deg, var(--shade), #160d20 68%);
+  box-shadow:
+    0 0 36px var(--glow),
+    inset 0 1px 0 #ffffff50;
+}
+.boost-flag {
+  position: absolute;
+  top: 0;
+  transform: translateY(-50%);
+  background: var(--blend);
+  padding: 5px 14px;
+  border-radius: 24px;
+  color: #18091e;
+  font-weight: 850;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.boost-label {
+  color: #e6d6ff;
+  min-height: 2.5em;
+  display: grid;
+  align-items: center;
+  line-height: 1.25;
+}
+.boost-qty {
+  font:
+    750 clamp(22px, 2.6vw, 34px)/1.2 Flash,
+    sans-serif;
+  letter-spacing: -0.05em;
+  margin-top: 8px;
+}
+.boost-unit {
+  color: #d3c8df;
+  font-size: 14px;
+  font-weight: 550;
+}
+.boost-bonus {
+  background: var(--glow);
+  color: var(--tone);
+  border: 1px solid var(--edge);
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 30px;
+  padding: 5px 10px;
+  margin: 12px 0 18px;
+}
+.boost-price {
+  margin-top: auto;
+  border-top: 1px solid #ffffff24;
+  width: 100%;
+  padding: 16px 0;
+  display: grid;
+  gap: 2px;
+}
+.boost-price s {
+  color: #c3b5ce;
+  font-size: 13px;
+}
+.boost-price b {
+  font-size: 28px;
+  letter-spacing: -0.04em;
+}
+.boost-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  width: 100%;
+  background: #ffffff0c;
+  border: 1px solid #ffffff36;
+  border-radius: 14px;
+  font-family: inherit;
+  line-height: 1.35;
+  color: #fff;
+  font-weight: 750;
+  font-size: 15px;
+}
+.featured .boost-cta,
+.boost-modal .boost-cta,
+.boost-card:hover .boost-cta {
+  background: var(--button);
+  cursor: pointer;
+}
+.boost-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--light);
+}
+.boost footer {
+  text-align: center;
+  font-size: 13px;
+  color: #cabed7;
+  padding: 26px 0;
+  background: none;
+}
+.boost footer span {
+  color: var(--tone);
+  margin-inline: 6px;
+}
+.boost-modal {
+  padding: 0;
+  background: #110b19;
+  color: #fff;
+  border: 1px solid var(--edge);
+  border-radius: 26px;
+  width: min(95%, 465px);
+  max-height: 92dvh;
+  margin: auto;
+}
+.boost-modal::backdrop {
+  background: #040107cc;
+  backdrop-filter: blur(9px);
+}
+.boost-modal > div {
+  padding: 28px clamp(18px, 4vw, 30px);
+  background: linear-gradient(var(--glow), transparent 40%);
+}
+.boost-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: transparent;
+  border: 0;
+  width: 44px;
+  height: 44px;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+.boost-modal section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--glow);
+  border: 1px solid var(--edge);
+  padding: 10px;
+  border-radius: 16px;
+  margin-top: 22px;
+  font-size: 15px;
+}
+.boost-modal .boost-art {
+  width: 19%;
+}
+.boost-modal b {
+  margin-left: auto;
+}
+.boost-modal label {
+  display: block;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.boost-modal input {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  background: #09060e;
+  border: 1px solid #82738d;
+  border-radius: 12px;
+  padding: 14px;
+  color: #fff;
+  font-size: 16px;
+}
+.boost-modal small {
+  display: block;
+  color: #cbbfd8;
+  font-size: 12px;
+  margin-top: 5px;
+}
+.boost-modal .boost-cta {
+  margin-top: 24px;
+  padding: 14px;
+}
+.boost-modal .boost-cta:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+.boost-modal p {
+  color: #ffa8bb;
+  font-size: 14px;
+  margin: 10px 0;
+}
+.boost :focus-visible {
+  outline: 3px solid var(--tone);
+  outline-offset: 3px;
+}
+@media (max-width: 850px) {
+  .boost-grid {
+    gap: 22px 12px;
+  }
+  .boost .boost-card {
+    flex-basis: 45%;
+    padding: 20px 10px 10px;
+    border-radius: 18px;
+  }
+  .boost-label {
+    font-size: 10px;
+    letter-spacing: 0.055em;
+  }
+  .boost-qty {
+    font-size: clamp(20px, 5.4vw, 32px);
+    margin-top: 4px;
+  }
+  .boost-price {
+    padding: 10px 0;
+  }
+  .boost-price b {
+    font-size: 23px;
+  }
+  .boost-bonus {
+    margin: 8px 0 12px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .flash .boost-nav {
+    height: 54px;
+  }
+  .boost-hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 24px 0 0;
+  }
+  .boost-hero .boost-art {
+    width: min(65%, 236px);
+    margin: 0 auto -4px;
+  }
+  .boost h1 {
+    font-size: clamp(29px, 8.6vw, 46px);
+    margin: 13px 0 10px;
+  }
+  .boost h1 em {
+    font-size: 1.25em;
+  }
+  .boost-hero p {
+    font-size: 14px;
+    max-width: 36ch;
+    text-wrap: balance;
+    margin: auto;
+  }
+  .boost-tag {
+    font-size: 10px;
+    padding: 6px 10px;
+  }
+  .boost-heading {
+    margin: 6px 0 15px;
+  }
+  .boost-heading a {
+    font-size: 13px;
+  }
+  .boost h2 {
+    font-size: clamp(13px, 3.75vw, 18px);
+  }
+  .boost-modal {
+    width: 100%;
+    max-width: 100%;
+    margin: auto auto 0;
+    border-radius: 24px 24px 0 0;
+  }
+  .boost-modal h2 {
+    font-size: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .boost .boost-card {
+    transition: none;
+    transform: none;
+  }
+}
+.flash.orbit .orbit-shell {
+  width: min(100%, 760px);
+  max-width: 760px !important;
+  padding: 24px clamp(14px, 4vw, 32px) 64px !important;
+  margin: auto;
+}
+.orbit-shell:before {
+  content: "";
+  display: block;
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 6px;
+  background: url("./symbols.webp") 100% 100%/200% 200%;
+}
+.orbit-2 .orbit-shell:before {
+  background-position: 0 0;
+}
+.orbit-3 .orbit-shell:before {
+  background-position: 100% 0;
+}
+.orbit-4 .orbit-shell:before {
+  background-position: 0 100%;
+}
+.orbit .orbit-shell > div:first-child {
+  padding-top: 0 !important;
+  text-align: center;
+}
+.orbit .orbit-shell > div:first-child > span {
+  display: inline-block;
+  background: #241330 !important;
+  border: 1px solid #774891 !important;
+  color: #e7c7ff !important;
+  border-radius: 24px !important;
+  font-size: 11px !important;
+  line-height: 1.6;
+}
+.orbit .orbit-shell h1 {
+  font-size: clamp(23px, 5vw, 40px) !important;
+  text-transform: uppercase;
+  margin: 16px auto !important;
+}
+.orbit .orbit-shell > p,
+.orbit .orbit-shell > div:first-child > p {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+  color: #d2c6df !important;
+  text-wrap: pretty;
+}
+.orbit .orbit-shell > div[style*="border-radius"],
+.orbit-shell .up1-compare-grid > div,
+.orbit .orbit-panel {
+  background: var(--glass) !important;
+  border: 1px solid #4b395f !important;
+  box-shadow: 0 12px 32px #06030959 !important;
+  border-radius: 22px !important;
+}
+.orbit .orbit-shell > div:has(> a[href]) {
+  background: linear-gradient(140deg, #2c153e, #0e0818 68%) !important;
+  border: 1px solid #9b62d9 !important;
+  border-radius: 24px !important;
+}
+.orbit .orbit-shell a:first-of-type[style*="background"],
+.orbit-1 .orbit-shell a > div:first-child {
+  background: var(--action) !important;
+  box-shadow: 0 6px 30px #bf068931 !important;
+  border-radius: 15px !important;
+  animation: none !important;
+}
+.orbit .orbit-shell a:focus-visible {
+  outline: 3px solid #e1c1ff;
+  outline-offset: 3px;
+}
+.flash.orbit-1 {
+  padding: 0 !important;
+  display: block !important;
+}
+.flash .boost-nav {
+  width: 100%;
+  box-sizing: border-box;
+}
+.flash.boost h1 em {
+  font-family: Flash, sans-serif !important;
+  font-weight: 850 !important;
+  letter-spacing: -0.05em;
+  line-height: 1.07;
+}
+.boost-modal input::placeholder {
+  color: #b6a9c3;
+  font-weight: 400;
+}
+@media (max-width: 650px) {
+  .boost-hero .boost-art {
+    width: min(56%, 210px);
+  }
+  .boost-heading {
+    margin: 4px 0 12px;
+  }
+  .boost .boost-card {
+    padding-top: 17px;
+  }
+}
