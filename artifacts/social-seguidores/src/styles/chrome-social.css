@@ -1,0 +1,507 @@
+/* ============================================================
+   INSTA FLASH — DIREÇÃO DE ARTE "CHROME SOCIAL"
+   Camada visual isolada. Carregada depois de index.css.
+   Não contém regra de layout estrutural nem lógica.
+   ============================================================ */
+
+/* ---------- 1. TIPOGRAFIA DISPLAY ---------- */
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+  src: url('../assets/fonts/unbounded-latin-700-900.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+                 U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122,
+                 U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Unbounded';
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+  src: url('../assets/fonts/unbounded-latinext-700-900.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF,
+                 U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF,
+                 U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* ---------- 2. TOKENS ---------- */
+:root {
+  /* Superfícies */
+  --if-bg:            #050309;
+  --if-surface:       #0D0815;
+  --if-surface-2:     #160D20;
+  --if-glass:         rgba(24, 13, 36, 0.72);
+  --if-glass-strong:  rgba(24, 13, 36, 0.88);
+
+  /* Marca */
+  --if-primary:       #B83BFF;
+  --if-secondary:     #FF2D98;
+  --if-accent:        #FF8A32;
+  --if-purple-light:  #DDA1FF;
+  --if-success:       #65F8B3;
+
+  /* Texto */
+  --if-text:          #FFFFFF;
+  --if-text-2:        #C9BBDD;
+  --if-text-muted:    #A99BB9;
+
+  /* Bordas */
+  --if-border:        rgba(204, 144, 255, 0.22);
+  --if-border-strong: rgba(204, 144, 255, 0.42);
+
+  /* Degradê principal */
+  --if-grad: linear-gradient(110deg,
+    #A855F7 0%, #DC27F5 25%, #FF288C 55%, #FF664A 80%, #FFAA36 100%);
+  --if-grad-rev: linear-gradient(290deg,
+    #A855F7 0%, #DC27F5 25%, #FF288C 55%, #FF664A 80%, #FFAA36 100%);
+  /* Cromo: prateado com refração colorida */
+  --if-chrome: linear-gradient(135deg,
+    #FFFFFF 0%, #DDA1FF 18%, #8E7BB5 34%, #FFFFFF 50%,
+    #FFB8E8 66%, #A855F7 82%, #FFFFFF 100%);
+
+  /* Brilhos */
+  --if-glow-primary:  0 0 40px rgba(184, 59, 255, 0.45);
+  --if-glow-pink:     0 0 40px rgba(255, 45, 152, 0.40);
+  --if-glow-soft:     0 0 80px rgba(184, 59, 255, 0.22);
+
+  /* Geometria — escala única */
+  --if-r-sm:   12px;
+  --if-r-md:   16px;
+  --if-r-lg:   24px;
+  --if-r-xl:   32px;
+  --if-r-pill: 999px;
+
+  /* Movimento */
+  --if-ease:   cubic-bezier(0.22, 1, 0.36, 1);
+  --if-fast:   180ms;
+  --if-base:   240ms;
+  --if-slow:   300ms;
+
+  /* Tipografia */
+  --if-font-display: 'Unbounded', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --if-font-sans:    'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  /* ---- Remapeamento dos tokens legados ----
+     Os componentes já consomem estas variáveis. Reapontá-las
+     move o funil inteiro para a nova direção, sem tocar no JSX. */
+  --dark:        #050309;
+  --dark2:       #0D0815;
+  --dark3:       #160D20;
+  --card-bg:     rgba(24, 13, 36, 0.72);
+  --card-border: rgba(204, 144, 255, 0.22);
+  --text:        #FFFFFF;
+  --text-muted:  #A99BB9;
+
+  --purple:      #B83BFF;
+  --pink:        #FF2D98;
+  --pink-dark:   #DC27F5;
+  --orange:      #FF8A32;
+  --grad: linear-gradient(110deg,
+    #A855F7 0%, #DC27F5 25%, #FF288C 55%, #FF664A 80%, #FFAA36 100%);
+  --grad-soft: linear-gradient(110deg,
+    rgba(168,85,247,0.14) 0%, rgba(255,40,140,0.12) 55%, rgba(255,170,54,0.14) 100%);
+
+  --radius:      24px;
+  --radius-sm:   16px;
+  --shadow:      0 24px 70px rgba(0,0,0,0.65), 0 0 60px rgba(184,59,255,0.18);
+  --shadow-card: 0 18px 50px rgba(0,0,0,0.55), 0 0 40px rgba(184,59,255,0.12);
+
+  /* Sobras do "editorial pop": bordas e sombras pretas eram
+     invisíveis no fundo escuro. Reapontadas para a paleta. */
+  --vy-border-thin:   1px solid rgba(204,144,255,0.22);
+  --vy-border-thick:  1px solid rgba(204,144,255,0.28);
+  --vy-border-purple: 1px solid rgba(184,59,255,0.55);
+  --vy-shadow-hard:        0 10px 30px rgba(0,0,0,0.5);
+  --vy-shadow-hard-purple: 0 10px 34px rgba(184,59,255,0.28);
+  --vy-shadow-hard-lg:     0 18px 46px rgba(0,0,0,0.6);
+  --vy-shadow-soft:        0 2px 10px rgba(0,0,0,0.35);
+  --vy-radius-sm:   14px;
+  --vy-radius-md:   16px;
+  --vy-radius-lg:   24px;
+  --vy-radius-pill: 999px;
+  --vy-font-display: 'Unbounded', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --vy-ease:          cubic-bezier(0.22, 1, 0.36, 1);
+  --vy-duration-fast: 180ms;
+  --vy-duration:      240ms;
+  --vy-duration-slow: 300ms;
+}
+
+/* ---------- 3. FUNDO: PRETO COM LUZ LOCALIZADA ---------- */
+body {
+  background-color: var(--if-bg);
+  color: var(--if-text);
+}
+/* Focos de luz violeta/magenta — pontuais, não degradê de página inteira */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(60vw 44vh at 12% 4%,  rgba(184, 59, 255, 0.20), transparent 62%),
+    radial-gradient(54vw 40vh at 92% 14%, rgba(255, 45, 152, 0.14), transparent 60%),
+    radial-gradient(70vw 48vh at 50% 96%, rgba(168, 85, 247, 0.14), transparent 65%);
+}
+/* O conteúdo fica acima da luz */
+#root { position: relative; z-index: 1; }
+
+/* ---------- 4. TIPOGRAFIA ---------- */
+.if-display,
+.hero__title,
+.section-title,
+.plans__title {
+  font-family: var(--if-font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 0.96;
+  letter-spacing: -0.015em;
+}
+.if-display-sm {
+  font-family: var(--if-font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+/* Degradê no texto */
+.if-grad-text {
+  background: var(--if-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+/* Cromo no texto */
+.if-chrome-text {
+  background: var(--if-chrome);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- 5. VIDRO ESCURO ---------- */
+.if-glass {
+  background: var(--if-glass);
+  -webkit-backdrop-filter: blur(20px) saturate(135%);
+  backdrop-filter: blur(20px) saturate(135%);
+  border: 1px solid var(--if-border);
+  border-radius: var(--if-r-lg);
+  box-shadow:
+    0 18px 50px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+}
+/* Fio cromado no topo da superfície */
+.if-glass--rim { position: relative; }
+.if-glass--rim::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 12%; right: 12%;
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent, rgba(255,255,255,0.75), var(--if-purple-light), transparent);
+  pointer-events: none;
+}
+
+/* ---------- 6. BOTÕES ---------- */
+.if-btn-primary {
+  background: var(--if-grad);
+  background-size: 180% 100%;
+  background-position: 0% 50%;
+  color: #fff;
+  border: none;
+  border-radius: var(--if-r-pill);
+  font-family: var(--if-font-sans);
+  font-weight: 800;
+  min-height: 52px;
+  box-shadow: 0 10px 30px rgba(184, 59, 255, 0.35);
+  transition: background-position var(--if-slow) var(--if-ease),
+              transform var(--if-fast) var(--if-ease),
+              box-shadow var(--if-fast) var(--if-ease);
+}
+.if-btn-primary:hover {
+  background-position: 100% 50%;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 40px rgba(255, 45, 152, 0.42);
+}
+.if-btn-ghost {
+  background: rgba(255, 255, 255, 0.03);
+  color: var(--if-text);
+  border: 1px solid var(--if-border-strong);
+  border-radius: var(--if-r-pill);
+  font-family: var(--if-font-sans);
+  font-weight: 700;
+  min-height: 52px;
+  transition: border-color var(--if-fast) var(--if-ease),
+              box-shadow var(--if-fast) var(--if-ease),
+              transform var(--if-fast) var(--if-ease);
+}
+.if-btn-ghost:hover {
+  border-color: var(--if-primary);
+  box-shadow: 0 0 26px rgba(184, 59, 255, 0.30);
+  transform: translateY(-2px);
+}
+
+/* ---------- 7. CAMPOS ---------- */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea,
+select {
+  background: rgba(13, 8, 21, 0.9);
+  border: 1px solid var(--if-border);
+  border-radius: var(--if-r-md);
+  color: var(--if-text);
+  font-family: var(--if-font-sans);
+  font-size: 16px;
+  min-height: 52px;
+  transition: border-color var(--if-fast) var(--if-ease),
+              box-shadow var(--if-fast) var(--if-ease);
+}
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="tel"]::placeholder,
+textarea::placeholder { color: var(--if-text-muted); }
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--if-primary);
+  box-shadow: 0 0 0 3px rgba(184, 59, 255, 0.18), 0 0 24px rgba(184, 59, 255, 0.25);
+}
+
+/* ---------- 8. ELEMENTOS DECORATIVOS ---------- */
+/* Nunca bloqueiam clique nem navegação */
+.if-deco {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+.if-deco img { display: block; width: 100%; height: auto; }
+/* Assets em fundo preto se fundem ao fundo da página */
+.if-deco--screen { mix-blend-mode: screen; }
+
+/* ---------- 9. MICROINTERAÇÕES ---------- */
+@keyframes if-float {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  50%      { transform: translate3d(0, -12px, 0); }
+}
+@keyframes if-float-slow {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50%      { transform: translate3d(0, -18px, 0) rotate(2deg); }
+}
+@keyframes if-rise {
+  from { opacity: 0; transform: translate3d(0, 18px, 0); }
+  to   { opacity: 1; transform: none; }
+}
+.if-float      { animation: if-float 6s var(--if-ease) infinite; }
+.if-float-slow { animation: if-float-slow 9s var(--if-ease) infinite; }
+.if-rise       { animation: if-rise var(--if-slow) var(--if-ease) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .if-float, .if-float-slow, .if-rise { animation: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- 10. ACESSIBILIDADE / TOQUE ---------- */
+button, .btn, a.btn { min-height: 48px; }
+
+/* ---------- 11. LOGOTIPO INSTA FLASH ---------- */
+.if-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  line-height: 1;
+}
+.if-logo__mark {
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: linear-gradient(140deg, #FF2D98 0%, #FF664A 55%, #FFAA36 100%);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(255, 45, 152, 0.42),
+              inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+.if-logo__mark svg { width: 17px; height: 17px; display: block; }
+.if-logo__text {
+  font-family: var(--if-font-sans);
+  font-weight: 800;
+  font-style: italic;
+  font-size: 1.28rem;
+  letter-spacing: -0.02em;
+  color: #fff;
+  white-space: nowrap;
+}
+.if-logo--lg .if-logo__mark { width: 38px; height: 38px; border-radius: 11px; }
+.if-logo--lg .if-logo__mark svg { width: 19px; height: 19px; }
+.if-logo--lg .if-logo__text { font-size: 1.4rem; }
+
+/* ============================================================
+   12. HERO — composição Chrome Social
+   ============================================================ */
+
+/* ---- Tipografia do hero ---- */
+.intro-quiz__big-title {
+  font-family: var(--if-font-display);
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: clamp(1.9rem, 6.2vw, 4.2rem);
+  line-height: 0.96;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+  text-wrap: balance;
+}
+.intro-quiz__gradient-text {
+  background: var(--if-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.intro-quiz__big-sub {
+  color: var(--if-text-2);
+  font-weight: 500;
+  font-size: clamp(0.95rem, 2vw, 1.12rem);
+  max-width: 560px;
+}
+
+/* ---- Eyebrow: estrela cromada no lugar do emoji ---- */
+.intro-quiz__eyebrow {
+  background: var(--if-glass);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--if-border);
+  color: var(--if-text-2);
+  padding: 7px 20px 7px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.45);
+  gap: 0;
+}
+.intro-quiz__eyebrow::before {
+  content: '';
+  width: 22px;
+  height: 22px;
+  margin-right: 9px;
+  flex: none;
+  background: url('../assets/3d/star.webp') center / contain no-repeat;
+}
+
+/* ---- Palco do celular ---- */
+.ig-sim__phone-wrap { isolation: isolate; }
+.ig-sim__phone { position: relative; z-index: 3; }
+
+/* ---- Órbita cromada: atrás e na frente do aparelho ---- */
+.if-orbit {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(185%, 1180px);
+  aspect-ratio: 1600 / 772;
+  transform: translate(-50%, -42%);
+  background: url('../assets/3d/orbit.webp') center / contain no-repeat;
+  pointer-events: none;
+  user-select: none;
+}
+.if-orbit--back  { z-index: 1; }
+/* A metade de baixo passa na frente do celular, criando profundidade */
+.if-orbit--front {
+  z-index: 4;
+  clip-path: inset(56% 0 0 0);
+}
+
+/* ---- Estrelas cromadas ---- */
+.if-star {
+  position: absolute;
+  background: url('../assets/3d/star.webp') center / contain no-repeat;
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+}
+.if-star--1 { width: clamp(42px, 7vw, 88px);  aspect-ratio: 1; top: 6%;  left: 2%;  }
+.if-star--2 { width: clamp(30px, 5vw, 62px);  aspect-ratio: 1; bottom: 14%; right: 4%; }
+
+/* ---- Coração de vidro ---- */
+.if-heart3d {
+  position: absolute;
+  width: clamp(54px, 9vw, 122px);
+  aspect-ratio: 488 / 512;
+  top: 16%;
+  right: 0%;
+  background: url('../assets/3d/heart.webp') center / contain no-repeat;
+  pointer-events: none;
+  user-select: none;
+  z-index: 5;
+  filter: drop-shadow(0 10px 30px rgba(255, 45, 152, 0.45));
+}
+
+/* ---- Notificações: vidro escuro + ícones 3D ---- */
+.ig-sim__notif {
+  background: var(--if-glass-strong);
+  -webkit-backdrop-filter: blur(18px) saturate(130%);
+  backdrop-filter: blur(18px) saturate(130%);
+  border: 1px solid var(--if-border);
+  border-radius: var(--if-r-md);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.55),
+              inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  padding: 10px 16px 10px 12px;
+  min-width: 0;
+}
+.ig-sim__notif strong { color: var(--if-text); font-weight: 800; }
+.ig-sim__notif span:not(:first-child),
+.ig-sim__notif div span { color: var(--if-text-muted); }
+/* troca o emoji pelo ícone 3D correspondente */
+.ig-sim__notif > span:first-child {
+  font-size: 0;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.ig-sim__notif--a > span:first-child { background-image: url('../assets/3d/users.webp'); }
+.ig-sim__notif--b > span:first-child { background-image: url('../assets/3d/heart.webp'); }
+.ig-sim__notif--c > span:first-child { background-image: url('../assets/3d/star.webp'); }
+.ig-sim__notif--c.pulse {
+  border-color: rgba(101, 248, 179, 0.6);
+  box-shadow: 0 0 26px rgba(101, 248, 179, 0.3), 0 14px 40px rgba(0, 0, 0, 0.55);
+}
+
+/* ---- Posicionamento que não corta em tela estreita ---- */
+.ig-sim__notif--a { top: 6%;    left: clamp(-150px, -11vw, -40px);  right: auto; }
+.ig-sim__notif--b { top: 44%;   right: clamp(-150px, -11vw, -40px); left: auto;  }
+.ig-sim__notif--c { bottom: 8%; left: clamp(-150px, -11vw, -40px);  right: auto; }
+
+@media (max-width: 900px) {
+  /* abaixo disso não há margem lateral: os balões entram sobre o aparelho */
+  .ig-sim__notif--a { left: -8px; }
+  .ig-sim__notif--b { right: -8px; }
+  .ig-sim__notif--c { left: -8px; }
+  .ig-sim__notif { font-size: 0.64rem; padding: 8px 12px 8px 9px; }
+  .ig-sim__notif > span:first-child { width: 24px; height: 24px; }
+  .if-orbit { width: min(165%, 760px); }
+  .if-heart3d { right: -2%; top: 12%; }
+}
+@media (max-width: 420px) {
+  .if-star--1 { width: 38px; top: 3%; left: 0; }
+  .if-star--2 { width: 26px; }
+  .ig-sim__notif { min-width: 0; max-width: 46vw; }
+}

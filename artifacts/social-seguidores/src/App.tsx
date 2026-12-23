@@ -879,7 +879,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
       <div className="intro-quiz__wrapper">
         <div className="intro-quiz__header">
           <div className="intro-quiz__logo">
-            <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 46, width: "auto", display: "block" }} />
+            <span className="if-logo if-logo--lg"><span className="if-logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.6 2 4.2 13.4h5.9L9.4 22l10.4-11.6h-6.1L13.6 2Z" fill="currentColor"/></svg></span><span className="if-logo__text">Insta Flash</span></span>
           </div>
           <div className="intro-quiz__trust-badge">🔒 {tr("100% Safe · No password · Real followers", "100% Seguro · Sin contraseña · Seguidores reales")}</div>
         </div>
@@ -887,7 +887,7 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
         {quizStep === 1 ? (
           <div className="intro-quiz__content">
             <div className="intro-quiz__headline">
-              <div className="intro-quiz__eyebrow">🚀 {tr("Over 50,000 happy customers worldwide", "Más de 50,000 clientes satisfechos en todo el mundo")}</div>
+              <div className="intro-quiz__eyebrow">{tr("Over 50,000 happy customers worldwide", "Más de 50,000 clientes satisfechos en todo el mundo")}</div>
               <h1 className="intro-quiz__big-title">
                 {tr("Watch your Instagram", "Haz explotar tu")}<br />
                 <span className="intro-quiz__gradient-text">{tr("explode with followers", "Instagram con seguidores")}</span>
@@ -898,6 +898,12 @@ function IntroQuiz({ onDone, initialStep, initialSelectedCard, hideBack, geo }: 
             {/* Realistic Instagram Profile */}
             <div className="ig-sim">
               <div className="ig-sim__phone-wrap">
+                {/* Decoração Chrome Social — puramente visual, não recebe clique */}
+                <span className="if-orbit if-orbit--back" aria-hidden="true" />
+                <span className="if-orbit if-orbit--front" aria-hidden="true" />
+                <span className="if-star if-star--1 if-float-slow" aria-hidden="true" />
+                <span className="if-star if-star--2 if-float" aria-hidden="true" />
+                <span className="if-heart3d if-float" aria-hidden="true" />
                 <div className="ig-sim__notif ig-sim__notif--a">
                   <span>👥</span>
                   <div>
@@ -2137,7 +2143,7 @@ function Header({ onBack }: { onBack?: () => void }) {
             </button>
           )}
           <a href="#" className="logo" style={{ padding: 0, background: "none" }}>
-            <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 44, width: "auto", display: "block" }} />
+            <span className="if-logo"><span className="if-logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.6 2 4.2 13.4h5.9L9.4 22l10.4-11.6h-6.1L13.6 2Z" fill="currentColor"/></svg></span><span className="if-logo__text">Insta Flash</span></span>
           </a>
         </div>
         <nav className="nav">
@@ -3292,7 +3298,7 @@ function Footer({ onReset }: { onReset?: () => void }) {
     <footer className="footer">
       <div className="container footer__inner">
         <a href="#" className="logo" style={{ padding: 0, background: "none" }}>
-          <img src={`${import.meta.env.BASE_URL}instapop-logo.webp`} alt="Instapop" style={{ height: 44, width: "auto", display: "block" }} />
+          <span className="if-logo"><span className="if-logo__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.6 2 4.2 13.4h5.9L9.4 22l10.4-11.6h-6.1L13.6 2Z" fill="currentColor"/></svg></span><span className="if-logo__text">Insta Flash</span></span>
         </a>
         <p className="footer__desc">Instagram growth specialists.</p>
         <a

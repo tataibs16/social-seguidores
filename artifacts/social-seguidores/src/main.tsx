@@ -5,6 +5,7 @@ import App from "./App";
 import { captureUtmsFromUrl } from "./lib/tracking";
 import { injectFrontParam, injectFunnelUtm, injectOrganicFallback } from "./lib/utm-storage";
 import "./index.css";
+import "./styles/chrome-social.css";
 
 const Obrigado  = lazy(() => import("./pages/Obrigado"));
 const Refund    = lazy(() => import("./pages/Refund"));
